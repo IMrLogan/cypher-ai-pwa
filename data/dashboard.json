@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 05:10 CST",
+  "updated_at": "2026-11-29 11:10 CST",
   "fecha_operativa": "2026-11-29",
   "kpis": {
     "ganados": 546,
@@ -8,7 +8,7 @@
     "win_rate": 58.8,
     "unidades_netas": -122.77,
     "roi_global": -13.2,
-    "picks_hoy": 2,
+    "picks_hoy": 12,
     "aperturas_activas": 66,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
@@ -354,6 +354,456 @@
   "props_resumenes": [],
   "guiones": [],
   "picks_hoy": [
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-11-29",
+      "duelo": "LV @ CLE",
+      "pick_principal": "Ganador: LV",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "0195d311d122",
+      "equipo_a": "LV",
+      "equipo_b": "CLE",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "LV",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "LV +3.0",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 41.0 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap CLE: -4.0 pts",
+        "linea_2": "Altas / Bajas: 41.0 pts",
+        "casino": "LowVig.ag",
+        "captura": "2026-11-19 01:03:56"
+      },
+      "fecha_corta": "29 Nov",
+      "hora_partido": "7:20 PM CST",
+      "fecha_hora": "29 Nov • 7:20 PM CST",
+      "commence_utc": "2026-11-30T01:20:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-11-29",
+      "duelo": "SEA @ SF",
+      "pick_principal": "Ganador: SF",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "a1c698e5036f",
+      "equipo_a": "SEA",
+      "equipo_b": "SF",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "SF",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "SF -3.0",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 46.5 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap SF: -2.5 pts",
+        "linea_2": "Altas / Bajas: 46.5 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-11-19 01:03:56"
+      },
+      "fecha_corta": "29 Nov",
+      "hora_partido": "3:25 PM CST",
+      "fecha_hora": "29 Nov • 3:25 PM CST",
+      "commence_utc": "2026-11-29T21:25:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-11-29",
+      "duelo": "WAS @ ARI",
+      "pick_principal": "Ganador: ARI",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "ccba96e44b5b",
+      "equipo_a": "WAS",
+      "equipo_b": "ARI",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "ARI",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "WAS +3.0",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 42.0 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap ARI: +6.0 pts",
+        "linea_2": "Altas / Bajas: 42.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-11-19 01:03:56"
+      },
+      "fecha_corta": "29 Nov",
+      "hora_partido": "3:25 PM CST",
+      "fecha_hora": "29 Nov • 3:25 PM CST",
+      "commence_utc": "2026-11-29T21:25:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-11-29",
+      "duelo": "NE @ LAC",
+      "pick_principal": "Ganador: LAC",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "1f2e08098320",
+      "equipo_a": "NE",
+      "equipo_b": "LAC",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "LAC",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "NE +3.0",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 40.0 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap LAC: -5.0 pts",
+        "linea_2": "Altas / Bajas: 40.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-11-19 01:03:56"
+      },
+      "fecha_corta": "29 Nov",
+      "hora_partido": "3:05 PM CST",
+      "fecha_hora": "29 Nov • 3:05 PM CST",
+      "commence_utc": "2026-11-29T21:05:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-11-29",
+      "duelo": "BAL @ HOU",
+      "pick_principal": "Ganador: HOU",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "9093be2aade0",
+      "equipo_a": "BAL",
+      "equipo_b": "HOU",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "HOU",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "BAL +3.0",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 44.5 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap HOU: -6.0 pts",
+        "linea_2": "Altas / Bajas: 44.5 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-11-19 01:03:56"
+      },
+      "fecha_corta": "29 Nov",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "29 Nov • 12:00 PM CST",
+      "commence_utc": "2026-11-29T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-11-29",
+      "duelo": "TEN @ JAX",
+      "pick_principal": "Ganador: TEN",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "748a255878c6",
+      "equipo_a": "TEN",
+      "equipo_b": "JAX",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "TEN",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "TEN +3.0",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 47.5 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap JAX: -14.5 pts",
+        "linea_2": "Altas / Bajas: 47.5 pts",
+        "casino": "LowVig.ag",
+        "captura": "2026-11-19 01:03:56"
+      },
+      "fecha_corta": "29 Nov",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "29 Nov • 12:00 PM CST",
+      "commence_utc": "2026-11-29T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-11-29",
+      "duelo": "ATL @ MIN",
+      "pick_principal": "Ganador: ATL",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "67f46c09d3c6",
+      "equipo_a": "ATL",
+      "equipo_b": "MIN",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "ATL",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "ATL +3.0",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 42.5 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap MIN: -7.0 pts",
+        "linea_2": "Altas / Bajas: 42.5 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-11-19 01:03:56"
+      },
+      "fecha_corta": "29 Nov",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "29 Nov • 12:00 PM CST",
+      "commence_utc": "2026-11-29T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-11-29",
+      "duelo": "NYJ @ MIA",
+      "pick_principal": "Ganador: MIA",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "91788f257d5a",
+      "equipo_a": "NYJ",
+      "equipo_b": "MIA",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "MIA",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "NYJ +3.0",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 41.5 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap MIA: +3.0 pts",
+        "linea_2": "Altas / Bajas: 41.5 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-11-19 01:03:56"
+      },
+      "fecha_corta": "29 Nov",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "29 Nov • 12:00 PM CST",
+      "commence_utc": "2026-11-29T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-11-29",
+      "duelo": "NYG @ IND",
+      "pick_principal": "Ganador: IND",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "c65bc581de0f",
+      "equipo_a": "NYG",
+      "equipo_b": "IND",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "IND",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "NYG +3.0",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 44.0 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap IND: +4.0 pts",
+        "linea_2": "Altas / Bajas: 44.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-11-19 01:03:56"
+      },
+      "fecha_corta": "29 Nov",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "29 Nov • 12:00 PM CST",
+      "commence_utc": "2026-11-29T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-11-29",
+      "duelo": "NO @ CIN",
+      "pick_principal": "Ganador: CIN",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "713e1970a085",
+      "equipo_a": "NO",
+      "equipo_b": "CIN",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "CIN",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "CIN -3.0",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 52.5 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap CIN: -10.0 pts",
+        "linea_2": "Altas / Bajas: 52.5 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-11-19 01:03:56"
+      },
+      "fecha_corta": "29 Nov",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "29 Nov • 12:00 PM CST",
+      "commence_utc": "2026-11-29T18:00:00Z"
+    },
     {
       "deporte": "SOCCER",
       "liga": "Ligue 1",
