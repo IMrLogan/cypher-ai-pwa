@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-01 01:12 CST",
+  "updated_at": "2026-12-01 04:42 CST",
   "fecha_operativa": "2026-12-01",
   "kpis": {
     "ganados": 545,
-    "perdidos": 383,
-    "total_auditados": 928,
+    "perdidos": 384,
+    "total_auditados": 929,
     "win_rate": 58.7,
-    "unidades_netas": -122.87,
-    "roi_global": -13.2,
-    "picks_hoy": 0,
+    "unidades_netas": -123.31,
+    "roi_global": -13.3,
+    "picks_hoy": 1,
     "aperturas_activas": 15,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
@@ -204,10 +204,10 @@
     },
     "SOCCER": {
       "ganados": 226,
-      "perdidos": 166,
-      "total": 392,
-      "win_rate": 57.7,
-      "unidades": -105.02,
+      "perdidos": 167,
+      "total": 393,
+      "win_rate": 57.5,
+      "unidades": -105.46,
       "roi": -26.8
     },
     "TENNIS": {
@@ -229,131 +229,355 @@
   },
   "curva_banca": [
     {
-      "fecha": "2026-10-30",
-      "unidades": 0.31
-    },
-    {
       "fecha": "2026-10-31",
-      "unidades": 0.8
+      "unidades": 0.49
     },
     {
       "fecha": "2026-11-01",
-      "unidades": 4.0
+      "unidades": 3.69
     },
     {
       "fecha": "2026-11-02",
-      "unidades": 5.48
+      "unidades": 5.17
     },
     {
       "fecha": "2026-11-04",
-      "unidades": 1.89
+      "unidades": 1.58
     },
     {
       "fecha": "2026-11-05",
-      "unidades": 2.14
+      "unidades": 1.83
     },
     {
       "fecha": "2026-11-06",
-      "unidades": 0.55
+      "unidades": -0.16
     },
     {
       "fecha": "2026-11-07",
-      "unidades": 0.53
+      "unidades": -0.18
     },
     {
       "fecha": "2026-11-08",
-      "unidades": 3.12
+      "unidades": 2.41
     },
     {
       "fecha": "2026-11-09",
-      "unidades": 4.47
+      "unidades": 3.76
     },
     {
       "fecha": "2026-11-10",
-      "unidades": 4.3
+      "unidades": 3.59
     },
     {
       "fecha": "2026-11-11",
-      "unidades": 3.16
+      "unidades": 2.45
     },
     {
       "fecha": "2026-11-12",
-      "unidades": 0.2
+      "unidades": -0.51
     },
     {
       "fecha": "2026-11-13",
-      "unidades": -1.65
+      "unidades": -2.36
     },
     {
       "fecha": "2026-11-14",
-      "unidades": -54.92
+      "unidades": -55.63
     },
     {
       "fecha": "2026-11-15",
-      "unidades": -79.24
+      "unidades": -79.95
     },
     {
       "fecha": "2026-11-16",
-      "unidades": -79.58
+      "unidades": -80.29
     },
     {
       "fecha": "2026-11-17",
-      "unidades": -89.66
+      "unidades": -90.37
     },
     {
       "fecha": "2026-11-18",
-      "unidades": -95.95
+      "unidades": -96.66
     },
     {
       "fecha": "2026-11-19",
-      "unidades": -97.17
+      "unidades": -97.88
     },
     {
       "fecha": "2026-11-20",
-      "unidades": -96.92
+      "unidades": -97.63
     },
     {
       "fecha": "2026-11-21",
-      "unidades": -100.86
+      "unidades": -101.57
     },
     {
       "fecha": "2026-11-22",
-      "unidades": -103.54
+      "unidades": -104.25
     },
     {
       "fecha": "2026-11-23",
-      "unidades": -106.55
+      "unidades": -107.26
     },
     {
       "fecha": "2026-11-24",
-      "unidades": -109.15
+      "unidades": -109.86
     },
     {
       "fecha": "2026-11-25",
-      "unidades": -106.63
+      "unidades": -107.34
     },
     {
       "fecha": "2026-11-26",
-      "unidades": -106.08
+      "unidades": -106.79
     },
     {
       "fecha": "2026-11-27",
-      "unidades": -103.13
+      "unidades": -103.84
     },
     {
       "fecha": "2026-11-28",
-      "unidades": -101.21
+      "unidades": -101.92
     },
     {
       "fecha": "2026-11-29",
-      "unidades": -100.81
+      "unidades": -101.52
+    },
+    {
+      "fecha": "2026-11-30",
+      "unidades": -101.56
     }
   ],
-  "diamantes": [],
-  "props": [],
-  "props_resumenes": [],
-  "guiones": [],
-  "picks_hoy": [],
+  "diamantes": [
+    {
+      "deporte": "SOCCER",
+      "titulo": "💎 CYPHER AI SOCCER V11.1: FILTRO MAESTRO 'PICKS DIAMANTE' (2026-12-01)",
+      "descripcion": "Selección institucional de **Francotirador V11.1 (Cuota >= `1.55` y `+EV` Obligatorio)**. Solo aparecen partidos que superaron **Dixon-Coles + XGBoost Universal, Pinnacle Sharp Steam y Escudo RLM**.",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 BALA DE PLATA ÚNICA: APUESTA DIRECTA BLINDADA (1 SELECCIÓN)",
+          "valor": "**1. Coventry vs Ipswich** (Premier League) — `💎💎💎 DIAMANTE PURO (Grado A+)`\n> 🎯 **Pick Diamante:** `⚽ Menos de 2.5 Goles` (`55.7%` Prob IA | Cuota: `2.27` | 🔥 `+26.5% EV`)\n> 🛡️ **Auditoría 3 Compuertas:** Ensemble V11 `55.7%` | Piernas Frescas + Ataque Estable\n> ⭐ **Prop Ancla del Juego:** `Zian Flemming OVER 0.5 Tiros al Arco (λ: 1.10 | Prob: 66.9% @1.41)`"
+        },
+        {
+          "titulo": "💰 Matemática del Boleto Diamante",
+          "valor": "> **Cuota Total:** `2.27x`\n> **Probabilidad Conjunta Real:** `55.7%`\n> **Stake Institucional Sugerido:** `3.8%` del Bankroll *(Se recomienda jugar también cada Bala de Plata en derecho)*"
+        },
+        {
+          "titulo": "📌 Radar Rápido de Mercados Especiales (Líderes del Día)",
+          "valor": "• **Mejor Ambos Anotan:** `Coventry vs Ipswich` ➡️ **SÍ** (`52.7%`)\n• **Mejor Línea de Goles:** `Coventry vs Ipswich` ➡️ **Más de 1.5 Goles** (`69.1%`)\n• **Mejor Pick Córners:** `Coventry vs Ipswich` ➡️ **Córners Menos de 9.5** (`53.3%`)\n• **Mejor Pick Tarjetas:** `Coventry vs Ipswich` ➡️ **Tarjetas Más de 4.5** (`59.4%`)"
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "deporte": "SOCCER",
+      "partido": "Coventry vs Ipswich",
+      "equipo": "Coventry",
+      "jugador": "Coventry",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Coventry OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Coventry Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Coventry vs Ipswich",
+      "equipo": "Ipswich",
+      "jugador": "Zian Flemming",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/261598.png",
+      "pick": "Zian Flemming OVER 0.5 Tiros al Arco",
+      "probabilidad": 66.9,
+      "racha_l5": "2G/0A/6SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.41,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Zian Flemming Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.1
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Coventry vs Ipswich",
+      "equipo": "Ipswich",
+      "jugador": "Julio Enciso",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/20975.png",
+      "pick": "Julio Enciso OVER 0.5 Tiros al Arco",
+      "probabilidad": 63.1,
+      "racha_l5": "2G/3A/12SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.49,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Julio Enciso Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.0
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Coventry vs Ipswich",
+      "equipo": "Coventry",
+      "jugador": "Yann Gboho",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/277383.png",
+      "pick": "Yann Gboho OVER 0.5 Tiros al Arco",
+      "probabilidad": 62.5,
+      "racha_l5": "1G/0A/4SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.5,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Yann Gboho Más de 0.5 Tiros al Arco",
+      "proyeccion": 0.98
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "SOCCER",
+      "texto": "**1. [Coventry vs Ipswich]** `Zian Flemming OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `66.9%`** (`@1.41` | Proy: `1.10`)\n**2. [Coventry vs Ipswich]** `Julio Enciso OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `63.1%`** (`@1.49` | Proy: `1.00`)\n**3. [Coventry vs Ipswich]** `Yann Gboho OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `62.5%`** (`@1.50` | Proy: `0.98`)\n\n> 💰 **Cuota Combinada:** `3.15x` | **Prob. Conjunta:** `26.4%` | **Stake:** `1.0%`"
+    }
+  ],
+  "guiones": [
+    {
+      "titulo": "⚽ #1 Coventry vs Ipswich — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Coventry** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Yann Gboho** $\\rightarrow$ Rompe el cerrojo mientras **Ipswich** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Coventry o Empate)` (`68.0%`)\n  • 🎯 **Suceso 2 (Punta `Coventry`):** `Yann Gboho OVER 0.5 Tiros al Arco` (`62.5%`)\n  • ⚽ **Suceso 3 (Pegada `Coventry`):** `Coventry OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Ipswich`):** `Ipswich OVER 2.5 Tarjetas del Equipo` (`68.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`42.5%`** | Cuota Est: `5.10x` | Stake: `3.5%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+      "valor": "**1. [Coventry vs Ipswich]** `1X (Coventry o Empate) + Yann Gboho OVER 0.5 Tiros al Arco + Coventry OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `42.5%` | **Stake Sugerido:** `3.5%`",
+      "deporte": "SOCCER"
+    }
+  ],
+  "picks_hoy": [
+    {
+      "deporte": "SOCCER",
+      "liga": "Premier League",
+      "fecha": "2026-12-01",
+      "duelo": "Coventry vs Ipswich",
+      "pick_principal": "⚽ Menos de 2.5 Goles",
+      "cuota": 2.27,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "0f29806b05bb",
+      "equipo_a": "Coventry",
+      "equipo_b": "Ipswich",
+      "separador": "vs",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Pronóstico Principal",
+        "texto": "⚽ Menos de 2.5 Goles",
+        "prob": 55.7
+      },
+      "pick_2": {
+        "etiqueta": "Ventaja Detectada",
+        "texto": "Valor sobre casino: +26.5%",
+        "prob": null
+      },
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Coventry vs Ipswich",
+          "equipo": "Coventry",
+          "jugador": "Coventry",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Coventry OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Coventry Más de 0.5 Goles (Anota Gol)",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Coventry vs Ipswich",
+          "equipo": "Ipswich",
+          "jugador": "Zian Flemming",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/261598.png",
+          "pick": "Zian Flemming OVER 0.5 Tiros al Arco",
+          "probabilidad": 66.9,
+          "racha_l5": "2G/0A/6SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.41,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Zian Flemming Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.1,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Coventry vs Ipswich",
+          "equipo": "Ipswich",
+          "jugador": "Julio Enciso",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/20975.png",
+          "pick": "Julio Enciso OVER 0.5 Tiros al Arco",
+          "probabilidad": 63.1,
+          "racha_l5": "2G/3A/12SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.49,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Julio Enciso Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.0,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Coventry vs Ipswich",
+          "equipo": "Coventry",
+          "jugador": "Yann Gboho",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/277383.png",
+          "pick": "Yann Gboho OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.5,
+          "racha_l5": "1G/0A/4SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.5,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Yann Gboho Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.98,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #1 Coventry vs Ipswich — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Coventry** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Yann Gboho** $\\rightarrow$ Rompe el cerrojo mientras **Ipswich** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Coventry o Empate)` (`68.0%`)\n  • 🎯 **Suceso 2 (Punta `Coventry`):** `Yann Gboho OVER 0.5 Tiros al Arco` (`62.5%`)\n  • ⚽ **Suceso 3 (Pegada `Coventry`):** `Coventry OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Ipswich`):** `Ipswich OVER 2.5 Tarjetas del Equipo` (`68.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`42.5%`** | Cuota Est: `5.10x` | Stake: `3.5%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Coventry vs Ipswich]** `1X (Coventry o Empate) + Yann Gboho OVER 0.5 Tiros al Arco + Coventry OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `42.5%` | **Stake Sugerido:** `3.5%`",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Ganador (Local / Empate / Visita): 2.43 / 3.64 / 3.04",
+        "linea_2": "Altas / Bajas 2.5 goles: 1.74 / 2.27",
+        "casino": "Pinnacle / Consenso",
+        "captura": "2026-12-01 01:00:17"
+      },
+      "fecha_corta": "01 Dic",
+      "hora_partido": "2:00 PM CST",
+      "fecha_hora": "01 Dic • 2:00 PM CST",
+      "commence_utc": "2026-12-01T20:00:00Z"
+    }
+  ],
   "aperturas": [
     {
       "id": "1a87e469db64",
@@ -692,8 +916,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.74 / 2.27",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-01 01:00:17",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Coventry vs Ipswich",
+          "equipo": "Coventry",
+          "jugador": "Coventry",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Coventry OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Coventry Más de 0.5 Goles (Anota Gol)",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Coventry vs Ipswich",
+          "equipo": "Ipswich",
+          "jugador": "Zian Flemming",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/261598.png",
+          "pick": "Zian Flemming OVER 0.5 Tiros al Arco",
+          "probabilidad": 66.9,
+          "racha_l5": "2G/0A/6SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.41,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Zian Flemming Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.1,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Coventry vs Ipswich",
+          "equipo": "Ipswich",
+          "jugador": "Julio Enciso",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/20975.png",
+          "pick": "Julio Enciso OVER 0.5 Tiros al Arco",
+          "probabilidad": 63.1,
+          "racha_l5": "2G/3A/12SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.49,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Julio Enciso Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.0,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Coventry vs Ipswich",
+          "equipo": "Coventry",
+          "jugador": "Yann Gboho",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/277383.png",
+          "pick": "Yann Gboho OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.5,
+          "racha_l5": "1G/0A/4SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.5,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Yann Gboho Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.98,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #1 Coventry vs Ipswich — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Coventry** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Yann Gboho** $\\rightarrow$ Rompe el cerrojo mientras **Ipswich** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Coventry o Empate)` (`68.0%`)\n  • 🎯 **Suceso 2 (Punta `Coventry`):** `Yann Gboho OVER 0.5 Tiros al Arco` (`62.5%`)\n  • ⚽ **Suceso 3 (Pegada `Coventry`):** `Coventry OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Ipswich`):** `Ipswich OVER 2.5 Tarjetas del Equipo` (`68.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`42.5%`** | Cuota Est: `5.10x` | Stake: `3.5%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Coventry vs Ipswich]** `1X (Coventry o Empate) + Yann Gboho OVER 0.5 Tiros al Arco + Coventry OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `42.5%` | **Stake Sugerido:** `3.5%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "01 Dic",
       "hora_partido": "2:00 PM CST",
@@ -702,6 +1006,26 @@
     }
   ],
   "historial": [
+    {
+      "deporte": "SOCCER",
+      "liga": "Serie A",
+      "fecha": "2026-11-30",
+      "duelo": "Cagliari vs AC Milan",
+      "pick_principal": "⚽ Menos de 2.5 Goles",
+      "cuota": 1.96,
+      "estado": "Ganado",
+      "ganancia": 0.96
+    },
+    {
+      "deporte": "SOCCER",
+      "liga": "Serie A",
+      "fecha": "2026-11-30",
+      "duelo": "Lecce vs Atalanta",
+      "pick_principal": "⚽ Menos de 2.5 Goles",
+      "cuota": 2.45,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
     {
       "deporte": "SOCCER",
       "liga": "Ligue 1",
@@ -1479,26 +1803,6 @@
       "duelo": "Santos vs Gremio",
       "pick_principal": "🛡️ 1X (Local o Empate)",
       "cuota": 1.21,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "SOCCER",
-      "liga": "Serie A",
-      "fecha": "2026-11-23",
-      "duelo": "Botafogo vs Sao Paulo",
-      "pick_principal": "🛡️ 1X (Local o Empate)",
-      "cuota": 1.38,
-      "estado": "Ganado",
-      "ganancia": 0.38
-    },
-    {
-      "deporte": "SOCCER",
-      "liga": "Serie A",
-      "fecha": "2026-11-23",
-      "duelo": "Internacional vs Vitoria",
-      "pick_principal": "🛡️ 1X (Local o Empate)",
-      "cuota": 1.2,
       "estado": "Perdido",
       "ganancia": -1.0
     }
