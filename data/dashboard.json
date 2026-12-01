@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 04:45 CST",
+  "updated_at": "2026-11-30 18:10 CST",
   "fecha_operativa": "2026-11-30",
   "kpis": {
     "ganados": 545,
@@ -8,7 +8,7 @@
     "win_rate": 58.7,
     "unidades_netas": -122.87,
     "roi_global": -13.2,
-    "picks_hoy": 2,
+    "picks_hoy": 3,
     "aperturas_activas": 18,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
@@ -16,8 +16,8 @@
     "props_true_floor_soccer_hoy": 0,
     "props_nba_hit_rate": 0.0,
     "props_true_floor_hit_rate": 0.0,
-    "props_nfl_hit_rate": 33.3,
-    "props_nfl_true_floor_hit_rate": 0.0,
+    "props_nfl_hit_rate": 61.5,
+    "props_nfl_true_floor_hit_rate": 100.0,
     "props_soccer_hit_rate": 0.0,
     "props_soccer_true_floor_hit_rate": 0.0
   },
@@ -56,36 +56,36 @@
     }
   },
   "props_calibracion_nfl": {
-    "auditados": 3,
-    "ganados": 1,
-    "perdidos": 2,
+    "auditados": 39,
+    "ganados": 24,
+    "perdidos": 15,
     "push": 0,
-    "hit_rate_pct": 33.3,
-    "unidades": -1.13,
-    "roi_pct": -37.7,
+    "hit_rate_pct": 61.5,
+    "unidades": 5.88,
+    "roi_pct": 15.1,
     "true_floor": {
-      "auditados": 0,
-      "ganados": 0,
+      "auditados": 2,
+      "ganados": 2,
       "perdidos": 0,
-      "hit_rate_pct": 0.0,
-      "unidades": 0.0,
-      "roi_pct": 0.0
+      "hit_rate_pct": 100.0,
+      "unidades": 1.74,
+      "roi_pct": 87.0
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 0,
-        "total": 0,
-        "pct": 0.0
+        "ganados": 3,
+        "total": 3,
+        "pct": 100.0
       },
       "75-79%": {
-        "ganados": 0,
-        "total": 0,
-        "pct": 0.0
+        "ganados": 5,
+        "total": 5,
+        "pct": 100.0
       },
       "80%+": {
-        "ganados": 0,
-        "total": 1,
-        "pct": 0.0
+        "ganados": 3,
+        "total": 8,
+        "pct": 37.5
       }
     }
   },
@@ -354,6 +354,51 @@
   "props_resumenes": [],
   "guiones": [],
   "picks_hoy": [
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-11-30",
+      "duelo": "CAR @ TB",
+      "pick_principal": "Ganador: CAR",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "84b6bfb2c035",
+      "equipo_a": "CAR",
+      "equipo_b": "TB",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "CAR",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "CAR +3.0",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 43.5 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap TB: -2.0 pts",
+        "linea_2": "Altas / Bajas: 43.5 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-11-19 01:03:56"
+      },
+      "fecha_corta": "30 Nov",
+      "hora_partido": "7:15 PM CST",
+      "fecha_hora": "30 Nov • 7:15 PM CST",
+      "commence_utc": "2026-12-01T01:15:00Z"
+    },
     {
       "deporte": "SOCCER",
       "liga": "Serie A",
