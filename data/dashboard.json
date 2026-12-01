@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 20:18 CST",
+  "updated_at": "2026-11-30 21:54 CST",
   "fecha_operativa": "2026-11-30",
   "kpis": {
     "ganados": 545,
@@ -8,8 +8,8 @@
     "win_rate": 58.7,
     "unidades_netas": -122.87,
     "roi_global": -13.2,
-    "picks_hoy": 3,
-    "aperturas_activas": 18,
+    "picks_hoy": 5,
+    "aperturas_activas": 20,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
@@ -355,6 +355,96 @@
   "guiones": [],
   "picks_hoy": [
     {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-11-30",
+      "duelo": "New Orleans Pelicans @ Sacramento Kings",
+      "pick_principal": "Ganador: New Orleans Pelicans",
+      "cuota": 1.5,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "2c453ee5d6be",
+      "equipo_a": "New Orleans Pelicans",
+      "equipo_b": "Sacramento Kings",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "New Orleans Pelicans",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "Sacramento Kings +6.5",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 226.0 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Sacramento Kings: +6.5 pts",
+        "linea_2": "Altas / Bajas: 226.0 pts",
+        "casino": "Pinnacle",
+        "captura": "2026-11-30 21:37:56"
+      },
+      "fecha_corta": "30 Nov",
+      "hora_partido": "9:00 PM CST",
+      "fecha_hora": "30 Nov • 9:00 PM CST",
+      "commence_utc": "2026-12-01T03:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-11-30",
+      "duelo": "Boston Celtics @ Dallas Mavericks",
+      "pick_principal": "Ganador: Boston Celtics",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "97fa02f6e0c0",
+      "equipo_a": "Boston Celtics",
+      "equipo_b": "Dallas Mavericks",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "Boston Celtics",
+        "prob": null
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "Dallas Mavericks +20.5",
+        "prob": null
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 227.5 pts",
+        "prob": null
+      },
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Dallas Mavericks: +20.5 pts",
+        "linea_2": "Altas / Bajas: 227.5 pts",
+        "casino": "FanDuel",
+        "captura": "2026-11-30 21:37:54"
+      },
+      "fecha_corta": "30 Nov",
+      "hora_partido": "7:00 PM CST",
+      "fecha_hora": "30 Nov • 7:00 PM CST",
+      "commence_utc": "2026-12-01T01:00:00Z"
+    },
+    {
       "deporte": "NFL",
       "liga": "NFL",
       "fecha": "2026-11-30",
@@ -483,6 +573,52 @@
     }
   ],
   "aperturas": [
+    {
+      "id": "27a43222ca54",
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-11-30",
+      "duelo": "Boston Celtics @ Dallas Mavericks",
+      "equipo_a": "Boston Celtics",
+      "equipo_b": "Dallas Mavericks",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "linea_1": "Hándicap Dallas Mavericks: +20.5 pts",
+      "linea_2": "Altas / Bajas: 227.5 pts",
+      "casino": "FanDuel",
+      "captura": "2026-11-30 21:37:54",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "30 Nov",
+      "hora_partido": "7:00 PM CST",
+      "fecha_hora": "30 Nov • 7:00 PM CST",
+      "commence_utc": "2026-12-01T01:00:00Z"
+    },
+    {
+      "id": "54fd2c064921",
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-11-30",
+      "duelo": "New Orleans Pelicans @ Sacramento Kings",
+      "equipo_a": "New Orleans Pelicans",
+      "equipo_b": "Sacramento Kings",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+      "linea_1": "Hándicap Sacramento Kings: +6.5 pts",
+      "linea_2": "Altas / Bajas: 226.0 pts",
+      "casino": "Pinnacle",
+      "captura": "2026-11-30 21:37:56",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "30 Nov",
+      "hora_partido": "9:00 PM CST",
+      "fecha_hora": "30 Nov • 9:00 PM CST",
+      "commence_utc": "2026-12-01T03:00:00Z"
+    },
     {
       "id": "d330e91ac4ef",
       "deporte": "NFL",
