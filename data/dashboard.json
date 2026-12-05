@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-05 10:12 CST",
+  "updated_at": "2026-12-05 10:42 CST",
   "fecha_operativa": "2026-12-05",
   "kpis": {
-    "ganados": 549,
-    "perdidos": 389,
+    "ganados": 551,
+    "perdidos": 387,
     "total_auditados": 938,
-    "win_rate": 58.5,
-    "unidades_netas": -129.82,
-    "roi_global": -13.8,
-    "picks_hoy": 0,
+    "win_rate": 58.7,
+    "unidades_netas": -126.43,
+    "roi_global": -13.5,
+    "picks_hoy": 2,
     "aperturas_activas": 52,
-    "props_true_floor_hoy": 0,
-    "props_true_floor_nba_hoy": 0,
+    "props_true_floor_hoy": 2,
+    "props_true_floor_nba_hoy": 2,
     "props_true_floor_nfl_hoy": 0,
     "props_true_floor_soccer_hoy": 0,
-    "props_nba_hit_rate": 57.0,
+    "props_nba_hit_rate": 58.4,
     "props_true_floor_hit_rate": 100.0,
     "props_nfl_hit_rate": 60.5,
     "props_nfl_true_floor_hit_rate": 100.0,
@@ -22,13 +22,13 @@
     "props_soccer_true_floor_hit_rate": 0.0
   },
   "props_calibracion_nba": {
-    "auditados": 93,
-    "ganados": 53,
-    "perdidos": 40,
+    "auditados": 101,
+    "ganados": 59,
+    "perdidos": 42,
     "push": 0,
-    "hit_rate_pct": 57.0,
-    "unidades": 5.94,
-    "roi_pct": 6.4,
+    "hit_rate_pct": 58.4,
+    "unidades": 7.47,
+    "roi_pct": 7.4,
     "true_floor": {
       "auditados": 4,
       "ganados": 4,
@@ -39,14 +39,14 @@
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 9,
-        "total": 14,
-        "pct": 64.3
+        "ganados": 12,
+        "total": 17,
+        "pct": 70.6
       },
       "75-79%": {
-        "ganados": 11,
-        "total": 18,
-        "pct": 61.1
+        "ganados": 12,
+        "total": 19,
+        "pct": 63.2
       },
       "80%+": {
         "ganados": 10,
@@ -187,12 +187,12 @@
   ],
   "resumen_deportes": {
     "NBA": {
-      "ganados": 184,
-      "perdidos": 97,
+      "ganados": 186,
+      "perdidos": 95,
       "total": 281,
-      "win_rate": 65.5,
-      "unidades": -12.73,
-      "roi": -4.5
+      "win_rate": 66.2,
+      "unidades": -9.34,
+      "roi": -3.3
     },
     "NFL": {
       "ganados": 90,
@@ -229,131 +229,555 @@
   },
   "curva_banca": [
     {
-      "fecha": "2026-11-04",
-      "unidades": -3.59
-    },
-    {
       "fecha": "2026-11-05",
-      "unidades": -3.34
+      "unidades": 0.25
     },
     {
       "fecha": "2026-11-06",
-      "unidades": -5.33
+      "unidades": -1.74
     },
     {
       "fecha": "2026-11-07",
-      "unidades": -5.35
+      "unidades": -1.76
     },
     {
       "fecha": "2026-11-08",
-      "unidades": -2.76
+      "unidades": 0.83
     },
     {
       "fecha": "2026-11-09",
-      "unidades": -1.41
+      "unidades": 2.18
     },
     {
       "fecha": "2026-11-10",
-      "unidades": -1.58
+      "unidades": 2.01
     },
     {
       "fecha": "2026-11-11",
-      "unidades": -2.72
+      "unidades": 0.87
     },
     {
       "fecha": "2026-11-12",
-      "unidades": -5.68
+      "unidades": -2.09
     },
     {
       "fecha": "2026-11-13",
-      "unidades": -7.53
+      "unidades": -3.94
     },
     {
       "fecha": "2026-11-14",
-      "unidades": -60.8
+      "unidades": -57.21
     },
     {
       "fecha": "2026-11-15",
-      "unidades": -85.12
+      "unidades": -81.53
     },
     {
       "fecha": "2026-11-16",
-      "unidades": -85.46
+      "unidades": -81.87
     },
     {
       "fecha": "2026-11-17",
-      "unidades": -95.54
+      "unidades": -91.95
     },
     {
       "fecha": "2026-11-18",
-      "unidades": -101.83
+      "unidades": -98.24
     },
     {
       "fecha": "2026-11-19",
-      "unidades": -103.05
+      "unidades": -99.46
     },
     {
       "fecha": "2026-11-20",
-      "unidades": -102.8
+      "unidades": -99.21
     },
     {
       "fecha": "2026-11-21",
-      "unidades": -106.74
+      "unidades": -103.15
     },
     {
       "fecha": "2026-11-22",
-      "unidades": -109.42
+      "unidades": -105.83
     },
     {
       "fecha": "2026-11-23",
-      "unidades": -112.43
+      "unidades": -108.84
     },
     {
       "fecha": "2026-11-24",
-      "unidades": -115.03
+      "unidades": -111.44
     },
     {
       "fecha": "2026-11-25",
-      "unidades": -112.51
+      "unidades": -108.92
     },
     {
       "fecha": "2026-11-26",
-      "unidades": -111.96
+      "unidades": -108.37
     },
     {
       "fecha": "2026-11-27",
-      "unidades": -109.01
+      "unidades": -105.42
     },
     {
       "fecha": "2026-11-28",
-      "unidades": -107.09
+      "unidades": -103.5
     },
     {
       "fecha": "2026-11-29",
-      "unidades": -106.69
+      "unidades": -103.1
     },
     {
       "fecha": "2026-11-30",
-      "unidades": -105.32
+      "unidades": -101.73
     },
     {
       "fecha": "2026-12-01",
-      "unidades": -110.05
+      "unidades": -106.46
     },
     {
       "fecha": "2026-12-02",
-      "unidades": -112.8
+      "unidades": -109.21
     },
     {
       "fecha": "2026-12-03",
-      "unidades": -113.27
+      "unidades": -109.68
+    },
+    {
+      "fecha": "2026-12-04",
+      "unidades": -108.29
     }
   ],
-  "diamantes": [],
-  "props": [],
-  "props_resumenes": [],
-  "guiones": [],
-  "picks_hoy": [],
+  "diamantes": [
+    {
+      "deporte": "NBA",
+      "titulo": "🛡️ CYPHER AI: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-05)",
+      "descripcion": "El **Filtro Maestro de Francotirador V14.0** analizó toda la cartelera y bloqueó el Boleto Diamante de hoy debido a **incertidumbre médica (GTD), desgaste de gira larga, riesgo de regresión 3PT, terna arbitral adversa o dinero Sharp en contra (RLM)**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay de Equipos hoy. Revisa los **True Floor Props** y los **Guiones de Control de Reloj** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radares Informativos (Solo Referencia Estadística)",
+          "valor": "• **Hándicap con mayor cobertura:** `Boston Celtics @ Detroit Pistons` ➡️ **Detroit Pistons +5.0** (`61.3%`)\n• **Total con mayor proyección:** `Memphis Grizzlies @ Portland Trail Blazers` ➡️ **MENOS DE (Under) 223.0** (`61.5%`)"
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "deporte": "NBA",
+      "partido": "Memphis Grizzlies @ Portland Trail Blazers",
+      "equipo": "Memphis Grizzlies",
+      "jugador": "Ty Jerome",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065733.png",
+      "pick": "Ty Jerome UNDER 20.5 Puntos",
+      "probabilidad": 77.9,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": true,
+      "cuota_real": 1.34,
+      "ratio_l10": "6/7",
+      "badge_floor": "🔒 TRUE FLOOR 6/7",
+      "pick_amigable": "Ty Jerome Menos de 20.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Memphis Grizzlies @ Portland Trail Blazers",
+      "equipo": "Memphis Grizzlies",
+      "jugador": "Cedric Coward",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4903027.png",
+      "pick": "Cedric Coward OVER 26.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 74.2,
+      "racha_l5": "🔴🟢🟢🟢🔴",
+      "es_true_floor": true,
+      "cuota_real": 1.87,
+      "ratio_l10": "8/10",
+      "badge_floor": "🔒 TRUE FLOOR 8/10",
+      "pick_amigable": "Cedric Coward Más de 26.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Boston Celtics @ Detroit Pistons",
+      "equipo": "Detroit Pistons",
+      "jugador": "Isaiah Joe",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4395702.png",
+      "pick": "Isaiah Joe OVER 22.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 78.1,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "Isaiah Joe Más de 22.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Boston Celtics @ Detroit Pistons",
+      "equipo": "Detroit Pistons",
+      "jugador": "Ausar Thompson",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4684742.png",
+      "pick": "Ausar Thompson OVER 20.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 75.4,
+      "racha_l5": "🟢🟢🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "9/10",
+      "badge_floor": "🛡️ SÓLIDO 9/10",
+      "pick_amigable": "Ausar Thompson Más de 20.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Memphis Grizzlies @ Portland Trail Blazers",
+      "equipo": "Portland Trail Blazers",
+      "jugador": "Ja Morant",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
+      "pick": "Ja Morant UNDER 18.5 Puntos",
+      "probabilidad": 75.3,
+      "racha_l5": "🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.36,
+      "ratio_l10": "2/3",
+      "badge_floor": "",
+      "pick_amigable": "Ja Morant Menos de 18.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Boston Celtics @ Detroit Pistons",
+      "equipo": "Boston Celtics",
+      "jugador": "Jayson Tatum",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
+      "pick": "Jayson Tatum UNDER 25.5 Puntos",
+      "probabilidad": 72.5,
+      "racha_l5": "🔴🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.36,
+      "ratio_l10": "6/9",
+      "badge_floor": "",
+      "pick_amigable": "Jayson Tatum Menos de 25.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Memphis Grizzlies @ Portland Trail Blazers",
+      "equipo": "Portland Trail Blazers",
+      "jugador": "Donovan Clingan",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5105565.png",
+      "pick": "Donovan Clingan OVER 23.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 59.5,
+      "racha_l5": "🔴🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/10",
+      "badge_floor": "",
+      "pick_amigable": "Donovan Clingan Más de 23.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Boston Celtics @ Detroit Pistons",
+      "equipo": "Boston Celtics",
+      "jugador": "Derrick White",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3078576.png",
+      "pick": "Derrick White OVER 18.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 58.2,
+      "racha_l5": "🔴🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/9",
+      "badge_floor": "",
+      "pick_amigable": "Derrick White Más de 18.5 Pts+Reb+Ast (PRA)"
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "NBA",
+      "texto": "**1. [Memphis Grizzlies]** `Ty Jerome UNDER 20.5 Puntos` (`🔒 TRUE FLOOR`) ➡️ **Prob: `77.9%`** (`@1.34` | Proy: `16.0` | 🟢🟢🟢🟢🟢)\n**2. [Memphis Grizzlies]** `Cedric Coward OVER 26.5 Pts+Reb+Ast (PRA)` (`🔒 TRUE FLOOR`) ➡️ **Prob: `74.2%`** (`@1.87` | Proy: `29.2` | 🔴🟢🟢🟢🔴)\n\n> 💰 **Cuota Real Combinada:** `2.50x` | **Prob. Conjunta Calibrada:** `57.8%` | **Stake:** `4.5%`"
+    }
+  ],
+  "guiones": [
+    {
+      "titulo": "🏀 #1 Boston Celtics @ Detroit Pistons — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Boston Celtics** toma el mando del partido (`53.4%` Prob Calibrada vs `🔴 DvP #1 Muro Defensivo (102.0 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Derrick White** y el soporte en tableros/creación de **Jayson Tatum** $\\rightarrow$ **Detroit Pistons** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Isaiah Joe**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Boston Celtics (ML)` (`53.4%`)\n  • 🔥 **Suceso 2 (Eje `Boston Celtics`):** `Derrick White OVER 18.5 Pts+Reb+Ast (PRA)` (Proy: `19.4` | `58.2%`)\n  • 🤝 **Suceso 3 (Sinergia `Boston Celtics`):** `Jayson Tatum UNDER 25.5 Puntos` (Proy: `21.9` | `72.5%`)\n  • 📡 **Suceso 4 (Persecución `Detroit Pistons`):** `Isaiah Joe OVER 22.5 Pts+Reb+Ast (PRA)` (Proy: `27.5` | `78.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`27.7%`** | Cuota Est: `5.50x` | Stake: `1.4%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #2 Memphis Grizzlies @ Portland Trail Blazers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Portland Trail Blazers** toma el mando del partido (`63.9%` Prob Calibrada vs `🔴 DvP #5 Muro Defensivo (107.2 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Donovan Clingan** y el soporte en tableros/creación de **Ja Morant** $\\rightarrow$ **Memphis Grizzlies** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Cedric Coward**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Portland Trail Blazers (ML)` (`63.9%`)\n  • 🔥 **Suceso 2 (Eje `Portland Trail Blazers`):** `Donovan Clingan OVER 23.5 Pts+Reb+Ast (PRA)` (Proy: `25.0` | `59.5%`)\n  • 🤝 **Suceso 3 (Sinergia `Portland Trail Blazers`):** `Ja Morant UNDER 18.5 Puntos` (Proy: `14.7` | `75.3%`)\n  • 📡 **Suceso 4 (Persecución `Memphis Grizzlies`):** `Cedric Coward OVER 26.5 Pts+Reb+Ast (PRA)` (Proy: `29.2` | `74.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`32.2%`** | Cuota Est: `5.50x` | Stake: `2.1%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [Memphis Grizzlies @ Portland Trail Blazers]** `Gana Portland Trail Blazers + Donovan Clingan OVER 23.5 Pts+Reb+Ast (PRA) (Portland Trail Blazers) + Cedric Coward OVER 26.5 Pts+Reb+Ast (PRA) (Memphis Grizzlies)`\n   └ 🎯 **Prob. SGP Correlacionada:** `32.2%` | **Stake Sugerido:** `2.1%`\n**2. [Boston Celtics @ Detroit Pistons]** `Gana Boston Celtics + Derrick White OVER 18.5 Pts+Reb+Ast (PRA) (Boston Celtics) + Isaiah Joe OVER 22.5 Pts+Reb+Ast (PRA) (Detroit Pistons)`\n   └ 🎯 **Prob. SGP Correlacionada:** `27.7%` | **Stake Sugerido:** `1.4%`",
+      "deporte": "NBA"
+    }
+  ],
+  "picks_hoy": [
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-05",
+      "duelo": "Memphis Grizzlies @ Portland Trail Blazers",
+      "pick_principal": "Ganador: Portland Trail Blazers",
+      "cuota": 1.57,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "3e57d696c5dc",
+      "equipo_a": "Memphis Grizzlies",
+      "equipo_b": "Portland Trail Blazers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Portland Trail Blazers:** `🔴 DvP #8 Muro Defensivo (108.8 PA)` | eFG `49.5%` • 3PAr `49%` • Pintura `48p` (`⚖️ Zonas Balanceadas`)\n> **Memphis Grizzlies:** `🔴 DvP #5 Muro Defensivo (107.2 PA)` | eFG `50.2%` • 3PAr `45%` • Pintura `45p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "Portland Trail Blazers",
+        "prob": 63.9
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 223.0 pts",
+        "prob": 61.5
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "Portland Trail Blazers -4.5",
+        "prob": 50.6
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Memphis Grizzlies @ Portland Trail Blazers",
+          "equipo": "Memphis Grizzlies",
+          "jugador": "Ty Jerome",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065733.png",
+          "pick": "Ty Jerome UNDER 20.5 Puntos",
+          "probabilidad": 77.9,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.34,
+          "ratio_l10": "6/7",
+          "badge_floor": "🔒 TRUE FLOOR 6/7",
+          "pick_amigable": "Ty Jerome Menos de 20.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Memphis Grizzlies @ Portland Trail Blazers",
+          "equipo": "Memphis Grizzlies",
+          "jugador": "Cedric Coward",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4903027.png",
+          "pick": "Cedric Coward OVER 26.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 74.2,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "8/10",
+          "badge_floor": "🔒 TRUE FLOOR 8/10",
+          "pick_amigable": "Cedric Coward Más de 26.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Memphis Grizzlies @ Portland Trail Blazers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Ja Morant",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
+          "pick": "Ja Morant UNDER 18.5 Puntos",
+          "probabilidad": 75.3,
+          "racha_l5": "🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.36,
+          "ratio_l10": "2/3",
+          "badge_floor": "",
+          "pick_amigable": "Ja Morant Menos de 18.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Memphis Grizzlies @ Portland Trail Blazers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Donovan Clingan",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5105565.png",
+          "pick": "Donovan Clingan OVER 23.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 59.5,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/10",
+          "badge_floor": "",
+          "pick_amigable": "Donovan Clingan Más de 23.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #2 Memphis Grizzlies @ Portland Trail Blazers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Portland Trail Blazers** toma el mando del partido (`63.9%` Prob Calibrada vs `🔴 DvP #5 Muro Defensivo (107.2 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Donovan Clingan** y el soporte en tableros/creación de **Ja Morant** $\\rightarrow$ **Memphis Grizzlies** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Cedric Coward**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Portland Trail Blazers (ML)` (`63.9%`)\n  • 🔥 **Suceso 2 (Eje `Portland Trail Blazers`):** `Donovan Clingan OVER 23.5 Pts+Reb+Ast (PRA)` (Proy: `25.0` | `59.5%`)\n  • 🤝 **Suceso 3 (Sinergia `Portland Trail Blazers`):** `Ja Morant UNDER 18.5 Puntos` (Proy: `14.7` | `75.3%`)\n  • 📡 **Suceso 4 (Persecución `Memphis Grizzlies`):** `Cedric Coward OVER 26.5 Pts+Reb+Ast (PRA)` (Proy: `29.2` | `74.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`32.2%`** | Cuota Est: `5.50x` | Stake: `2.1%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Memphis Grizzlies @ Portland Trail Blazers]** `Gana Portland Trail Blazers + Donovan Clingan OVER 23.5 Pts+Reb+Ast (PRA) (Portland Trail Blazers) + Cedric Coward OVER 26.5 Pts+Reb+Ast (PRA) (Memphis Grizzlies)`\n   └ 🎯 **Prob. SGP Correlacionada:** `32.2%` | **Stake Sugerido:** `2.1%`\n**2. [Boston Celtics @ Detroit Pistons]** `Gana Boston Celtics + Derrick White OVER 18.5 Pts+Reb+Ast (PRA) (Boston Celtics) + Isaiah Joe OVER 22.5 Pts+Reb+Ast (PRA) (Detroit Pistons)`\n   └ 🎯 **Prob. SGP Correlacionada:** `27.7%` | **Stake Sugerido:** `1.4%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Portland Trail Blazers: -3.5 pts",
+        "linea_2": "Altas / Bajas: 223.0 pts",
+        "casino": "Pinnacle",
+        "captura": "2026-12-05 08:00:03"
+      },
+      "fecha_corta": "05 Dic",
+      "hora_partido": "9:00 PM CST",
+      "fecha_hora": "05 Dic • 9:00 PM CST",
+      "commence_utc": "2026-12-06T03:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-05",
+      "duelo": "Boston Celtics @ Detroit Pistons",
+      "pick_principal": "Ganador: Boston Celtics",
+      "cuota": 1.51,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "8a4daa2122b5",
+      "equipo_a": "Boston Celtics",
+      "equipo_b": "Detroit Pistons",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Detroit Pistons:** `🔴 DvP #1 Muro Defensivo (102.0 PA)` | eFG `53.4%` • 3PAr `47%` • Pintura `41p` (`🎯 Lluvia 3PT Abierta`)\n> **Boston Celtics:** `🔴 DvP #2 Muro Defensivo (104.4 PA)` | eFG `55.0%` • 3PAr `47%` • Pintura `42p` (`🎯 Lluvia 3PT Abierta`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "Detroit Pistons +5.0",
+        "prob": 61.3
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "Boston Celtics",
+        "prob": 53.4
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 207.0 pts",
+        "prob": 53.3
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Detroit Pistons",
+          "equipo": "Detroit Pistons",
+          "jugador": "Isaiah Joe",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4395702.png",
+          "pick": "Isaiah Joe OVER 22.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 78.1,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Isaiah Joe Más de 22.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Detroit Pistons",
+          "equipo": "Detroit Pistons",
+          "jugador": "Ausar Thompson",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4684742.png",
+          "pick": "Ausar Thompson OVER 20.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 75.4,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "9/10",
+          "badge_floor": "🛡️ SÓLIDO 9/10",
+          "pick_amigable": "Ausar Thompson Más de 20.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Detroit Pistons",
+          "equipo": "Boston Celtics",
+          "jugador": "Jayson Tatum",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
+          "pick": "Jayson Tatum UNDER 25.5 Puntos",
+          "probabilidad": 72.5,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.36,
+          "ratio_l10": "6/9",
+          "badge_floor": "",
+          "pick_amigable": "Jayson Tatum Menos de 25.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Detroit Pistons",
+          "equipo": "Boston Celtics",
+          "jugador": "Derrick White",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3078576.png",
+          "pick": "Derrick White OVER 18.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 58.2,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/9",
+          "badge_floor": "",
+          "pick_amigable": "Derrick White Más de 18.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #1 Boston Celtics @ Detroit Pistons — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Boston Celtics** toma el mando del partido (`53.4%` Prob Calibrada vs `🔴 DvP #1 Muro Defensivo (102.0 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Derrick White** y el soporte en tableros/creación de **Jayson Tatum** $\\rightarrow$ **Detroit Pistons** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Isaiah Joe**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Boston Celtics (ML)` (`53.4%`)\n  • 🔥 **Suceso 2 (Eje `Boston Celtics`):** `Derrick White OVER 18.5 Pts+Reb+Ast (PRA)` (Proy: `19.4` | `58.2%`)\n  • 🤝 **Suceso 3 (Sinergia `Boston Celtics`):** `Jayson Tatum UNDER 25.5 Puntos` (Proy: `21.9` | `72.5%`)\n  • 📡 **Suceso 4 (Persecución `Detroit Pistons`):** `Isaiah Joe OVER 22.5 Pts+Reb+Ast (PRA)` (Proy: `27.5` | `78.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`27.7%`** | Cuota Est: `5.50x` | Stake: `1.4%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Memphis Grizzlies @ Portland Trail Blazers]** `Gana Portland Trail Blazers + Donovan Clingan OVER 23.5 Pts+Reb+Ast (PRA) (Portland Trail Blazers) + Cedric Coward OVER 26.5 Pts+Reb+Ast (PRA) (Memphis Grizzlies)`\n   └ 🎯 **Prob. SGP Correlacionada:** `32.2%` | **Stake Sugerido:** `2.1%`\n**2. [Boston Celtics @ Detroit Pistons]** `Gana Boston Celtics + Derrick White OVER 18.5 Pts+Reb+Ast (PRA) (Boston Celtics) + Isaiah Joe OVER 22.5 Pts+Reb+Ast (PRA) (Detroit Pistons)`\n   └ 🎯 **Prob. SGP Correlacionada:** `27.7%` | **Stake Sugerido:** `1.4%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Detroit Pistons: +5.0 pts",
+        "linea_2": "Altas / Bajas: 207.0 pts",
+        "casino": "Pinnacle",
+        "captura": "2026-12-05 08:00:03"
+      },
+      "fecha_corta": "05 Dic",
+      "hora_partido": "6:30 PM CST",
+      "fecha_hora": "05 Dic • 6:30 PM CST",
+      "commence_utc": "2026-12-06T00:30:00Z"
+    }
+  ],
   "aperturas": [
     {
       "id": "0185b64353d6",
@@ -370,8 +794,88 @@
       "linea_2": "Altas / Bajas: 207.0 pts",
       "casino": "Pinnacle",
       "captura": "2026-12-05 08:00:03",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Detroit Pistons",
+          "equipo": "Detroit Pistons",
+          "jugador": "Isaiah Joe",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4395702.png",
+          "pick": "Isaiah Joe OVER 22.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 78.1,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Isaiah Joe Más de 22.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Detroit Pistons",
+          "equipo": "Detroit Pistons",
+          "jugador": "Ausar Thompson",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4684742.png",
+          "pick": "Ausar Thompson OVER 20.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 75.4,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "9/10",
+          "badge_floor": "🛡️ SÓLIDO 9/10",
+          "pick_amigable": "Ausar Thompson Más de 20.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Detroit Pistons",
+          "equipo": "Boston Celtics",
+          "jugador": "Jayson Tatum",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
+          "pick": "Jayson Tatum UNDER 25.5 Puntos",
+          "probabilidad": 72.5,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.36,
+          "ratio_l10": "6/9",
+          "badge_floor": "",
+          "pick_amigable": "Jayson Tatum Menos de 25.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Detroit Pistons",
+          "equipo": "Boston Celtics",
+          "jugador": "Derrick White",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3078576.png",
+          "pick": "Derrick White OVER 18.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 58.2,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/9",
+          "badge_floor": "",
+          "pick_amigable": "Derrick White Más de 18.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #1 Boston Celtics @ Detroit Pistons — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Boston Celtics** toma el mando del partido (`53.4%` Prob Calibrada vs `🔴 DvP #1 Muro Defensivo (102.0 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Derrick White** y el soporte en tableros/creación de **Jayson Tatum** $\\rightarrow$ **Detroit Pistons** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Isaiah Joe**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Boston Celtics (ML)` (`53.4%`)\n  • 🔥 **Suceso 2 (Eje `Boston Celtics`):** `Derrick White OVER 18.5 Pts+Reb+Ast (PRA)` (Proy: `19.4` | `58.2%`)\n  • 🤝 **Suceso 3 (Sinergia `Boston Celtics`):** `Jayson Tatum UNDER 25.5 Puntos` (Proy: `21.9` | `72.5%`)\n  • 📡 **Suceso 4 (Persecución `Detroit Pistons`):** `Isaiah Joe OVER 22.5 Pts+Reb+Ast (PRA)` (Proy: `27.5` | `78.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`27.7%`** | Cuota Est: `5.50x` | Stake: `1.4%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Memphis Grizzlies @ Portland Trail Blazers]** `Gana Portland Trail Blazers + Donovan Clingan OVER 23.5 Pts+Reb+Ast (PRA) (Portland Trail Blazers) + Cedric Coward OVER 26.5 Pts+Reb+Ast (PRA) (Memphis Grizzlies)`\n   └ 🎯 **Prob. SGP Correlacionada:** `32.2%` | **Stake Sugerido:** `2.1%`\n**2. [Boston Celtics @ Detroit Pistons]** `Gana Boston Celtics + Derrick White OVER 18.5 Pts+Reb+Ast (PRA) (Boston Celtics) + Isaiah Joe OVER 22.5 Pts+Reb+Ast (PRA) (Detroit Pistons)`\n   └ 🎯 **Prob. SGP Correlacionada:** `27.7%` | **Stake Sugerido:** `1.4%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "05 Dic",
       "hora_partido": "6:30 PM CST",
@@ -393,8 +897,88 @@
       "linea_2": "Altas / Bajas: 223.0 pts",
       "casino": "Pinnacle",
       "captura": "2026-12-05 08:00:03",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Memphis Grizzlies @ Portland Trail Blazers",
+          "equipo": "Memphis Grizzlies",
+          "jugador": "Ty Jerome",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065733.png",
+          "pick": "Ty Jerome UNDER 20.5 Puntos",
+          "probabilidad": 77.9,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.34,
+          "ratio_l10": "6/7",
+          "badge_floor": "🔒 TRUE FLOOR 6/7",
+          "pick_amigable": "Ty Jerome Menos de 20.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Memphis Grizzlies @ Portland Trail Blazers",
+          "equipo": "Memphis Grizzlies",
+          "jugador": "Cedric Coward",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4903027.png",
+          "pick": "Cedric Coward OVER 26.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 74.2,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "8/10",
+          "badge_floor": "🔒 TRUE FLOOR 8/10",
+          "pick_amigable": "Cedric Coward Más de 26.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Memphis Grizzlies @ Portland Trail Blazers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Ja Morant",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
+          "pick": "Ja Morant UNDER 18.5 Puntos",
+          "probabilidad": 75.3,
+          "racha_l5": "🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.36,
+          "ratio_l10": "2/3",
+          "badge_floor": "",
+          "pick_amigable": "Ja Morant Menos de 18.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Memphis Grizzlies @ Portland Trail Blazers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Donovan Clingan",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5105565.png",
+          "pick": "Donovan Clingan OVER 23.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 59.5,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/10",
+          "badge_floor": "",
+          "pick_amigable": "Donovan Clingan Más de 23.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #2 Memphis Grizzlies @ Portland Trail Blazers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Portland Trail Blazers** toma el mando del partido (`63.9%` Prob Calibrada vs `🔴 DvP #5 Muro Defensivo (107.2 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Donovan Clingan** y el soporte en tableros/creación de **Ja Morant** $\\rightarrow$ **Memphis Grizzlies** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Cedric Coward**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Portland Trail Blazers (ML)` (`63.9%`)\n  • 🔥 **Suceso 2 (Eje `Portland Trail Blazers`):** `Donovan Clingan OVER 23.5 Pts+Reb+Ast (PRA)` (Proy: `25.0` | `59.5%`)\n  • 🤝 **Suceso 3 (Sinergia `Portland Trail Blazers`):** `Ja Morant UNDER 18.5 Puntos` (Proy: `14.7` | `75.3%`)\n  • 📡 **Suceso 4 (Persecución `Memphis Grizzlies`):** `Cedric Coward OVER 26.5 Pts+Reb+Ast (PRA)` (Proy: `29.2` | `74.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`32.2%`** | Cuota Est: `5.50x` | Stake: `2.1%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Memphis Grizzlies @ Portland Trail Blazers]** `Gana Portland Trail Blazers + Donovan Clingan OVER 23.5 Pts+Reb+Ast (PRA) (Portland Trail Blazers) + Cedric Coward OVER 26.5 Pts+Reb+Ast (PRA) (Memphis Grizzlies)`\n   └ 🎯 **Prob. SGP Correlacionada:** `32.2%` | **Stake Sugerido:** `2.1%`\n**2. [Boston Celtics @ Detroit Pistons]** `Gana Boston Celtics + Derrick White OVER 18.5 Pts+Reb+Ast (PRA) (Boston Celtics) + Isaiah Joe OVER 22.5 Pts+Reb+Ast (PRA) (Detroit Pistons)`\n   └ 🎯 **Prob. SGP Correlacionada:** `27.7%` | **Stake Sugerido:** `1.4%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "05 Dic",
       "hora_partido": "9:00 PM CST",
@@ -1556,6 +2140,26 @@
     {
       "deporte": "NBA",
       "liga": "NBA",
+      "fecha": "2026-12-04",
+      "duelo": "San Antonio Spurs @ Dallas Mavericks",
+      "pick_principal": "Ganador: San Antonio Spurs",
+      "cuota": 1.34,
+      "estado": "Ganado",
+      "ganancia": 0.34
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-04",
+      "duelo": "Philadelphia 76ers @ Atlanta Hawks",
+      "pick_principal": "Ganador: Atlanta Hawks",
+      "cuota": 2.05,
+      "estado": "Ganado",
+      "ganancia": 1.05
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
       "fecha": "2026-12-03",
       "duelo": "Utah Jazz @ Portland Trail Blazers",
       "pick_principal": "Ganador: Portland Trail Blazers",
@@ -2332,26 +2936,6 @@
       "cuota": 1.3,
       "estado": "Ganado",
       "ganancia": 0.3
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-11-24",
-      "duelo": "Dallas Mavericks @ Denver Nuggets",
-      "pick_principal": "Ganador: Denver Nuggets",
-      "cuota": 1.38,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-11-24",
-      "duelo": "Boston Celtics @ Washington Wizards",
-      "pick_principal": "Ganador: Boston Celtics",
-      "cuota": 1.26,
-      "estado": "Ganado",
-      "ganancia": 0.26
     }
   ]
 }
