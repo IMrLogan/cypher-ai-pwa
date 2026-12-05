@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 10:42 CST",
+  "updated_at": "2026-12-05 11:12 CST",
   "fecha_operativa": "2026-12-05",
   "kpis": {
     "ganados": 551,
@@ -16,7 +16,7 @@
     "props_true_floor_soccer_hoy": 0,
     "props_nba_hit_rate": 58.4,
     "props_true_floor_hit_rate": 100.0,
-    "props_nfl_hit_rate": 60.5,
+    "props_nfl_hit_rate": 58.7,
     "props_nfl_true_floor_hit_rate": 100.0,
     "props_soccer_hit_rate": 0.0,
     "props_soccer_true_floor_hit_rate": 0.0
@@ -56,13 +56,13 @@
     }
   },
   "props_calibracion_nfl": {
-    "auditados": 43,
-    "ganados": 26,
-    "perdidos": 17,
+    "auditados": 46,
+    "ganados": 27,
+    "perdidos": 19,
     "push": 0,
-    "hit_rate_pct": 60.5,
-    "unidades": 5.62,
-    "roi_pct": 13.1,
+    "hit_rate_pct": 58.7,
+    "unidades": 4.05,
+    "roi_pct": 8.8,
     "true_floor": {
       "auditados": 2,
       "ganados": 2,
@@ -74,8 +74,8 @@
     "cubetas": {
       "70-74%": {
         "ganados": 4,
-        "total": 5,
-        "pct": 80.0
+        "total": 6,
+        "pct": 66.7
       },
       "75-79%": {
         "ganados": 5,
