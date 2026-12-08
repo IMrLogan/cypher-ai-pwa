@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08 02:29 CST",
+  "updated_at": "2026-12-08 04:42 CST",
   "fecha_operativa": "2026-12-08",
   "kpis": {
-    "ganados": 552,
-    "perdidos": 384,
-    "total_auditados": 936,
-    "win_rate": 59.0,
-    "unidades_netas": -123.03,
+    "ganados": 547,
+    "perdidos": 381,
+    "total_auditados": 928,
+    "win_rate": 58.9,
+    "unidades_netas": -121.63,
     "roi_global": -13.1,
-    "picks_hoy": 38,
+    "picks_hoy": 46,
     "aperturas_activas": 77,
-    "props_true_floor_hoy": 0,
+    "props_true_floor_hoy": 6,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
-    "props_true_floor_soccer_hoy": 0,
+    "props_true_floor_soccer_hoy": 6,
     "props_nba_hit_rate": 56.3,
     "props_true_floor_hit_rate": 83.3,
     "props_nfl_hit_rate": 58.9,
     "props_nfl_true_floor_hit_rate": 100.0,
-    "props_soccer_hit_rate": 0.0,
-    "props_soccer_true_floor_hit_rate": 0.0
+    "props_soccer_hit_rate": 45.9,
+    "props_soccer_true_floor_hit_rate": 83.3
   },
   "props_calibracion_nba": {
     "auditados": 135,
@@ -90,28 +90,28 @@
     }
   },
   "props_calibracion_soccer": {
-    "auditados": 0,
-    "ganados": 0,
-    "perdidos": 0,
-    "push": 0,
-    "hit_rate_pct": 0.0,
-    "unidades": 0.0,
-    "roi_pct": 0.0,
+    "auditados": 37,
+    "ganados": 17,
+    "perdidos": 20,
+    "push": 3,
+    "hit_rate_pct": 45.9,
+    "unidades": -10.7,
+    "roi_pct": -28.9,
     "true_floor": {
-      "auditados": 0,
-      "ganados": 0,
-      "perdidos": 0,
-      "hit_rate_pct": 0.0,
-      "unidades": 0.0,
-      "roi_pct": 0.0
+      "auditados": 6,
+      "ganados": 5,
+      "perdidos": 1,
+      "hit_rate_pct": 83.3,
+      "unidades": 0.25,
+      "roi_pct": 4.2
     },
     "mercados": {
       "sot_05": {
         "label": "🎯 Tiros al Arco 0.5+",
-        "ganados": 0,
-        "total": 0,
-        "pct": 0.0,
-        "unidades": 0.0
+        "ganados": 13,
+        "total": 21,
+        "pct": 61.9,
+        "unidades": -3.88
       },
       "sot_15": {
         "label": "🎯 Tiros al Arco 1.5+",
@@ -122,34 +122,34 @@
       },
       "goal_or_assist": {
         "label": "🤝 Anota o Asiste",
-        "ganados": 0,
-        "total": 0,
-        "pct": 0.0,
-        "unidades": 0.0
+        "ganados": 2,
+        "total": 5,
+        "pct": 40.0,
+        "unidades": -0.42
       },
       "anytime_goal": {
         "label": "⚽ Anota Gol",
-        "ganados": 0,
-        "total": 0,
-        "pct": 0.0,
-        "unidades": 0.0
+        "ganados": 2,
+        "total": 11,
+        "pct": 18.2,
+        "unidades": -6.4
       }
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 0,
-        "total": 0,
-        "pct": 0.0
+        "ganados": 5,
+        "total": 6,
+        "pct": 83.3
       },
       "75-79%": {
-        "ganados": 0,
-        "total": 0,
-        "pct": 0.0
+        "ganados": 3,
+        "total": 3,
+        "pct": 100.0
       },
       "80%+": {
-        "ganados": 0,
-        "total": 0,
-        "pct": 0.0
+        "ganados": 1,
+        "total": 1,
+        "pct": 100.0
       }
     }
   },
@@ -231,12 +231,12 @@
       "roi": 0.0
     },
     "SOCCER": {
-      "ganados": 226,
-      "perdidos": 166,
-      "total": 392,
-      "win_rate": 57.7,
-      "unidades": -104.46,
-      "roi": -26.6
+      "ganados": 221,
+      "perdidos": 163,
+      "total": 384,
+      "win_rate": 57.6,
+      "unidades": -103.06,
+      "roi": -26.8
     },
     "TENNIS": {
       "ganados": 1,
@@ -258,123 +258,123 @@
   "curva_banca": [
     {
       "fecha": "2026-11-07",
-      "unidades": -0.02
-    },
-    {
-      "fecha": "2026-11-08",
-      "unidades": 2.57
-    },
-    {
-      "fecha": "2026-11-09",
-      "unidades": 3.92
-    },
-    {
-      "fecha": "2026-11-10",
-      "unidades": 3.75
-    },
-    {
-      "fecha": "2026-11-11",
-      "unidades": 2.61
-    },
-    {
-      "fecha": "2026-11-12",
       "unidades": -0.35
     },
     {
+      "fecha": "2026-11-08",
+      "unidades": 2.24
+    },
+    {
+      "fecha": "2026-11-09",
+      "unidades": 3.59
+    },
+    {
+      "fecha": "2026-11-10",
+      "unidades": 3.42
+    },
+    {
+      "fecha": "2026-11-11",
+      "unidades": 2.28
+    },
+    {
+      "fecha": "2026-11-12",
+      "unidades": -0.68
+    },
+    {
       "fecha": "2026-11-13",
-      "unidades": -2.2
+      "unidades": -2.53
     },
     {
       "fecha": "2026-11-14",
-      "unidades": -55.47
+      "unidades": -55.8
     },
     {
       "fecha": "2026-11-15",
-      "unidades": -79.79
+      "unidades": -80.12
     },
     {
       "fecha": "2026-11-16",
-      "unidades": -80.13
+      "unidades": -80.46
     },
     {
       "fecha": "2026-11-17",
-      "unidades": -90.21
+      "unidades": -90.54
     },
     {
       "fecha": "2026-11-18",
-      "unidades": -96.5
+      "unidades": -96.83
     },
     {
       "fecha": "2026-11-19",
-      "unidades": -97.72
+      "unidades": -98.05
     },
     {
       "fecha": "2026-11-20",
-      "unidades": -97.47
+      "unidades": -97.8
     },
     {
       "fecha": "2026-11-21",
-      "unidades": -101.41
+      "unidades": -101.74
     },
     {
       "fecha": "2026-11-22",
-      "unidades": -104.09
+      "unidades": -104.42
     },
     {
       "fecha": "2026-11-23",
-      "unidades": -107.1
+      "unidades": -107.43
     },
     {
       "fecha": "2026-11-24",
-      "unidades": -109.7
+      "unidades": -110.03
     },
     {
       "fecha": "2026-11-25",
-      "unidades": -107.18
+      "unidades": -107.51
     },
     {
       "fecha": "2026-11-26",
-      "unidades": -106.63
+      "unidades": -106.96
     },
     {
       "fecha": "2026-11-27",
-      "unidades": -103.68
+      "unidades": -104.01
     },
     {
       "fecha": "2026-11-28",
-      "unidades": -101.76
+      "unidades": -102.09
     },
     {
       "fecha": "2026-11-29",
-      "unidades": -101.36
+      "unidades": -101.69
     },
     {
       "fecha": "2026-11-30",
-      "unidades": -99.99
+      "unidades": -100.32
     },
     {
       "fecha": "2026-12-01",
-      "unidades": -104.72
+      "unidades": -105.05
     },
     {
       "fecha": "2026-12-02",
-      "unidades": -107.47
+      "unidades": -107.8
     },
     {
       "fecha": "2026-12-03",
-      "unidades": -107.94
+      "unidades": -108.27
     },
     {
       "fecha": "2026-12-04",
-      "unidades": -106.55
+      "unidades": -106.88
     },
     {
       "fecha": "2026-12-05",
-      "unidades": -107.04
+      "unidades": -107.37
     },
     {
       "fecha": "2026-12-06",
-      "unidades": -106.56
+      "unidades": -106.89
     }
   ],
   "diamantes": [
@@ -409,10 +409,610 @@
           "valor": "**Mercado Draftea:** Total de Goles (Ottawa Senators)\n`Ottawa Senators Más de 2.5 Goles` ➡️ **Prob:** `68.3%` | **Cuota:** `1.55` | **Edge:** `+16.3%`"
         }
       ]
+    },
+    {
+      "deporte": "SOCCER",
+      "titulo": "💎 CYPHER AI SOCCER V11.1: FILTRO MAESTRO 'PICKS DIAMANTE' (2026-12-08)",
+      "descripcion": "Selección institucional de **Francotirador V11.1 (Cuota >= `1.55` y `+EV` Obligatorio)**. Solo aparecen partidos que superaron **Dixon-Coles + XGBoost Universal, Pinnacle Sharp Steam y Escudo RLM**.",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 BOLETO INSIGNIA: PARLAY DIAMANTE VIP (3 SELECCIONES BLINDADAS)",
+          "valor": "**1. Bayern München vs Slavia Praha** (UEFA Champions League) — `💎💎💎 DIAMANTE PURO (Grado A+)`\n> 🎯 **Pick Diamante:** `⚽ Menos de 2.5 Goles` (`58.4%` Prob IA | Cuota: `4.50` | 🔥 `+162.7% EV`)\n> 🛡️ **Auditoría 3 Compuertas:** Ensemble V11 `58.4%` | Piernas Frescas + Ataque Estable\n> ⭐ **Prop Ancla del Juego:** `Slavia Praha OVER 0.5 Goles (Anota Gol) (Proy: 1.0 | Prob: 87.0%)`\n\n**2. Villarreal vs Sabah FA** (UEFA Champions League) — `💎💎💎 DIAMANTE PURO (Grado A+)`\n> 🎯 **Pick Diamante:** `⚽ Menos de 2.5 Goles` (`55.0%` Prob IA | Cuota: `4.20` | 🔥 `+131.1% EV`)\n> 🛡️ **Auditoría 3 Compuertas:** Ensemble V11 `55.0%` | Piernas Frescas + Ataque Estable\n> ⭐ **Prop Ancla del Juego:** `Sabah FA OVER 0.5 Goles (Anota Gol) (Proy: 1.1 | Prob: 87.0%)`\n\n**3. Manchester United vs RB Leipzig** (UEFA Champions League) — `💎💎💎 DIAMANTE PURO (Grado A+)`\n> 🎯 **Pick Diamante:** `⚽ Menos de 2.5 Goles` (`58.4%` Prob IA | Cuota: `3.51` | 🔥 `+104.9% EV`)\n> 🛡️ **Auditoría 3 Compuertas:** Ensemble V11 `58.4%` | Piernas Frescas + Ataque Estable\n> ⭐ **Prop Ancla del Juego:** `Erling Haaland OVER 0.5 Tiros al Arco (λ: 2.69 | Prob: 86.5% @1.22)`"
+        },
+        {
+          "titulo": "💰 Matemática del Boleto Diamante",
+          "valor": "> **Cuota Total:** `66.34x`\n> **Probabilidad Conjunta Real:** `18.8%`\n> **Stake Institucional Sugerido:** `3.2%` del Bankroll *(Se recomienda jugar también cada Bala de Plata en derecho)*"
+        },
+        {
+          "titulo": "📌 Radar Rápido de Mercados Especiales (Líderes del Día)",
+          "valor": "• **Mejor Ambos Anotan:** `AEK Athens FC vs Galatasaray` ➡️ **SÍ** (`54.8%`)\n• **Mejor Línea de Goles:** `AEK Athens FC vs Galatasaray` ➡️ **Más de 1.5 Goles** (`71.8%`)\n• **Mejor Pick Córners:** `Barcelona vs Manchester City` ➡️ **Córners Menos de 9.5** (`53.3%`)\n• **Mejor Pick Tarjetas:** `AS Roma vs Sporting CP` ➡️ **Tarjetas Más de 4.5** (`70.8%`)"
+        }
+      ]
     }
   ],
-  "props": [],
-  "props_resumenes": [],
+  "props": [
+    {
+      "deporte": "SOCCER",
+      "partido": "AS Roma vs Sporting CP",
+      "equipo": "Sporting CP",
+      "jugador": "Luis Suárez",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/272722.png",
+      "pick": "Luis Suárez OVER 0.5 Tiros al Arco",
+      "probabilidad": 85.9,
+      "racha_l5": "6G/0A/10SOT",
+      "es_true_floor": true,
+      "cuota_real": 1.22,
+      "badge_floor": "🔒 TRUE FLOOR",
+      "pick_amigable": "Luis Suárez Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.96
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Napoli vs Club Brugge KV",
+      "equipo": "Club Brugge KV",
+      "jugador": "Nicolo Tresoldi",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/335201.png",
+      "pick": "Nicolo Tresoldi OVER 0.5 Tiros al Arco",
+      "probabilidad": 83.2,
+      "racha_l5": "5G/0A/9SOT",
+      "es_true_floor": true,
+      "cuota_real": 1.22,
+      "badge_floor": "🔒 TRUE FLOOR",
+      "pick_amigable": "Nicolo Tresoldi Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.78
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "AS Roma vs Sporting CP",
+      "equipo": "AS Roma",
+      "jugador": "Donyell Malen",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/259481.png",
+      "pick": "Donyell Malen OVER 0.5 Tiros al Arco",
+      "probabilidad": 83.0,
+      "racha_l5": "5G/2A/9SOT",
+      "es_true_floor": true,
+      "cuota_real": 1.22,
+      "badge_floor": "🔒 TRUE FLOOR",
+      "pick_amigable": "Donyell Malen Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.77
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Aston Villa vs Paris Saint Germain",
+      "equipo": "Aston Villa",
+      "jugador": "Nicolas Jackson",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/308524.png",
+      "pick": "Nicolas Jackson OVER 0.5 Tiros al Arco",
+      "probabilidad": 79.3,
+      "racha_l5": "3G/0A/8SOT",
+      "es_true_floor": true,
+      "cuota_real": 1.22,
+      "badge_floor": "🔒 TRUE FLOOR",
+      "pick_amigable": "Nicolas Jackson Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.58
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Barcelona vs Manchester City",
+      "equipo": "Barcelona",
+      "jugador": "Anthony Gordon",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/268782.png",
+      "pick": "Anthony Gordon OVER 0.5 Tiros al Arco",
+      "probabilidad": 79.2,
+      "racha_l5": "3G/0A/8SOT",
+      "es_true_floor": true,
+      "cuota_real": 1.22,
+      "badge_floor": "🔒 TRUE FLOOR",
+      "pick_amigable": "Anthony Gordon Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.57
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Manchester United vs RB Leipzig",
+      "equipo": "RB Leipzig",
+      "jugador": "Antonio Nusa",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/319368.png",
+      "pick": "Antonio Nusa OVER 0.5 Tiros al Arco",
+      "probabilidad": 78.7,
+      "racha_l5": "3G/0A/8SOT",
+      "es_true_floor": true,
+      "cuota_real": 1.22,
+      "badge_floor": "🔒 TRUE FLOOR",
+      "pick_amigable": "Antonio Nusa Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.55
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Viking vs Feyenoord",
+      "equipo": "Feyenoord",
+      "jugador": "Feyenoord",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Feyenoord OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Feyenoord Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Villarreal vs Sabah FA",
+      "equipo": "Sabah FA",
+      "jugador": "Sabah FA",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Sabah FA OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Sabah FA Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Villarreal vs Sabah FA",
+      "equipo": "Sabah FA",
+      "jugador": "Sabah FA",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Sabah FA OVER 2.5 Remates a Puerta",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Sabah FA Más de 2.5 Remates a Puerta"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "AEK Athens FC vs Galatasaray",
+      "equipo": "AEK Athens FC",
+      "jugador": "AEK Athens FC",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "AEK Athens FC OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "AEK Athens FC Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Bayern München vs Slavia Praha",
+      "equipo": "Slavia Praha",
+      "jugador": "Slavia Praha",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Slavia Praha OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Slavia Praha Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Barcelona vs Manchester City",
+      "equipo": "Manchester City",
+      "jugador": "Erling Haaland",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+      "pick": "Erling Haaland OVER 0.5 Tiros al Arco",
+      "probabilidad": 86.5,
+      "racha_l5": "5G/0A/11SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.22,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Erling Haaland Más de 0.5 Tiros al Arco",
+      "proyeccion": 2.69
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Manchester United vs RB Leipzig",
+      "equipo": "Manchester United",
+      "jugador": "Erling Haaland",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+      "pick": "Erling Haaland OVER 0.5 Tiros al Arco",
+      "probabilidad": 86.5,
+      "racha_l5": "5G/0A/11SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.22,
+      "badge_floor": "",
+      "pick_amigable": "Erling Haaland Más de 0.5 Tiros al Arco"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Bayern München vs Slavia Praha",
+      "equipo": "Bayern München",
+      "jugador": "Michael Olise",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/286831.png",
+      "pick": "Michael Olise OVER 0.5 Tiros al Arco",
+      "probabilidad": 80.5,
+      "racha_l5": "2G/1A/5SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.22,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Michael Olise Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.63
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Bayern München vs Slavia Praha",
+      "equipo": "Slavia Praha",
+      "jugador": "Slavia Praha",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Slavia Praha UNDER 1.5 Goles Recibidos (Muro)",
+      "probabilidad": 78.6,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Slavia Praha Menos de 1.5 Goles Recibidos (Muro)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Viking vs Feyenoord",
+      "equipo": "Feyenoord",
+      "jugador": "Feyenoord",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Feyenoord UNDER 4.5 Córners del Equipo",
+      "probabilidad": 76.0,
+      "racha_l5": "🟢🟢🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "4/5",
+      "badge_floor": "🛡️ SÓLIDO 4/5",
+      "pick_amigable": "Feyenoord Menos de 4.5 Córners del Equipo"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Aston Villa vs Paris Saint Germain",
+      "equipo": "Paris Saint Germain",
+      "jugador": "Ferran Torres",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/265869.png",
+      "pick": "Ferran Torres OVER 0.5 Tiros al Arco",
+      "probabilidad": 74.3,
+      "racha_l5": "3G/0A/6SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.26,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Ferran Torres Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.36
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Barcelona vs Manchester City",
+      "equipo": "Barcelona",
+      "jugador": "Karim Adeyemi",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/274913.png",
+      "pick": "Karim Adeyemi OVER 0.5 Tiros al Arco",
+      "probabilidad": 71.9,
+      "racha_l5": "3G/0A/5SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.31,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Karim Adeyemi Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.27
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Napoli vs Club Brugge KV",
+      "equipo": "Napoli",
+      "jugador": "Noa Lang",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/255344.png",
+      "pick": "Noa Lang OVER 0.5 Tiros al Arco",
+      "probabilidad": 71.9,
+      "racha_l5": "1G/0A/5SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.31,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Noa Lang Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.27
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Villarreal vs Sabah FA",
+      "equipo": "Villarreal",
+      "jugador": "Tajon Buchanan",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/284769.png",
+      "pick": "Tajon Buchanan OVER 0.5 Tiros al Arco",
+      "probabilidad": 71.0,
+      "racha_l5": "1G/0A/5SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.32,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Tajon Buchanan Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.24
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Aston Villa vs Paris Saint Germain",
+      "equipo": "Aston Villa",
+      "jugador": "Emiliano Buendía",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/214375.png",
+      "pick": "Emiliano Buendía OVER 0.5 Tiros al Arco",
+      "probabilidad": 70.8,
+      "racha_l5": "2G/0A/5SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.33,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Emiliano Buendía Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.23
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Aston Villa vs Paris Saint Germain",
+      "equipo": "Paris Saint Germain",
+      "jugador": "Ousmane Dembélé",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/229744.png",
+      "pick": "Ousmane Dembélé Anota o Asiste",
+      "probabilidad": 69.8,
+      "racha_l5": "4G/3A/7SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.62,
+      "badge_floor": "🔥 G+A",
+      "pick_amigable": "Ousmane Dembélé Anota o Asiste",
+      "proyeccion": 1.43
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Manchester United vs RB Leipzig",
+      "equipo": "RB Leipzig",
+      "jugador": "Ridle Baku",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/258963.png",
+      "pick": "Ridle Baku OVER 0.5 Tiros al Arco",
+      "probabilidad": 68.7,
+      "racha_l5": "1G/0A/6SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.37,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Ridle Baku Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.16
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Bayern München vs Slavia Praha",
+      "equipo": "Bayern München",
+      "jugador": "Luis Díaz",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/257390.png",
+      "pick": "Luis Díaz OVER 0.5 Tiros al Arco",
+      "probabilidad": 63.8,
+      "racha_l5": "1G/0A/4SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.47,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Luis Díaz Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.02
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "AEK Athens FC vs Galatasaray",
+      "equipo": "Galatasaray",
+      "jugador": "Alexey Batrakov",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/355113.png",
+      "pick": "Alexey Batrakov OVER 0.5 Tiros al Arco",
+      "probabilidad": 63.1,
+      "racha_l5": "4G/0A/5SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.49,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Alexey Batrakov Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.0
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Napoli vs Club Brugge KV",
+      "equipo": "Club Brugge KV",
+      "jugador": "Carlos Forbs",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/78836.png",
+      "pick": "Carlos Forbs OVER 0.5 Tiros al Arco",
+      "probabilidad": 62.9,
+      "racha_l5": "2G/2A/5SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.49,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Carlos Forbs Más de 0.5 Tiros al Arco",
+      "proyeccion": 0.99
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Viking vs Feyenoord",
+      "equipo": "Viking",
+      "jugador": "Zlatko Tripic",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/164279.png",
+      "pick": "Zlatko Tripic OVER 0.5 Tiros al Arco",
+      "probabilidad": 62.7,
+      "racha_l5": "2G/3A/5SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.5,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Zlatko Tripic Más de 0.5 Tiros al Arco",
+      "proyeccion": 0.99
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Napoli vs Club Brugge KV",
+      "equipo": "Napoli",
+      "jugador": "Scott McTominay",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/255850.png",
+      "pick": "Scott McTominay OVER 0.5 Tiros al Arco",
+      "probabilidad": 62.5,
+      "racha_l5": "3G/0A/4SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.5,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Scott McTominay Más de 0.5 Tiros al Arco",
+      "proyeccion": 0.98
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Manchester United vs RB Leipzig",
+      "equipo": "Manchester United",
+      "jugador": "Phil Foden",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/250787.png",
+      "pick": "Phil Foden Anota o Asiste",
+      "probabilidad": 60.0,
+      "racha_l5": "3G/1A/4SOT",
+      "es_true_floor": false,
+      "cuota_real": 2.3,
+      "badge_floor": "🔥 G+A",
+      "pick_amigable": "Phil Foden Anota o Asiste",
+      "proyeccion": 1.21
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Barcelona vs Manchester City",
+      "equipo": "Manchester City",
+      "jugador": "Phil Foden",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/250787.png",
+      "pick": "Phil Foden Anota o Asiste",
+      "probabilidad": 60.0,
+      "racha_l5": "3G/1A/4SOT",
+      "es_true_floor": false,
+      "cuota_real": 2.3,
+      "badge_floor": "",
+      "pick_amigable": "Phil Foden Anota o Asiste"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Viking vs Feyenoord",
+      "equipo": "Viking",
+      "jugador": "Zlatko Tripic",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/164279.png",
+      "pick": "Zlatko Tripic Anota o Asiste",
+      "probabilidad": 59.6,
+      "racha_l5": "2G/3A/5SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.5,
+      "badge_floor": "🔥 G+A",
+      "pick_amigable": "Zlatko Tripic Anota o Asiste",
+      "proyeccion": 0.87
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Villarreal vs Sabah FA",
+      "equipo": "Villarreal",
+      "jugador": "Ayoze Pérez",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/192133.png",
+      "pick": "Ayoze Pérez Anota o Asiste",
+      "probabilidad": 58.7,
+      "racha_l5": "0G/3A/1SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.33,
+      "badge_floor": "🔥 G+A",
+      "pick_amigable": "Ayoze Pérez Anota o Asiste",
+      "proyeccion": 0.74
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "AS Roma vs Sporting CP",
+      "equipo": "Sporting CP",
+      "jugador": "Luis Suárez",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/272722.png",
+      "pick": "Luis Suárez Anota o Asiste",
+      "probabilidad": 56.6,
+      "racha_l5": "6G/0A/10SOT",
+      "es_true_floor": false,
+      "cuota_real": 2.25,
+      "badge_floor": "🔥 G+A",
+      "pick_amigable": "Luis Suárez Anota o Asiste",
+      "proyeccion": 1.04
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "AS Roma vs Sporting CP",
+      "equipo": "AS Roma",
+      "jugador": "Matìas Soulè",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/323974.png",
+      "pick": "Matìas Soulè Anota o Asiste",
+      "probabilidad": 54.0,
+      "racha_l5": "1G/3A/2SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.53,
+      "badge_floor": "🔥 G+A",
+      "pick_amigable": "Matìas Soulè Anota o Asiste",
+      "proyeccion": 0.69
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "AEK Athens FC vs Galatasaray",
+      "equipo": "Galatasaray",
+      "jugador": "Alexey Batrakov",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/355113.png",
+      "pick": "Alexey Batrakov Anota en Cualquier Momento",
+      "probabilidad": 46.1,
+      "racha_l5": "4G/0A/5SOT",
+      "es_true_floor": false,
+      "cuota_real": 3.1,
+      "badge_floor": "⚽ Goleador",
+      "pick_amigable": "Alexey Batrakov Anota en Cualquier Momento",
+      "proyeccion": 0.79
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "AEK Athens FC vs Galatasaray",
+      "equipo": "AEK Athens FC",
+      "jugador": "Stavros Pilios",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/285427.png",
+      "pick": "Stavros Pilios Anota en Cualquier Momento",
+      "probabilidad": 28.0,
+      "racha_l5": "2G/1A/3SOT",
+      "es_true_floor": false,
+      "cuota_real": 13.0,
+      "badge_floor": "⚽ Goleador",
+      "pick_amigable": "Stavros Pilios Anota en Cualquier Momento",
+      "proyeccion": 0.42
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "SOCCER",
+      "texto": "**1. [AS Roma vs Sporting CP]** `Luis Suárez OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `85.9%`** (`@1.22` | Proy: `1.96`)\n**2. [Napoli vs Club Brugge KV]** `Nicolo Tresoldi OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `83.2%`** (`@1.22` | Proy: `1.78`)\n**3. [AS Roma vs Sporting CP]** `Donyell Malen OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `83.0%`** (`@1.22` | Proy: `1.77`)\n**4. [Aston Villa vs Paris Saint Germain]** `Nicolas Jackson OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `79.3%`** (`@1.22` | Proy: `1.58`)\n\n> 💰 **Cuota Combinada:** `2.22x` | **Prob. Conjunta:** `47.0%` | **Stake:** `0.5%`"
+    }
+  ],
   "guiones": [
     {
       "titulo": "🎬 Guion Dominio NCAAB: Illinois Fighting Illini @ Minnesota Golden Gophers",
@@ -463,9 +1063,1000 @@
       "titulo": "🎬 Guion Lluvia de Goles Draftea: EDM @ MIN",
       "valor": "1️⃣ **Goles Totales:** `Más de 6.0` (`61.0%`)\n2️⃣ **Ambos Anotan (60m Sin TE):** `Sí` (`92.6%`)\n3️⃣ **Total de Goles (Minnesota Wild):** `Más de 2.5` (`67.7%`)\n📊 *Proyección 60m:* `EDM 3.21 - 3.35 MIN`",
       "deporte": "NHL"
+    },
+    {
+      "titulo": "⚽ #1 Viking vs Feyenoord — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Viking** monopoliza la posesión y el ritmo (`1.27 xG`) $\\rightarrow$ Genera volumen directo para **Zlatko Tripic** $\\rightarrow$ Rompe el cerrojo mientras **Feyenoord** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Viking o Empate)` (`72.4%`)\n  • 🎯 **Suceso 2 (Punta `Viking`):** `Zlatko Tripic Anota o Asiste` (`59.6%`)\n  • ⚽ **Suceso 3 (Pegada `Viking`):** `Viking OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Feyenoord`):** `Feyenoord OVER 2.5 Tarjetas del Equipo` (`69.6%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`43.2%`** | Cuota Est: `5.10x` | Stake: `3.6%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #2 Villarreal vs Sabah FA — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Villarreal** monopoliza la posesión y el ritmo (`1.30 xG`) $\\rightarrow$ Genera volumen directo para **Tajon Buchanan** $\\rightarrow$ Rompe el cerrojo mientras **Sabah FA** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Villarreal` (`63.4%`)\n  • 🎯 **Suceso 2 (Punta `Villarreal`):** `Tajon Buchanan OVER 0.5 Tiros al Arco` (`71.0%`)\n  • ⚽ **Suceso 3 (Pegada `Villarreal`):** `Ayoze Pérez Anota o Asiste` (`58.7%`)\n  • 🟨 **Suceso 4 (Desgaste `Sabah FA`):** `Sabah FA OVER 2.5 Tarjetas del Equipo` (`68.9%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`30.4%`** | Cuota Est: `5.10x` | Stake: `1.7%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #3 AEK Athens FC vs Galatasaray — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **AEK Athens FC** monopoliza la posesión y el ritmo (`1.41 xG`) $\\rightarrow$ Genera volumen directo para **Stavros Pilios** $\\rightarrow$ Rompe el cerrojo mientras **Galatasaray** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (AEK Athens FC o Empate)` (`66.8%`)\n  • 🎯 **Suceso 2 (Punta `AEK Athens FC`):** `Stavros Pilios Anota en Cualquier Momento` (`28.0%`)\n  • ⚽ **Suceso 3 (Pegada `AEK Athens FC`):** `AEK Athens FC OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Galatasaray`):** `Galatasaray OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`18.7%`** | Cuota Est: `5.10x` | Stake: `0.8%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #4 AS Roma vs Sporting CP — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **AS Roma** monopoliza la posesión y el ritmo (`1.27 xG`) $\\rightarrow$ Genera volumen directo para **Donyell Malen** $\\rightarrow$ Rompe el cerrojo mientras **Sporting CP** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (AS Roma o Empate)` (`76.4%`)\n  • 🎯 **Suceso 2 (Punta `AS Roma`):** `Donyell Malen OVER 0.5 Tiros al Arco` (`83.0%`)\n  • ⚽ **Suceso 3 (Pegada `AS Roma`):** `Donyell Malen Anota o Asiste` (`69.8%`)\n  • 🟨 **Suceso 4 (Desgaste `Sporting CP`):** `Sporting CP OVER 2.5 Tarjetas del Equipo` (`80.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`50.9%`** | Cuota Est: `5.10x` | Stake: `4.7%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #5 Aston Villa vs Paris Saint Germain — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Paris Saint Germain** monopoliza la posesión y el ritmo (`1.27 xG`) $\\rightarrow$ Genera volumen directo para **Ousmane Dembélé** $\\rightarrow$ Rompe el cerrojo mientras **Aston Villa** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Paris Saint Germain o Empate)` (`66.4%`)\n  • 🎯 **Suceso 2 (Punta `Paris Saint Germain`):** `Ousmane Dembélé Anota o Asiste` (`69.8%`)\n  • ⚽ **Suceso 3 (Pegada `Paris Saint Germain`):** `Ousmane Dembélé Anota en Cualquier Momento` (`53.3%`)\n  • 🟨 **Suceso 4 (Desgaste `Aston Villa`):** `Aston Villa OVER 2.5 Tarjetas del Equipo` (`73.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.4%`** | Cuota Est: `5.10x` | Stake: `1.4%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #6 Barcelona vs Manchester City — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Barcelona** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Anthony Gordon** $\\rightarrow$ Rompe el cerrojo mientras **Manchester City** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Barcelona o Empate)` (`69.9%`)\n  • 🎯 **Suceso 2 (Punta `Barcelona`):** `Anthony Gordon OVER 0.5 Tiros al Arco` (`79.2%`)\n  • ⚽ **Suceso 3 (Pegada `Barcelona`):** `Raphinha Anota o Asiste` (`60.7%`)\n  • 🟨 **Suceso 4 (Desgaste `Manchester City`):** `Manchester City OVER 2.5 Tarjetas del Equipo` (`74.8%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`38.7%`** | Cuota Est: `5.10x` | Stake: `2.9%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #7 Bayern München vs Slavia Praha — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Bayern München** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Michael Olise** $\\rightarrow$ Rompe el cerrojo mientras **Slavia Praha** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Bayern München` (`62.3%`)\n  • 🎯 **Suceso 2 (Punta `Bayern München`):** `Michael Olise OVER 0.5 Tiros al Arco` (`80.5%`)\n  • ⚽ **Suceso 3 (Pegada `Bayern München`):** `Michael Olise Anota o Asiste` (`64.1%`)\n  • 🟨 **Suceso 4 (Desgaste `Slavia Praha`):** `Slavia Praha OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`37.0%`** | Cuota Est: `5.10x` | Stake: `2.6%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #8 Manchester United vs RB Leipzig — 🧱 Guion de Cerrojo Táctico y Reloj Lento (Guerra de Mediocampo)",
+      "valor": "📖 **Cadena Causal:** Duelo físico cerrado (`2.22 xG` | `Paridad xG + Duelo Directo`) $\\rightarrow$ Posesiones trabadas reducen ocasiones claras y elevan interrupciones arbitrales.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `Menos de 2.5 Goles` (`58.4%`)\n  • ⚖️ **Suceso 2 (Piso Tabla):** `1X (Manchester United o Empate)` (`72.5%`)\n  • 🟨 **Suceso 3 (Fricción):** `Tarjetas Más de 4.5` (Proy: `5.2` | `59.4%`)\n  • 🔒 **Suceso 4 (Control Defensivo):** `Manchester United UNDER 1.5 Goles Recibidos (Muro)` (`87.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`42.3%`** | Cuota Est: `5.10x` | Stake: `3.4%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #9 Napoli vs Club Brugge KV — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Napoli** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Noa Lang** $\\rightarrow$ Rompe el cerrojo mientras **Club Brugge KV** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Napoli o Empate)` (`72.6%`)\n  • 🎯 **Suceso 2 (Punta `Napoli`):** `Noa Lang OVER 0.5 Tiros al Arco` (`71.9%`)\n  • ⚽ **Suceso 3 (Pegada `Napoli`):** `Scott McTominay Anota en Cualquier Momento` (`45.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Club Brugge KV`):** `Club Brugge KV OVER 2.5 Tarjetas del Equipo` (`78.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`27.0%`** | Cuota Est: `5.10x` | Stake: `1.2%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+      "valor": "**1. [AS Roma vs Sporting CP]** `1X (AS Roma o Empate) + Donyell Malen OVER 0.5 Tiros al Arco + Donyell Malen Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.9%` | **Stake Sugerido:** `4.7%`\n**2. [Viking vs Feyenoord]** `1X (Viking o Empate) + Zlatko Tripic Anota o Asiste + Viking OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `43.2%` | **Stake Sugerido:** `3.6%`\n**3. [Manchester United vs RB Leipzig]** `Menos de 2.5 Goles + 1X (Manchester United o Empate) + Manchester United UNDER 1.5 Goles Recibidos (Muro)`\n   └ 🎯 **Prob. SGP Correlacionada:** `42.3%` | **Stake Sugerido:** `3.4%`",
+      "deporte": "SOCCER"
     }
   ],
   "picks_hoy": [
+    {
+      "deporte": "SOCCER",
+      "liga": "UEFA Champions League",
+      "fecha": "2026-12-08",
+      "duelo": "Napoli vs Club Brugge KV",
+      "pick_principal": "⚽ Menos de 2.5 Goles",
+      "cuota": 3.44,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "9276ea4a640f",
+      "equipo_a": "Napoli",
+      "equipo_b": "Club Brugge KV",
+      "separador": "vs",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+      "logo_b": "",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Pronóstico Principal",
+        "texto": "⚽ Menos de 2.5 Goles",
+        "prob": 56.3
+      },
+      "pick_2": {
+        "etiqueta": "Ventaja Detectada",
+        "texto": "Valor sobre casino: +93.6%",
+        "prob": null
+      },
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Napoli vs Club Brugge KV",
+          "equipo": "Club Brugge KV",
+          "jugador": "Nicolo Tresoldi",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/335201.png",
+          "pick": "Nicolo Tresoldi OVER 0.5 Tiros al Arco",
+          "probabilidad": 83.2,
+          "racha_l5": "5G/0A/9SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Nicolo Tresoldi Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.78,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Napoli vs Club Brugge KV",
+          "equipo": "Napoli",
+          "jugador": "Noa Lang",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/255344.png",
+          "pick": "Noa Lang OVER 0.5 Tiros al Arco",
+          "probabilidad": 71.9,
+          "racha_l5": "1G/0A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.31,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Noa Lang Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.27,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Napoli vs Club Brugge KV",
+          "equipo": "Club Brugge KV",
+          "jugador": "Carlos Forbs",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/78836.png",
+          "pick": "Carlos Forbs OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.9,
+          "racha_l5": "2G/2A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.49,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Carlos Forbs Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.99,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Napoli vs Club Brugge KV",
+          "equipo": "Napoli",
+          "jugador": "Scott McTominay",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/255850.png",
+          "pick": "Scott McTominay OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.5,
+          "racha_l5": "3G/0A/4SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.5,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Scott McTominay Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.98,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #9 Napoli vs Club Brugge KV — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Napoli** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Noa Lang** $\\rightarrow$ Rompe el cerrojo mientras **Club Brugge KV** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Napoli o Empate)` (`72.6%`)\n  • 🎯 **Suceso 2 (Punta `Napoli`):** `Noa Lang OVER 0.5 Tiros al Arco` (`71.9%`)\n  • ⚽ **Suceso 3 (Pegada `Napoli`):** `Scott McTominay Anota en Cualquier Momento` (`45.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Club Brugge KV`):** `Club Brugge KV OVER 2.5 Tarjetas del Equipo` (`78.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`27.0%`** | Cuota Est: `5.10x` | Stake: `1.2%`*",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Ganador (Local / Empate / Visita): 1.87 / 4.49 / 4.04",
+        "linea_2": "Altas / Bajas 2.5 goles: 1.36 / 3.55",
+        "casino": "Pinnacle / Consenso",
+        "captura": "2026-12-08 01:01:06"
+      },
+      "fecha_corta": "08 Dic",
+      "hora_partido": "2:00 PM CST",
+      "fecha_hora": "08 Dic • 2:00 PM CST",
+      "commence_utc": "2026-12-08T20:00:00Z"
+    },
+    {
+      "deporte": "SOCCER",
+      "liga": "UEFA Champions League",
+      "fecha": "2026-12-08",
+      "duelo": "Manchester United vs RB Leipzig",
+      "pick_principal": "⚽ Menos de 2.5 Goles",
+      "cuota": 3.51,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "5af073f2d247",
+      "equipo_a": "Manchester United",
+      "equipo_b": "RB Leipzig",
+      "separador": "vs",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Pronóstico Principal",
+        "texto": "⚽ Menos de 2.5 Goles",
+        "prob": 58.4
+      },
+      "pick_2": {
+        "etiqueta": "Ventaja Detectada",
+        "texto": "Valor sobre casino: +104.9%",
+        "prob": null
+      },
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Manchester United vs RB Leipzig",
+          "equipo": "RB Leipzig",
+          "jugador": "Antonio Nusa",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/319368.png",
+          "pick": "Antonio Nusa OVER 0.5 Tiros al Arco",
+          "probabilidad": 78.7,
+          "racha_l5": "3G/0A/8SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Antonio Nusa Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.55,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Manchester United vs RB Leipzig",
+          "equipo": "Manchester United",
+          "jugador": "Erling Haaland",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+          "pick": "Erling Haaland OVER 0.5 Tiros al Arco",
+          "probabilidad": 86.5,
+          "racha_l5": "5G/0A/11SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.22,
+          "badge_floor": "",
+          "pick_amigable": "Erling Haaland Más de 0.5 Tiros al Arco",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Manchester United vs RB Leipzig",
+          "equipo": "RB Leipzig",
+          "jugador": "Ridle Baku",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/258963.png",
+          "pick": "Ridle Baku OVER 0.5 Tiros al Arco",
+          "probabilidad": 68.7,
+          "racha_l5": "1G/0A/6SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.37,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Ridle Baku Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.16,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Manchester United vs RB Leipzig",
+          "equipo": "Manchester United",
+          "jugador": "Phil Foden",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/250787.png",
+          "pick": "Phil Foden Anota o Asiste",
+          "probabilidad": 60.0,
+          "racha_l5": "3G/1A/4SOT",
+          "es_true_floor": false,
+          "cuota_real": 2.3,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Phil Foden Anota o Asiste",
+          "proyeccion": 1.21,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #8 Manchester United vs RB Leipzig — 🧱 Guion de Cerrojo Táctico y Reloj Lento (Guerra de Mediocampo)",
+          "valor": "📖 **Cadena Causal:** Duelo físico cerrado (`2.22 xG` | `Paridad xG + Duelo Directo`) $\\rightarrow$ Posesiones trabadas reducen ocasiones claras y elevan interrupciones arbitrales.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `Menos de 2.5 Goles` (`58.4%`)\n  • ⚖️ **Suceso 2 (Piso Tabla):** `1X (Manchester United o Empate)` (`72.5%`)\n  • 🟨 **Suceso 3 (Fricción):** `Tarjetas Más de 4.5` (Proy: `5.2` | `59.4%`)\n  • 🔒 **Suceso 4 (Control Defensivo):** `Manchester United UNDER 1.5 Goles Recibidos (Muro)` (`87.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`42.3%`** | Cuota Est: `5.10x` | Stake: `3.4%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [AS Roma vs Sporting CP]** `1X (AS Roma o Empate) + Donyell Malen OVER 0.5 Tiros al Arco + Donyell Malen Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.9%` | **Stake Sugerido:** `4.7%`\n**2. [Viking vs Feyenoord]** `1X (Viking o Empate) + Zlatko Tripic Anota o Asiste + Viking OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `43.2%` | **Stake Sugerido:** `3.6%`\n**3. [Manchester United vs RB Leipzig]** `Menos de 2.5 Goles + 1X (Manchester United o Empate) + Manchester United UNDER 1.5 Goles Recibidos (Muro)`\n   └ 🎯 **Prob. SGP Correlacionada:** `42.3%` | **Stake Sugerido:** `3.4%`",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Ganador (Local / Empate / Visita): 2.05 / 4.36 / 3.43",
+        "linea_2": "Altas / Bajas 2.5 goles: 1.34 / 3.50",
+        "casino": "Pinnacle / Consenso",
+        "captura": "2026-12-08 01:00:59"
+      },
+      "fecha_corta": "08 Dic",
+      "hora_partido": "2:00 PM CST",
+      "fecha_hora": "08 Dic • 2:00 PM CST",
+      "commence_utc": "2026-12-08T20:00:00Z"
+    },
+    {
+      "deporte": "SOCCER",
+      "liga": "UEFA Champions League",
+      "fecha": "2026-12-08",
+      "duelo": "Bayern München vs Slavia Praha",
+      "pick_principal": "⚽ Menos de 2.5 Goles",
+      "cuota": 4.5,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "0d213ad417e0",
+      "equipo_a": "Bayern München",
+      "equipo_b": "Slavia Praha",
+      "separador": "vs",
+      "logo_a": "",
+      "logo_b": "",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Pronóstico Principal",
+        "texto": "⚽ Menos de 2.5 Goles",
+        "prob": 58.4
+      },
+      "pick_2": {
+        "etiqueta": "Ventaja Detectada",
+        "texto": "Valor sobre casino: +162.7%",
+        "prob": null
+      },
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Bayern München vs Slavia Praha",
+          "equipo": "Slavia Praha",
+          "jugador": "Slavia Praha",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Slavia Praha OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Slavia Praha Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Bayern München vs Slavia Praha",
+          "equipo": "Bayern München",
+          "jugador": "Michael Olise",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/286831.png",
+          "pick": "Michael Olise OVER 0.5 Tiros al Arco",
+          "probabilidad": 80.5,
+          "racha_l5": "2G/1A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.22,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Michael Olise Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.63,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Bayern München vs Slavia Praha",
+          "equipo": "Slavia Praha",
+          "jugador": "Slavia Praha",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Slavia Praha UNDER 1.5 Goles Recibidos (Muro)",
+          "probabilidad": 78.6,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Slavia Praha Menos de 1.5 Goles Recibidos (Muro)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Bayern München vs Slavia Praha",
+          "equipo": "Bayern München",
+          "jugador": "Luis Díaz",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/257390.png",
+          "pick": "Luis Díaz OVER 0.5 Tiros al Arco",
+          "probabilidad": 63.8,
+          "racha_l5": "1G/0A/4SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.47,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Luis Díaz Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.02,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #7 Bayern München vs Slavia Praha — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Bayern München** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Michael Olise** $\\rightarrow$ Rompe el cerrojo mientras **Slavia Praha** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Bayern München` (`62.3%`)\n  • 🎯 **Suceso 2 (Punta `Bayern München`):** `Michael Olise OVER 0.5 Tiros al Arco` (`80.5%`)\n  • ⚽ **Suceso 3 (Pegada `Bayern München`):** `Michael Olise Anota o Asiste` (`64.1%`)\n  • 🟨 **Suceso 4 (Desgaste `Slavia Praha`):** `Slavia Praha OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`37.0%`** | Cuota Est: `5.10x` | Stake: `2.6%`*",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Ganador (Local / Empate / Visita): 1.22 / 8.65 / 14.90",
+        "linea_2": "Altas / Bajas 2.5 goles: 1.27 / 4.50",
+        "casino": "Pinnacle / Consenso",
+        "captura": "2026-12-08 01:00:53"
+      },
+      "fecha_corta": "08 Dic",
+      "hora_partido": "2:00 PM CST",
+      "fecha_hora": "08 Dic • 2:00 PM CST",
+      "commence_utc": "2026-12-08T20:00:00Z"
+    },
+    {
+      "deporte": "SOCCER",
+      "liga": "UEFA Champions League",
+      "fecha": "2026-12-08",
+      "duelo": "Barcelona vs Manchester City",
+      "pick_principal": "⚽ Menos de 2.5 Goles",
+      "cuota": 3.7,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "09f3e68fedb0",
+      "equipo_a": "Barcelona",
+      "equipo_b": "Manchester City",
+      "separador": "vs",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Pronóstico Principal",
+        "texto": "⚽ Menos de 2.5 Goles",
+        "prob": 55.7
+      },
+      "pick_2": {
+        "etiqueta": "Ventaja Detectada",
+        "texto": "Valor sobre casino: +106.2%",
+        "prob": null
+      },
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Barcelona vs Manchester City",
+          "equipo": "Barcelona",
+          "jugador": "Anthony Gordon",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/268782.png",
+          "pick": "Anthony Gordon OVER 0.5 Tiros al Arco",
+          "probabilidad": 79.2,
+          "racha_l5": "3G/0A/8SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Anthony Gordon Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.57,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Barcelona vs Manchester City",
+          "equipo": "Manchester City",
+          "jugador": "Erling Haaland",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+          "pick": "Erling Haaland OVER 0.5 Tiros al Arco",
+          "probabilidad": 86.5,
+          "racha_l5": "5G/0A/11SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.22,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Erling Haaland Más de 0.5 Tiros al Arco",
+          "proyeccion": 2.69,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Barcelona vs Manchester City",
+          "equipo": "Barcelona",
+          "jugador": "Karim Adeyemi",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/274913.png",
+          "pick": "Karim Adeyemi OVER 0.5 Tiros al Arco",
+          "probabilidad": 71.9,
+          "racha_l5": "3G/0A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.31,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Karim Adeyemi Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.27,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Barcelona vs Manchester City",
+          "equipo": "Manchester City",
+          "jugador": "Phil Foden",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/250787.png",
+          "pick": "Phil Foden Anota o Asiste",
+          "probabilidad": 60.0,
+          "racha_l5": "3G/1A/4SOT",
+          "es_true_floor": false,
+          "cuota_real": 2.3,
+          "badge_floor": "",
+          "pick_amigable": "Phil Foden Anota o Asiste",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #6 Barcelona vs Manchester City — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Barcelona** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Anthony Gordon** $\\rightarrow$ Rompe el cerrojo mientras **Manchester City** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Barcelona o Empate)` (`69.9%`)\n  • 🎯 **Suceso 2 (Punta `Barcelona`):** `Anthony Gordon OVER 0.5 Tiros al Arco` (`79.2%`)\n  • ⚽ **Suceso 3 (Pegada `Barcelona`):** `Raphinha Anota o Asiste` (`60.7%`)\n  • 🟨 **Suceso 4 (Desgaste `Manchester City`):** `Manchester City OVER 2.5 Tarjetas del Equipo` (`74.8%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`38.7%`** | Cuota Est: `5.10x` | Stake: `2.9%`*",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Ganador (Local / Empate / Visita): 2.02 / 4.50 / 3.45",
+        "linea_2": "Altas / Bajas 2.5 goles: 1.31 / 3.70",
+        "casino": "Pinnacle / Consenso",
+        "captura": "2026-12-08 01:00:47"
+      },
+      "fecha_corta": "08 Dic",
+      "hora_partido": "2:00 PM CST",
+      "fecha_hora": "08 Dic • 2:00 PM CST",
+      "commence_utc": "2026-12-08T20:00:00Z"
+    },
+    {
+      "deporte": "SOCCER",
+      "liga": "UEFA Champions League",
+      "fecha": "2026-12-08",
+      "duelo": "Aston Villa vs Paris Saint Germain",
+      "pick_principal": "⚽ Menos de 2.5 Goles",
+      "cuota": 2.77,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "21e0243b895a",
+      "equipo_a": "Aston Villa",
+      "equipo_b": "Paris Saint Germain",
+      "separador": "vs",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Pronóstico Principal",
+        "texto": "⚽ Menos de 2.5 Goles",
+        "prob": 57.4
+      },
+      "pick_2": {
+        "etiqueta": "Ventaja Detectada",
+        "texto": "Valor sobre casino: +58.9%",
+        "prob": null
+      },
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Aston Villa vs Paris Saint Germain",
+          "equipo": "Aston Villa",
+          "jugador": "Nicolas Jackson",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/308524.png",
+          "pick": "Nicolas Jackson OVER 0.5 Tiros al Arco",
+          "probabilidad": 79.3,
+          "racha_l5": "3G/0A/8SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Nicolas Jackson Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.58,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Aston Villa vs Paris Saint Germain",
+          "equipo": "Paris Saint Germain",
+          "jugador": "Ferran Torres",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/265869.png",
+          "pick": "Ferran Torres OVER 0.5 Tiros al Arco",
+          "probabilidad": 74.3,
+          "racha_l5": "3G/0A/6SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.26,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Ferran Torres Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.36,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Aston Villa vs Paris Saint Germain",
+          "equipo": "Aston Villa",
+          "jugador": "Emiliano Buendía",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/214375.png",
+          "pick": "Emiliano Buendía OVER 0.5 Tiros al Arco",
+          "probabilidad": 70.8,
+          "racha_l5": "2G/0A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.33,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Emiliano Buendía Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.23,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Aston Villa vs Paris Saint Germain",
+          "equipo": "Paris Saint Germain",
+          "jugador": "Ousmane Dembélé",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/229744.png",
+          "pick": "Ousmane Dembélé Anota o Asiste",
+          "probabilidad": 69.8,
+          "racha_l5": "4G/3A/7SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.62,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Ousmane Dembélé Anota o Asiste",
+          "proyeccion": 1.43,
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #5 Aston Villa vs Paris Saint Germain — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Paris Saint Germain** monopoliza la posesión y el ritmo (`1.27 xG`) $\\rightarrow$ Genera volumen directo para **Ousmane Dembélé** $\\rightarrow$ Rompe el cerrojo mientras **Aston Villa** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Paris Saint Germain o Empate)` (`66.4%`)\n  • 🎯 **Suceso 2 (Punta `Paris Saint Germain`):** `Ousmane Dembélé Anota o Asiste` (`69.8%`)\n  • ⚽ **Suceso 3 (Pegada `Paris Saint Germain`):** `Ousmane Dembélé Anota en Cualquier Momento` (`53.3%`)\n  • 🟨 **Suceso 4 (Desgaste `Aston Villa`):** `Aston Villa OVER 2.5 Tarjetas del Equipo` (`73.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.4%`** | Cuota Est: `5.10x` | Stake: `1.4%`*",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Ganador (Local / Empate / Visita): 3.75 / 4.11 / 1.98",
+        "linea_2": "Altas / Bajas 2.5 goles: 1.47 / 2.80",
+        "casino": "Pinnacle / Consenso",
+        "captura": "2026-12-08 01:00:41"
+      },
+      "fecha_corta": "08 Dic",
+      "hora_partido": "2:00 PM CST",
+      "fecha_hora": "08 Dic • 2:00 PM CST",
+      "commence_utc": "2026-12-08T20:00:00Z"
+    },
+    {
+      "deporte": "SOCCER",
+      "liga": "UEFA Champions League",
+      "fecha": "2026-12-08",
+      "duelo": "AS Roma vs Sporting CP",
+      "pick_principal": "⚽ Menos de 2.5 Goles",
+      "cuota": 3.01,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "ca3074bca70e",
+      "equipo_a": "AS Roma",
+      "equipo_b": "Sporting CP",
+      "separador": "vs",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Pronóstico Principal",
+        "texto": "⚽ Menos de 2.5 Goles",
+        "prob": 56.8
+      },
+      "pick_2": {
+        "etiqueta": "Ventaja Detectada",
+        "texto": "Valor sobre casino: +71.0%",
+        "prob": null
+      },
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "AS Roma vs Sporting CP",
+          "equipo": "Sporting CP",
+          "jugador": "Luis Suárez",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/272722.png",
+          "pick": "Luis Suárez OVER 0.5 Tiros al Arco",
+          "probabilidad": 85.9,
+          "racha_l5": "6G/0A/10SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Luis Suárez Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.96,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "AS Roma vs Sporting CP",
+          "equipo": "AS Roma",
+          "jugador": "Donyell Malen",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/259481.png",
+          "pick": "Donyell Malen OVER 0.5 Tiros al Arco",
+          "probabilidad": 83.0,
+          "racha_l5": "5G/2A/9SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Donyell Malen Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.77,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "AS Roma vs Sporting CP",
+          "equipo": "Sporting CP",
+          "jugador": "Luis Suárez",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/272722.png",
+          "pick": "Luis Suárez Anota o Asiste",
+          "probabilidad": 56.6,
+          "racha_l5": "6G/0A/10SOT",
+          "es_true_floor": false,
+          "cuota_real": 2.25,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Luis Suárez Anota o Asiste",
+          "proyeccion": 1.04,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "AS Roma vs Sporting CP",
+          "equipo": "AS Roma",
+          "jugador": "Matìas Soulè",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/323974.png",
+          "pick": "Matìas Soulè Anota o Asiste",
+          "probabilidad": 54.0,
+          "racha_l5": "1G/3A/2SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.53,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Matìas Soulè Anota o Asiste",
+          "proyeccion": 0.69,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #4 AS Roma vs Sporting CP — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **AS Roma** monopoliza la posesión y el ritmo (`1.27 xG`) $\\rightarrow$ Genera volumen directo para **Donyell Malen** $\\rightarrow$ Rompe el cerrojo mientras **Sporting CP** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (AS Roma o Empate)` (`76.4%`)\n  • 🎯 **Suceso 2 (Punta `AS Roma`):** `Donyell Malen OVER 0.5 Tiros al Arco` (`83.0%`)\n  • ⚽ **Suceso 3 (Pegada `AS Roma`):** `Donyell Malen Anota o Asiste` (`69.8%`)\n  • 🟨 **Suceso 4 (Desgaste `Sporting CP`):** `Sporting CP OVER 2.5 Tarjetas del Equipo` (`80.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`50.9%`** | Cuota Est: `5.10x` | Stake: `4.7%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [AS Roma vs Sporting CP]** `1X (AS Roma o Empate) + Donyell Malen OVER 0.5 Tiros al Arco + Donyell Malen Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.9%` | **Stake Sugerido:** `4.7%`\n**2. [Viking vs Feyenoord]** `1X (Viking o Empate) + Zlatko Tripic Anota o Asiste + Viking OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `43.2%` | **Stake Sugerido:** `3.6%`\n**3. [Manchester United vs RB Leipzig]** `Menos de 2.5 Goles + 1X (Manchester United o Empate) + Manchester United UNDER 1.5 Goles Recibidos (Muro)`\n   └ 🎯 **Prob. SGP Correlacionada:** `42.3%` | **Stake Sugerido:** `3.4%`",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Ganador (Local / Empate / Visita): 1.55 / 4.99 / 6.01",
+        "linea_2": "Altas / Bajas 2.5 goles: 1.44 / 3.02",
+        "casino": "Pinnacle / Consenso",
+        "captura": "2026-12-08 01:00:34"
+      },
+      "fecha_corta": "08 Dic",
+      "hora_partido": "2:00 PM CST",
+      "fecha_hora": "08 Dic • 2:00 PM CST",
+      "commence_utc": "2026-12-08T20:00:00Z"
+    },
+    {
+      "deporte": "SOCCER",
+      "liga": "UEFA Champions League",
+      "fecha": "2026-12-08",
+      "duelo": "Villarreal vs Sabah FA",
+      "pick_principal": "⚽ Menos de 2.5 Goles",
+      "cuota": 4.2,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "2de260ef47c8",
+      "equipo_a": "Villarreal",
+      "equipo_b": "Sabah FA",
+      "separador": "vs",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+      "logo_b": "",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Pronóstico Principal",
+        "texto": "⚽ Menos de 2.5 Goles",
+        "prob": 55.0
+      },
+      "pick_2": {
+        "etiqueta": "Ventaja Detectada",
+        "texto": "Valor sobre casino: +131.1%",
+        "prob": null
+      },
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Villarreal vs Sabah FA",
+          "equipo": "Sabah FA",
+          "jugador": "Sabah FA",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Sabah FA OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Sabah FA Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Villarreal vs Sabah FA",
+          "equipo": "Sabah FA",
+          "jugador": "Sabah FA",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Sabah FA OVER 2.5 Remates a Puerta",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Sabah FA Más de 2.5 Remates a Puerta",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Villarreal vs Sabah FA",
+          "equipo": "Villarreal",
+          "jugador": "Tajon Buchanan",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/284769.png",
+          "pick": "Tajon Buchanan OVER 0.5 Tiros al Arco",
+          "probabilidad": 71.0,
+          "racha_l5": "1G/0A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.32,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Tajon Buchanan Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.24,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Villarreal vs Sabah FA",
+          "equipo": "Villarreal",
+          "jugador": "Ayoze Pérez",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/192133.png",
+          "pick": "Ayoze Pérez Anota o Asiste",
+          "probabilidad": 58.7,
+          "racha_l5": "0G/3A/1SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.33,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Ayoze Pérez Anota o Asiste",
+          "proyeccion": 0.74,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #2 Villarreal vs Sabah FA — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Villarreal** monopoliza la posesión y el ritmo (`1.30 xG`) $\\rightarrow$ Genera volumen directo para **Tajon Buchanan** $\\rightarrow$ Rompe el cerrojo mientras **Sabah FA** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Villarreal` (`63.4%`)\n  • 🎯 **Suceso 2 (Punta `Villarreal`):** `Tajon Buchanan OVER 0.5 Tiros al Arco` (`71.0%`)\n  • ⚽ **Suceso 3 (Pegada `Villarreal`):** `Ayoze Pérez Anota o Asiste` (`58.7%`)\n  • 🟨 **Suceso 4 (Desgaste `Sabah FA`):** `Sabah FA OVER 2.5 Tarjetas del Equipo` (`68.9%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`30.4%`** | Cuota Est: `5.10x` | Stake: `1.7%`*",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Ganador (Local / Empate / Visita): 1.20 / 8.75 / 14.75",
+        "linea_2": "Altas / Bajas 2.5 goles: 1.25 / 4.20",
+        "casino": "Pinnacle / Consenso",
+        "captura": "2026-12-08 01:00:22"
+      },
+      "fecha_corta": "08 Dic",
+      "hora_partido": "11:45 AM CST",
+      "fecha_hora": "08 Dic • 11:45 AM CST",
+      "commence_utc": "2026-12-08T17:45:00Z"
+    },
+    {
+      "deporte": "SOCCER",
+      "liga": "UEFA Champions League",
+      "fecha": "2026-12-08",
+      "duelo": "Viking vs Feyenoord",
+      "pick_principal": "⚽ Menos de 2.5 Goles",
+      "cuota": 3.4,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "bc5327b3e4b7",
+      "equipo_a": "Viking",
+      "equipo_b": "Feyenoord",
+      "separador": "vs",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+      "contexto": [],
+      "pick_1": {
+        "etiqueta": "Pronóstico Principal",
+        "texto": "⚽ Menos de 2.5 Goles",
+        "prob": 57.8
+      },
+      "pick_2": {
+        "etiqueta": "Ventaja Detectada",
+        "texto": "Valor sobre casino: +96.6%",
+        "prob": null
+      },
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Viking vs Feyenoord",
+          "equipo": "Feyenoord",
+          "jugador": "Feyenoord",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Feyenoord OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Feyenoord Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Viking vs Feyenoord",
+          "equipo": "Feyenoord",
+          "jugador": "Feyenoord",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Feyenoord UNDER 4.5 Córners del Equipo",
+          "probabilidad": 76.0,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "4/5",
+          "badge_floor": "🛡️ SÓLIDO 4/5",
+          "pick_amigable": "Feyenoord Menos de 4.5 Córners del Equipo",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Viking vs Feyenoord",
+          "equipo": "Viking",
+          "jugador": "Zlatko Tripic",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/164279.png",
+          "pick": "Zlatko Tripic OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.7,
+          "racha_l5": "2G/3A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.5,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Zlatko Tripic Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.99,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Viking vs Feyenoord",
+          "equipo": "Viking",
+          "jugador": "Zlatko Tripic",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/164279.png",
+          "pick": "Zlatko Tripic Anota o Asiste",
+          "probabilidad": 59.6,
+          "racha_l5": "2G/3A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.5,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Zlatko Tripic Anota o Asiste",
+          "proyeccion": 0.87,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #1 Viking vs Feyenoord — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Viking** monopoliza la posesión y el ritmo (`1.27 xG`) $\\rightarrow$ Genera volumen directo para **Zlatko Tripic** $\\rightarrow$ Rompe el cerrojo mientras **Feyenoord** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Viking o Empate)` (`72.4%`)\n  • 🎯 **Suceso 2 (Punta `Viking`):** `Zlatko Tripic Anota o Asiste` (`59.6%`)\n  • ⚽ **Suceso 3 (Pegada `Viking`):** `Viking OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Feyenoord`):** `Feyenoord OVER 2.5 Tarjetas del Equipo` (`69.6%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`43.2%`** | Cuota Est: `5.10x` | Stake: `3.6%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [AS Roma vs Sporting CP]** `1X (AS Roma o Empate) + Donyell Malen OVER 0.5 Tiros al Arco + Donyell Malen Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.9%` | **Stake Sugerido:** `4.7%`\n**2. [Viking vs Feyenoord]** `1X (Viking o Empate) + Zlatko Tripic Anota o Asiste + Viking OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `43.2%` | **Stake Sugerido:** `3.6%`\n**3. [Manchester United vs RB Leipzig]** `Menos de 2.5 Goles + 1X (Manchester United o Empate) + Manchester United UNDER 1.5 Goles Recibidos (Muro)`\n   └ 🎯 **Prob. SGP Correlacionada:** `42.3%` | **Stake Sugerido:** `3.4%`",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Ganador (Local / Empate / Visita): 2.38 / 4.05 / 2.92",
+        "linea_2": "Altas / Bajas 2.5 goles: 1.38 / 3.30",
+        "casino": "Pinnacle / Consenso",
+        "captura": "2026-12-08 01:00:15"
+      },
+      "fecha_corta": "08 Dic",
+      "hora_partido": "11:45 AM CST",
+      "fecha_hora": "08 Dic • 11:45 AM CST",
+      "commence_utc": "2026-12-08T17:45:00Z"
+    },
     {
       "deporte": "NHL",
       "liga": "NHL",
@@ -2566,8 +4157,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.38 / 3.30",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-08 01:00:15",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Viking vs Feyenoord",
+          "equipo": "Feyenoord",
+          "jugador": "Feyenoord",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Feyenoord OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Feyenoord Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Viking vs Feyenoord",
+          "equipo": "Feyenoord",
+          "jugador": "Feyenoord",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Feyenoord UNDER 4.5 Córners del Equipo",
+          "probabilidad": 76.0,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "4/5",
+          "badge_floor": "🛡️ SÓLIDO 4/5",
+          "pick_amigable": "Feyenoord Menos de 4.5 Córners del Equipo",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Viking vs Feyenoord",
+          "equipo": "Viking",
+          "jugador": "Zlatko Tripic",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/164279.png",
+          "pick": "Zlatko Tripic OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.7,
+          "racha_l5": "2G/3A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.5,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Zlatko Tripic Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.99,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Viking vs Feyenoord",
+          "equipo": "Viking",
+          "jugador": "Zlatko Tripic",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/164279.png",
+          "pick": "Zlatko Tripic Anota o Asiste",
+          "probabilidad": 59.6,
+          "racha_l5": "2G/3A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.5,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Zlatko Tripic Anota o Asiste",
+          "proyeccion": 0.87,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #1 Viking vs Feyenoord — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Viking** monopoliza la posesión y el ritmo (`1.27 xG`) $\\rightarrow$ Genera volumen directo para **Zlatko Tripic** $\\rightarrow$ Rompe el cerrojo mientras **Feyenoord** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Viking o Empate)` (`72.4%`)\n  • 🎯 **Suceso 2 (Punta `Viking`):** `Zlatko Tripic Anota o Asiste` (`59.6%`)\n  • ⚽ **Suceso 3 (Pegada `Viking`):** `Viking OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Feyenoord`):** `Feyenoord OVER 2.5 Tarjetas del Equipo` (`69.6%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`43.2%`** | Cuota Est: `5.10x` | Stake: `3.6%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [AS Roma vs Sporting CP]** `1X (AS Roma o Empate) + Donyell Malen OVER 0.5 Tiros al Arco + Donyell Malen Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.9%` | **Stake Sugerido:** `4.7%`\n**2. [Viking vs Feyenoord]** `1X (Viking o Empate) + Zlatko Tripic Anota o Asiste + Viking OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `43.2%` | **Stake Sugerido:** `3.6%`\n**3. [Manchester United vs RB Leipzig]** `Menos de 2.5 Goles + 1X (Manchester United o Empate) + Manchester United UNDER 1.5 Goles Recibidos (Muro)`\n   └ 🎯 **Prob. SGP Correlacionada:** `42.3%` | **Stake Sugerido:** `3.4%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "08 Dic",
       "hora_partido": "11:45 AM CST",
@@ -2589,8 +4260,83 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.25 / 4.20",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-08 01:00:22",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Villarreal vs Sabah FA",
+          "equipo": "Sabah FA",
+          "jugador": "Sabah FA",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Sabah FA OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Sabah FA Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Villarreal vs Sabah FA",
+          "equipo": "Sabah FA",
+          "jugador": "Sabah FA",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Sabah FA OVER 2.5 Remates a Puerta",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Sabah FA Más de 2.5 Remates a Puerta",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Villarreal vs Sabah FA",
+          "equipo": "Villarreal",
+          "jugador": "Tajon Buchanan",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/284769.png",
+          "pick": "Tajon Buchanan OVER 0.5 Tiros al Arco",
+          "probabilidad": 71.0,
+          "racha_l5": "1G/0A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.32,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Tajon Buchanan Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.24,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Villarreal vs Sabah FA",
+          "equipo": "Villarreal",
+          "jugador": "Ayoze Pérez",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/192133.png",
+          "pick": "Ayoze Pérez Anota o Asiste",
+          "probabilidad": 58.7,
+          "racha_l5": "0G/3A/1SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.33,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Ayoze Pérez Anota o Asiste",
+          "proyeccion": 0.74,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #2 Villarreal vs Sabah FA — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Villarreal** monopoliza la posesión y el ritmo (`1.30 xG`) $\\rightarrow$ Genera volumen directo para **Tajon Buchanan** $\\rightarrow$ Rompe el cerrojo mientras **Sabah FA** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Villarreal` (`63.4%`)\n  • 🎯 **Suceso 2 (Punta `Villarreal`):** `Tajon Buchanan OVER 0.5 Tiros al Arco` (`71.0%`)\n  • ⚽ **Suceso 3 (Pegada `Villarreal`):** `Ayoze Pérez Anota o Asiste` (`58.7%`)\n  • 🟨 **Suceso 4 (Desgaste `Sabah FA`):** `Sabah FA OVER 2.5 Tarjetas del Equipo` (`68.9%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`30.4%`** | Cuota Est: `5.10x` | Stake: `1.7%`*",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "08 Dic",
       "hora_partido": "11:45 AM CST",
@@ -2612,8 +4358,83 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.62 / 2.40",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-08 01:00:28",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "AEK Athens FC vs Galatasaray",
+          "equipo": "AEK Athens FC",
+          "jugador": "AEK Athens FC",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "AEK Athens FC OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "AEK Athens FC Más de 0.5 Goles (Anota Gol)",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "AEK Athens FC vs Galatasaray",
+          "equipo": "Galatasaray",
+          "jugador": "Alexey Batrakov",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/355113.png",
+          "pick": "Alexey Batrakov OVER 0.5 Tiros al Arco",
+          "probabilidad": 63.1,
+          "racha_l5": "4G/0A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.49,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Alexey Batrakov Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.0,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "AEK Athens FC vs Galatasaray",
+          "equipo": "Galatasaray",
+          "jugador": "Alexey Batrakov",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/355113.png",
+          "pick": "Alexey Batrakov Anota en Cualquier Momento",
+          "probabilidad": 46.1,
+          "racha_l5": "4G/0A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 3.1,
+          "badge_floor": "⚽ Goleador",
+          "pick_amigable": "Alexey Batrakov Anota en Cualquier Momento",
+          "proyeccion": 0.79,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "AEK Athens FC vs Galatasaray",
+          "equipo": "AEK Athens FC",
+          "jugador": "Stavros Pilios",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/285427.png",
+          "pick": "Stavros Pilios Anota en Cualquier Momento",
+          "probabilidad": 28.0,
+          "racha_l5": "2G/1A/3SOT",
+          "es_true_floor": false,
+          "cuota_real": 13.0,
+          "badge_floor": "⚽ Goleador",
+          "pick_amigable": "Stavros Pilios Anota en Cualquier Momento",
+          "proyeccion": 0.42,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #3 AEK Athens FC vs Galatasaray — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **AEK Athens FC** monopoliza la posesión y el ritmo (`1.41 xG`) $\\rightarrow$ Genera volumen directo para **Stavros Pilios** $\\rightarrow$ Rompe el cerrojo mientras **Galatasaray** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (AEK Athens FC o Empate)` (`66.8%`)\n  • 🎯 **Suceso 2 (Punta `AEK Athens FC`):** `Stavros Pilios Anota en Cualquier Momento` (`28.0%`)\n  • ⚽ **Suceso 3 (Pegada `AEK Athens FC`):** `AEK Athens FC OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Galatasaray`):** `Galatasaray OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`18.7%`** | Cuota Est: `5.10x` | Stake: `0.8%`*",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "08 Dic",
       "hora_partido": "2:00 PM CST",
@@ -2635,8 +4456,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.44 / 3.02",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-08 01:00:34",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "AS Roma vs Sporting CP",
+          "equipo": "Sporting CP",
+          "jugador": "Luis Suárez",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/272722.png",
+          "pick": "Luis Suárez OVER 0.5 Tiros al Arco",
+          "probabilidad": 85.9,
+          "racha_l5": "6G/0A/10SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Luis Suárez Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.96,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "AS Roma vs Sporting CP",
+          "equipo": "AS Roma",
+          "jugador": "Donyell Malen",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/259481.png",
+          "pick": "Donyell Malen OVER 0.5 Tiros al Arco",
+          "probabilidad": 83.0,
+          "racha_l5": "5G/2A/9SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Donyell Malen Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.77,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "AS Roma vs Sporting CP",
+          "equipo": "Sporting CP",
+          "jugador": "Luis Suárez",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/272722.png",
+          "pick": "Luis Suárez Anota o Asiste",
+          "probabilidad": 56.6,
+          "racha_l5": "6G/0A/10SOT",
+          "es_true_floor": false,
+          "cuota_real": 2.25,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Luis Suárez Anota o Asiste",
+          "proyeccion": 1.04,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "AS Roma vs Sporting CP",
+          "equipo": "AS Roma",
+          "jugador": "Matìas Soulè",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/323974.png",
+          "pick": "Matìas Soulè Anota o Asiste",
+          "probabilidad": 54.0,
+          "racha_l5": "1G/3A/2SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.53,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Matìas Soulè Anota o Asiste",
+          "proyeccion": 0.69,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #4 AS Roma vs Sporting CP — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **AS Roma** monopoliza la posesión y el ritmo (`1.27 xG`) $\\rightarrow$ Genera volumen directo para **Donyell Malen** $\\rightarrow$ Rompe el cerrojo mientras **Sporting CP** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (AS Roma o Empate)` (`76.4%`)\n  • 🎯 **Suceso 2 (Punta `AS Roma`):** `Donyell Malen OVER 0.5 Tiros al Arco` (`83.0%`)\n  • ⚽ **Suceso 3 (Pegada `AS Roma`):** `Donyell Malen Anota o Asiste` (`69.8%`)\n  • 🟨 **Suceso 4 (Desgaste `Sporting CP`):** `Sporting CP OVER 2.5 Tarjetas del Equipo` (`80.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`50.9%`** | Cuota Est: `5.10x` | Stake: `4.7%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [AS Roma vs Sporting CP]** `1X (AS Roma o Empate) + Donyell Malen OVER 0.5 Tiros al Arco + Donyell Malen Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.9%` | **Stake Sugerido:** `4.7%`\n**2. [Viking vs Feyenoord]** `1X (Viking o Empate) + Zlatko Tripic Anota o Asiste + Viking OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `43.2%` | **Stake Sugerido:** `3.6%`\n**3. [Manchester United vs RB Leipzig]** `Menos de 2.5 Goles + 1X (Manchester United o Empate) + Manchester United UNDER 1.5 Goles Recibidos (Muro)`\n   └ 🎯 **Prob. SGP Correlacionada:** `42.3%` | **Stake Sugerido:** `3.4%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "08 Dic",
       "hora_partido": "2:00 PM CST",
@@ -2658,8 +4559,83 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.47 / 2.80",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-08 01:00:41",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Aston Villa vs Paris Saint Germain",
+          "equipo": "Aston Villa",
+          "jugador": "Nicolas Jackson",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/308524.png",
+          "pick": "Nicolas Jackson OVER 0.5 Tiros al Arco",
+          "probabilidad": 79.3,
+          "racha_l5": "3G/0A/8SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Nicolas Jackson Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.58,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Aston Villa vs Paris Saint Germain",
+          "equipo": "Paris Saint Germain",
+          "jugador": "Ferran Torres",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/265869.png",
+          "pick": "Ferran Torres OVER 0.5 Tiros al Arco",
+          "probabilidad": 74.3,
+          "racha_l5": "3G/0A/6SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.26,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Ferran Torres Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.36,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Aston Villa vs Paris Saint Germain",
+          "equipo": "Aston Villa",
+          "jugador": "Emiliano Buendía",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/214375.png",
+          "pick": "Emiliano Buendía OVER 0.5 Tiros al Arco",
+          "probabilidad": 70.8,
+          "racha_l5": "2G/0A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.33,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Emiliano Buendía Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.23,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Aston Villa vs Paris Saint Germain",
+          "equipo": "Paris Saint Germain",
+          "jugador": "Ousmane Dembélé",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/229744.png",
+          "pick": "Ousmane Dembélé Anota o Asiste",
+          "probabilidad": 69.8,
+          "racha_l5": "4G/3A/7SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.62,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Ousmane Dembélé Anota o Asiste",
+          "proyeccion": 1.43,
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #5 Aston Villa vs Paris Saint Germain — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Paris Saint Germain** monopoliza la posesión y el ritmo (`1.27 xG`) $\\rightarrow$ Genera volumen directo para **Ousmane Dembélé** $\\rightarrow$ Rompe el cerrojo mientras **Aston Villa** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Paris Saint Germain o Empate)` (`66.4%`)\n  • 🎯 **Suceso 2 (Punta `Paris Saint Germain`):** `Ousmane Dembélé Anota o Asiste` (`69.8%`)\n  • ⚽ **Suceso 3 (Pegada `Paris Saint Germain`):** `Ousmane Dembélé Anota en Cualquier Momento` (`53.3%`)\n  • 🟨 **Suceso 4 (Desgaste `Aston Villa`):** `Aston Villa OVER 2.5 Tarjetas del Equipo` (`73.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.4%`** | Cuota Est: `5.10x` | Stake: `1.4%`*",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "08 Dic",
       "hora_partido": "2:00 PM CST",
@@ -2681,8 +4657,82 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.31 / 3.70",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-08 01:00:47",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Barcelona vs Manchester City",
+          "equipo": "Barcelona",
+          "jugador": "Anthony Gordon",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/268782.png",
+          "pick": "Anthony Gordon OVER 0.5 Tiros al Arco",
+          "probabilidad": 79.2,
+          "racha_l5": "3G/0A/8SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Anthony Gordon Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.57,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Barcelona vs Manchester City",
+          "equipo": "Manchester City",
+          "jugador": "Erling Haaland",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+          "pick": "Erling Haaland OVER 0.5 Tiros al Arco",
+          "probabilidad": 86.5,
+          "racha_l5": "5G/0A/11SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.22,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Erling Haaland Más de 0.5 Tiros al Arco",
+          "proyeccion": 2.69,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Barcelona vs Manchester City",
+          "equipo": "Barcelona",
+          "jugador": "Karim Adeyemi",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/274913.png",
+          "pick": "Karim Adeyemi OVER 0.5 Tiros al Arco",
+          "probabilidad": 71.9,
+          "racha_l5": "3G/0A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.31,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Karim Adeyemi Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.27,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Barcelona vs Manchester City",
+          "equipo": "Manchester City",
+          "jugador": "Phil Foden",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/250787.png",
+          "pick": "Phil Foden Anota o Asiste",
+          "probabilidad": 60.0,
+          "racha_l5": "3G/1A/4SOT",
+          "es_true_floor": false,
+          "cuota_real": 2.3,
+          "badge_floor": "",
+          "pick_amigable": "Phil Foden Anota o Asiste",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #6 Barcelona vs Manchester City — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Barcelona** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Anthony Gordon** $\\rightarrow$ Rompe el cerrojo mientras **Manchester City** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Barcelona o Empate)` (`69.9%`)\n  • 🎯 **Suceso 2 (Punta `Barcelona`):** `Anthony Gordon OVER 0.5 Tiros al Arco` (`79.2%`)\n  • ⚽ **Suceso 3 (Pegada `Barcelona`):** `Raphinha Anota o Asiste` (`60.7%`)\n  • 🟨 **Suceso 4 (Desgaste `Manchester City`):** `Manchester City OVER 2.5 Tarjetas del Equipo` (`74.8%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`38.7%`** | Cuota Est: `5.10x` | Stake: `2.9%`*",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "08 Dic",
       "hora_partido": "2:00 PM CST",
@@ -2704,8 +4754,83 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.27 / 4.50",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-08 01:00:53",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Bayern München vs Slavia Praha",
+          "equipo": "Slavia Praha",
+          "jugador": "Slavia Praha",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Slavia Praha OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Slavia Praha Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Bayern München vs Slavia Praha",
+          "equipo": "Bayern München",
+          "jugador": "Michael Olise",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/286831.png",
+          "pick": "Michael Olise OVER 0.5 Tiros al Arco",
+          "probabilidad": 80.5,
+          "racha_l5": "2G/1A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.22,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Michael Olise Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.63,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Bayern München vs Slavia Praha",
+          "equipo": "Slavia Praha",
+          "jugador": "Slavia Praha",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Slavia Praha UNDER 1.5 Goles Recibidos (Muro)",
+          "probabilidad": 78.6,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Slavia Praha Menos de 1.5 Goles Recibidos (Muro)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Bayern München vs Slavia Praha",
+          "equipo": "Bayern München",
+          "jugador": "Luis Díaz",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/257390.png",
+          "pick": "Luis Díaz OVER 0.5 Tiros al Arco",
+          "probabilidad": 63.8,
+          "racha_l5": "1G/0A/4SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.47,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Luis Díaz Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.02,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #7 Bayern München vs Slavia Praha — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Bayern München** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Michael Olise** $\\rightarrow$ Rompe el cerrojo mientras **Slavia Praha** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Bayern München` (`62.3%`)\n  • 🎯 **Suceso 2 (Punta `Bayern München`):** `Michael Olise OVER 0.5 Tiros al Arco` (`80.5%`)\n  • ⚽ **Suceso 3 (Pegada `Bayern München`):** `Michael Olise Anota o Asiste` (`64.1%`)\n  • 🟨 **Suceso 4 (Desgaste `Slavia Praha`):** `Slavia Praha OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`37.0%`** | Cuota Est: `5.10x` | Stake: `2.6%`*",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "08 Dic",
       "hora_partido": "2:00 PM CST",
@@ -2727,8 +4852,87 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.34 / 3.50",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-08 01:00:59",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Manchester United vs RB Leipzig",
+          "equipo": "RB Leipzig",
+          "jugador": "Antonio Nusa",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/319368.png",
+          "pick": "Antonio Nusa OVER 0.5 Tiros al Arco",
+          "probabilidad": 78.7,
+          "racha_l5": "3G/0A/8SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Antonio Nusa Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.55,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Manchester United vs RB Leipzig",
+          "equipo": "Manchester United",
+          "jugador": "Erling Haaland",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+          "pick": "Erling Haaland OVER 0.5 Tiros al Arco",
+          "probabilidad": 86.5,
+          "racha_l5": "5G/0A/11SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.22,
+          "badge_floor": "",
+          "pick_amigable": "Erling Haaland Más de 0.5 Tiros al Arco",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Manchester United vs RB Leipzig",
+          "equipo": "RB Leipzig",
+          "jugador": "Ridle Baku",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/258963.png",
+          "pick": "Ridle Baku OVER 0.5 Tiros al Arco",
+          "probabilidad": 68.7,
+          "racha_l5": "1G/0A/6SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.37,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Ridle Baku Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.16,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Manchester United vs RB Leipzig",
+          "equipo": "Manchester United",
+          "jugador": "Phil Foden",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/250787.png",
+          "pick": "Phil Foden Anota o Asiste",
+          "probabilidad": 60.0,
+          "racha_l5": "3G/1A/4SOT",
+          "es_true_floor": false,
+          "cuota_real": 2.3,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Phil Foden Anota o Asiste",
+          "proyeccion": 1.21,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #8 Manchester United vs RB Leipzig — 🧱 Guion de Cerrojo Táctico y Reloj Lento (Guerra de Mediocampo)",
+          "valor": "📖 **Cadena Causal:** Duelo físico cerrado (`2.22 xG` | `Paridad xG + Duelo Directo`) $\\rightarrow$ Posesiones trabadas reducen ocasiones claras y elevan interrupciones arbitrales.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `Menos de 2.5 Goles` (`58.4%`)\n  • ⚖️ **Suceso 2 (Piso Tabla):** `1X (Manchester United o Empate)` (`72.5%`)\n  • 🟨 **Suceso 3 (Fricción):** `Tarjetas Más de 4.5` (Proy: `5.2` | `59.4%`)\n  • 🔒 **Suceso 4 (Control Defensivo):** `Manchester United UNDER 1.5 Goles Recibidos (Muro)` (`87.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`42.3%`** | Cuota Est: `5.10x` | Stake: `3.4%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [AS Roma vs Sporting CP]** `1X (AS Roma o Empate) + Donyell Malen OVER 0.5 Tiros al Arco + Donyell Malen Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.9%` | **Stake Sugerido:** `4.7%`\n**2. [Viking vs Feyenoord]** `1X (Viking o Empate) + Zlatko Tripic Anota o Asiste + Viking OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `43.2%` | **Stake Sugerido:** `3.6%`\n**3. [Manchester United vs RB Leipzig]** `Menos de 2.5 Goles + 1X (Manchester United o Empate) + Manchester United UNDER 1.5 Goles Recibidos (Muro)`\n   └ 🎯 **Prob. SGP Correlacionada:** `42.3%` | **Stake Sugerido:** `3.4%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "08 Dic",
       "hora_partido": "2:00 PM CST",
@@ -2750,8 +4954,83 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.36 / 3.55",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-08 01:01:06",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Napoli vs Club Brugge KV",
+          "equipo": "Club Brugge KV",
+          "jugador": "Nicolo Tresoldi",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/335201.png",
+          "pick": "Nicolo Tresoldi OVER 0.5 Tiros al Arco",
+          "probabilidad": 83.2,
+          "racha_l5": "5G/0A/9SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Nicolo Tresoldi Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.78,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Napoli vs Club Brugge KV",
+          "equipo": "Napoli",
+          "jugador": "Noa Lang",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/255344.png",
+          "pick": "Noa Lang OVER 0.5 Tiros al Arco",
+          "probabilidad": 71.9,
+          "racha_l5": "1G/0A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.31,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Noa Lang Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.27,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Napoli vs Club Brugge KV",
+          "equipo": "Club Brugge KV",
+          "jugador": "Carlos Forbs",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/78836.png",
+          "pick": "Carlos Forbs OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.9,
+          "racha_l5": "2G/2A/5SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.49,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Carlos Forbs Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.99,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Napoli vs Club Brugge KV",
+          "equipo": "Napoli",
+          "jugador": "Scott McTominay",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/255850.png",
+          "pick": "Scott McTominay OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.5,
+          "racha_l5": "3G/0A/4SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.5,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Scott McTominay Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.98,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #9 Napoli vs Club Brugge KV — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Napoli** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Noa Lang** $\\rightarrow$ Rompe el cerrojo mientras **Club Brugge KV** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Napoli o Empate)` (`72.6%`)\n  • 🎯 **Suceso 2 (Punta `Napoli`):** `Noa Lang OVER 0.5 Tiros al Arco` (`71.9%`)\n  • ⚽ **Suceso 3 (Pegada `Napoli`):** `Scott McTominay Anota en Cualquier Momento` (`45.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Club Brugge KV`):** `Club Brugge KV OVER 2.5 Tarjetas del Equipo` (`78.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`27.0%`** | Cuota Est: `5.10x` | Stake: `1.2%`*",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "08 Dic",
       "hora_partido": "2:00 PM CST",
