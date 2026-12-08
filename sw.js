@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cypher-ai-pwa-v11';
+const CACHE_NAME = 'cypher-ai-pwa-v12';
 const SHELL_ASSETS = ['./', './index.html', './manifest.json', './assets/icon.svg'];
 
 self.addEventListener('install', (e) => {
