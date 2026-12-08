@@ -632,7 +632,66 @@
       .prop-card.is-true-floor::after,
       .cypher-radar-dot::after { animation: none !important; }
     }
-  </style>
+  
+    .cron-pill-btn {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.18), rgba(6, 182, 212, 0.18));
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      color: #6ee7b7;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .cron-pill-btn:active { transform: scale(0.96); }
+    #cypher-cron-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(2, 6, 23, 0.82);
+      backdrop-filter: blur(8px);
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .cron-box {
+      background: #0f172a;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 18px;
+      width: 100%;
+      max-width: 460px;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 18px;
+      color: #f8fafc;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    }
+    .cron-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      border-radius: 12px;
+      background: rgba(30, 41, 59, 0.75);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+    }
+    .cron-timer {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: #38bdf8;
+      background: rgba(14, 165, 233, 0.14);
+      padding: 4px 9px;
+      border-radius: 8px;
+    }
+    </style>
 </head>
 <body>
   <header>
@@ -660,6 +719,7 @@
       <button class="sport-pill" data-sport="NFL">🏈 NFL</button>
       <button class="sport-pill" data-sport="NHL">🏒 NHL</button>
       <button class="sport-pill" data-sport="UFC">🥊 UFC</button>
+      <button id="btn-cron-radar" class="cron-pill-btn" onclick="abrirCronRadar()">⏱️ <span id="cron-mini-badge">Horarios</span></button>
       <button class="sport-pill" data-sport="SOCCER">⚽ Soccer</button>
       <button class="sport-pill" data-sport="TENNIS">🎾 Tenis</button>
       <button class="sport-pill" data-sport="MLB">⚾ MLB</button>
@@ -1713,5 +1773,132 @@
     aplicarParametrosURL();
     cargarDatos();
   </script>
+
+<div id="cypher-cron-modal" onclick="if(event.target===this)cerrarCronRadar()">
+  <div class="cron-box">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <div>
+        <div style="font-weight:800;font-size:1.05rem;">⏱️ Radar de Ejecución (Hora Reynosa)</div>
+        <div id="cron-reloj-vivo" style="font-size:0.78rem;color:#94a3b8;margin-top:2px;"></div>
+      </div>
+      <button onclick="cerrarCronRadar()" style="background:rgba(148,163,184,0.15);border:none;color:#e2e8f0;border-radius:10px;padding:6px 10px;font-weight:700;cursor:pointer;">✕</button>
+    </div>
+    <div id="cron-sync-banner" style="padding:10px 12px;border-radius:12px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);margin-bottom:12px;font-size:0.82rem;color:#6ee7b7;font-weight:700;"></div>
+    <div id="cron-lista-motores"></div>
+  </div>
+</div>
+<script>
+(function(){
+  const MOTORES_CRON = [
+    { nombre: "⚽ Soccer V11.1", tarea: "Líneas Apertura", dias: [0,1,2,3,4,5,6], h: 1, m: 0 },
+    { nombre: "⚽ Soccer V11.1", tarea: "Pronósticos + Props", dias: [0,1,2,3,4,5,6], h: 4, m: 30 },
+    { nombre: "🎾 Tenis V10.0", tarea: "Pronósticos ATP/WTA", dias: [0,1,2,3,4,5,6], h: 5, m: 30 },
+    { nombre: "🏀 NBA V14.1", tarea: "Líneas Apertura", dias: [0,1,2,3,4,5,6], h: 8, m: 0 },
+    { nombre: "🎓 NCAAB V1.0", tarea: "Líneas Apertura (0 créd.)", dias: [0,1,2,3,4,5,6], h: 8, m: 15 },
+    { nombre: "🏒 NHL V1.0", tarea: "Líneas Apertura Draftea", dias: [0,1,2,3,4,5,6], h: 8, m: 30 },
+    { nombre: "🥊 UFC V1.0", tarea: "Pesaje & Líneas (Vie)", dias: [5], h: 10, m: 0 },
+    { nombre: "🥊 UFC V1.0", tarea: "Cartelera Completa (Sáb)", dias: [6], h: 12, m: 30 },
+    { nombre: "🥊 UFC V1.0", tarea: "Auditoría Post-Evento (Dom)", dias: [0], h: 9, m: 30 },
+    { nombre: "🎓 NCAAB V1.0", tarea: "Pronósticos Tempo-Free", dias: [0,1,2,3,4,5,6], h: 15, m: 30 },
+    { nombre: "🏒 NHL V1.0", tarea: "Pronósticos + SGP Draftea", dias: [0,1,2,3,4,5,6], h: 16, m: 15 },
+    { nombre: "🏀 NBA V14.1", tarea: "Pronósticos + True Floor", dias: [0,1,2,3,4,5,6], h: 17, m: 0 },
+    { nombre: "🏈 NFL V11.1", tarea: "Ventana Jueves / Lunes", dias: [4,1], h: 17, m: 45 },
+    { nombre: "🏈 NFL V11.1", tarea: "Ventana Dominical", dias: [0], h: 11, m: 30 },
+    { nombre: "🎾 Tenis V10.0", tarea: "Líneas Apertura", dias: [0,1,2,3,4,5,6], h: 23, m: 30 }
+  ];
+
+  function ahoraReynosa() {
+    return new Date(new Date().toLocaleString("en-US", { timeZone: "America/Matamoros" }));
+  }
+
+  function proximaEjecucion(item, now) {
+    let mejor = null;
+    for (let dOff = 0; dOff <= 7; dOff++) {
+      const cand = new Date(now);
+      cand.setDate(now.getDate() + dOff);
+      cand.setHours(item.h, item.m, 0, 0);
+      if (item.dias.includes(cand.getDay()) && cand > now) {
+        mejor = cand;
+        break;
+      }
+    }
+    return mejor;
+  }
+
+  function proximoSyncPWA(now) {
+    const cands = [];
+    for (let hOff = 0; hOff <= 1; hOff++) {
+      for (const min of [12, 42]) {
+        const c = new Date(now);
+        c.setHours(now.getHours() + hOff, min, 0, 0);
+        if (c > now) cands.push(c);
+      }
+    }
+    cands.sort((a,b) => a - b);
+    return cands[0];
+  }
+
+  function fmtDuracion(ms) {
+    const seg = Math.max(0, Math.floor(ms / 1000));
+    const d = Math.floor(seg / 86400);
+    const h = Math.floor((seg % 86400) / 3600);
+    const m = Math.floor((seg % 3600) / 60);
+    const s = seg % 60;
+    const pad = n => String(n).padStart(2, "0");
+    return (d > 0 ? d + "d " : "") + pad(h) + ":" + pad(m) + ":" + pad(s);
+  }
+
+  function actualizarRadar() {
+    const now = ahoraReynosa();
+    const lista = MOTORES_CRON.map(m => {
+      const prox = proximaEjecucion(m, now);
+      return { ...m, prox, diff: prox - now };
+    }).sort((a, b) => a.diff - b.diff);
+
+    const badge = document.getElementById("cron-mini-badge");
+    if (badge && lista[0]) {
+      badge.textContent = lista[0].nombre.split(" ")[0] + " " + fmtDuracion(lista[0].diff);
+    }
+
+    const modal = document.getElementById("cypher-cron-modal");
+    if (!modal || modal.style.display !== "flex") return;
+
+    const reloj = document.getElementById("cron-reloj-vivo");
+    if (reloj) reloj.textContent = "Hora actual CST: " + now.toLocaleTimeString("es-MX", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+
+    const syncDt = proximoSyncPWA(now);
+    const banner = document.getElementById("cron-sync-banner");
+    if (banner && syncDt) {
+      banner.innerHTML = "🔄 Próxima publicación automática en PWA: <span style='float:right;font-family:monospace;'>" + fmtDuracion(syncDt - now) + "</span>";
+    }
+
+    const cont = document.getElementById("cron-lista-motores");
+    if (cont) {
+      cont.innerHTML = lista.map((it, idx) => {
+        const hh = String(it.h).padStart(2, "0") + ":" + String(it.m).padStart(2, "0");
+        const borde = idx === 0 ? "border-color:rgba(56,189,248,0.55);background:rgba(14,165,233,0.12);" : "";
+        return `<div class="cron-row" style="${borde}">
+          <div>
+            <div style="font-weight:700;font-size:0.88rem;">${it.nombre}</div>
+            <div style="font-size:0.74rem;color:#94a3b8;">${it.tarea} • <b>${hh} CST</b></div>
+          </div>
+          <div class="cron-timer">${fmtDuracion(it.diff)}</div>
+        </div>`;
+      }).join("");
+    }
+  }
+
+  window.abrirCronRadar = function() {
+    document.getElementById("cypher-cron-modal").style.display = "flex";
+    actualizarRadar();
+  };
+  window.cerrarCronRadar = function() {
+    document.getElementById("cypher-cron-modal").style.display = "none";
+  };
+
+  setInterval(actualizarRadar, 1000);
+  setTimeout(actualizarRadar, 300);
+})();
+</script>
 </body>
 </html>
