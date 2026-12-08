@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-08 16:42 CST",
+  "updated_at": "2026-12-08 17:12 CST",
   "fecha_operativa": "2026-12-08",
   "kpis": {
     "ganados": 547,
-    "perdidos": 381,
-    "total_auditados": 928,
-    "win_rate": 58.9,
-    "unidades_netas": -121.63,
-    "roi_global": -13.1,
-    "picks_hoy": 77,
+    "perdidos": 383,
+    "total_auditados": 930,
+    "win_rate": 58.8,
+    "unidades_netas": -123.9,
+    "roi_global": -13.3,
+    "picks_hoy": 79,
     "aperturas_activas": 92,
-    "props_true_floor_hoy": 6,
-    "props_true_floor_nba_hoy": 0,
+    "props_true_floor_hoy": 8,
+    "props_true_floor_nba_hoy": 2,
     "props_true_floor_nfl_hoy": 0,
     "props_true_floor_soccer_hoy": 6,
-    "props_nba_hit_rate": 56.3,
+    "props_nba_hit_rate": 56.0,
     "props_true_floor_hit_rate": 83.3,
     "props_nfl_hit_rate": 58.9,
     "props_nfl_true_floor_hit_rate": 100.0,
@@ -22,13 +22,13 @@
     "props_soccer_true_floor_hit_rate": 83.3
   },
   "props_calibracion_nba": {
-    "auditados": 135,
-    "ganados": 76,
-    "perdidos": 59,
+    "auditados": 150,
+    "ganados": 84,
+    "perdidos": 66,
     "push": 0,
-    "hit_rate_pct": 56.3,
-    "unidades": 5.71,
-    "roi_pct": 4.2,
+    "hit_rate_pct": 56.0,
+    "unidades": 5.12,
+    "roi_pct": 3.4,
     "true_floor": {
       "auditados": 6,
       "ganados": 5,
@@ -39,9 +39,9 @@
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 17,
-        "total": 25,
-        "pct": 68.0
+        "ganados": 20,
+        "total": 30,
+        "pct": 66.7
       },
       "75-79%": {
         "ganados": 19,
@@ -49,9 +49,9 @@
         "pct": 59.4
       },
       "80%+": {
-        "ganados": 12,
-        "total": 18,
-        "pct": 66.7
+        "ganados": 13,
+        "total": 20,
+        "pct": 65.0
       }
     }
   },
@@ -206,11 +206,11 @@
   "resumen_deportes": {
     "NBA": {
       "ganados": 187,
-      "perdidos": 93,
-      "total": 280,
-      "win_rate": 66.8,
-      "unidades": -6.94,
-      "roi": -2.5
+      "perdidos": 95,
+      "total": 282,
+      "win_rate": 66.3,
+      "unidades": -9.21,
+      "roi": -3.3
     },
     "NCAAB": {
       "ganados": 0,
@@ -271,127 +271,139 @@
   },
   "curva_banca": [
     {
-      "fecha": "2026-11-07",
-      "unidades": -0.35
-    },
-    {
       "fecha": "2026-11-08",
-      "unidades": 2.24
+      "unidades": 2.59
     },
     {
       "fecha": "2026-11-09",
-      "unidades": 3.59
+      "unidades": 3.94
     },
     {
       "fecha": "2026-11-10",
-      "unidades": 3.42
+      "unidades": 3.77
     },
     {
       "fecha": "2026-11-11",
-      "unidades": 2.28
+      "unidades": 2.63
     },
     {
       "fecha": "2026-11-12",
-      "unidades": -0.68
+      "unidades": -0.33
     },
     {
       "fecha": "2026-11-13",
-      "unidades": -2.53
+      "unidades": -2.18
     },
     {
       "fecha": "2026-11-14",
-      "unidades": -55.8
+      "unidades": -55.45
     },
     {
       "fecha": "2026-11-15",
-      "unidades": -80.12
+      "unidades": -79.77
     },
     {
       "fecha": "2026-11-16",
-      "unidades": -80.46
+      "unidades": -80.11
     },
     {
       "fecha": "2026-11-17",
-      "unidades": -90.54
+      "unidades": -90.19
     },
     {
       "fecha": "2026-11-18",
-      "unidades": -96.83
+      "unidades": -96.48
     },
     {
       "fecha": "2026-11-19",
-      "unidades": -98.05
+      "unidades": -97.7
     },
     {
       "fecha": "2026-11-20",
-      "unidades": -97.8
+      "unidades": -97.45
     },
     {
       "fecha": "2026-11-21",
-      "unidades": -101.74
+      "unidades": -101.39
     },
     {
       "fecha": "2026-11-22",
-      "unidades": -104.42
+      "unidades": -104.07
     },
     {
       "fecha": "2026-11-23",
-      "unidades": -107.43
+      "unidades": -107.08
     },
     {
       "fecha": "2026-11-24",
-      "unidades": -110.03
+      "unidades": -109.68
     },
     {
       "fecha": "2026-11-25",
-      "unidades": -107.51
+      "unidades": -107.16
     },
     {
       "fecha": "2026-11-26",
-      "unidades": -106.96
+      "unidades": -106.61
     },
     {
       "fecha": "2026-11-27",
-      "unidades": -104.01
+      "unidades": -103.66
     },
     {
       "fecha": "2026-11-28",
-      "unidades": -102.09
+      "unidades": -101.74
     },
     {
       "fecha": "2026-11-29",
-      "unidades": -101.69
+      "unidades": -101.34
     },
     {
       "fecha": "2026-11-30",
-      "unidades": -100.32
+      "unidades": -99.97
     },
     {
       "fecha": "2026-12-01",
-      "unidades": -105.05
+      "unidades": -104.7
     },
     {
       "fecha": "2026-12-02",
-      "unidades": -107.8
+      "unidades": -107.45
     },
     {
       "fecha": "2026-12-03",
-      "unidades": -108.27
+      "unidades": -107.92
     },
     {
       "fecha": "2026-12-04",
-      "unidades": -106.88
+      "unidades": -106.53
     },
     {
       "fecha": "2026-12-05",
-      "unidades": -107.37
+      "unidades": -107.02
     },
     {
       "fecha": "2026-12-06",
-      "unidades": -106.89
+      "unidades": -106.54
+    },
+    {
+      "fecha": "2026-12-07",
+      "unidades": -107.43
     }
   ],
   "diamantes": [
+    {
+      "deporte": "NBA",
+      "titulo": "🛡️ CYPHER AI: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-08)",
+      "descripcion": "El **Filtro Maestro de Francotirador V14.0** analizó toda la cartelera y bloqueó el Boleto Diamante de hoy debido a **incertidumbre médica (GTD), desgaste de gira larga, riesgo de regresión 3PT, terna arbitral adversa o dinero Sharp en contra (RLM)**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay de Equipos hoy. Revisa los **True Floor Props** y los **Guiones de Control de Reloj** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radares Informativos (Solo Referencia Estadística)",
+          "valor": "• **Hándicap con mayor cobertura:** `San Antonio Spurs @ Memphis Grizzlies` ➡️ **Memphis Grizzlies +9.5** (`60.1%`)\n• **Total con mayor proyección:** `San Antonio Spurs @ Memphis Grizzlies` ➡️ **MÁS DE (Over) 217.0** (`53.0%`)"
+        }
+      ]
+    },
     {
       "deporte": "NCAAB",
       "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NCAAB — 2026-12-08",
@@ -479,6 +491,22 @@
       "proyeccion": 1.96
     },
     {
+      "deporte": "NBA",
+      "partido": "Boston Celtics @ Atlanta Hawks",
+      "equipo": "Atlanta Hawks",
+      "jugador": "Jalen Johnson",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4701230.png",
+      "pick": "Jalen Johnson OVER 36.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 83.2,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": true,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/8",
+      "badge_floor": "🔒 TRUE FLOOR 7/8",
+      "pick_amigable": "Jalen Johnson Más de 36.5 Pts+Reb+Ast (PRA)"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Napoli vs Club Brugge KV",
       "equipo": "Club Brugge KV",
@@ -557,6 +585,22 @@
       "badge_floor": "🔒 TRUE FLOOR",
       "pick_amigable": "Antonio Nusa Más de 0.5 Tiros al Arco",
       "proyeccion": 1.55
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Boston Celtics @ Atlanta Hawks",
+      "equipo": "Atlanta Hawks",
+      "jugador": "Nickeil Alexander-Walker",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png",
+      "pick": "Nickeil Alexander-Walker UNDER 3.5 Triples (3PM)",
+      "probabilidad": 72.1,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": true,
+      "cuota_real": 1.69,
+      "ratio_l10": "7/8",
+      "badge_floor": "🔒 TRUE FLOOR 7/8",
+      "pick_amigable": "Nickeil Alexander-Walker Menos de 3.5 Triples (3PM)"
     },
     {
       "deporte": "SOCCER",
@@ -702,6 +746,22 @@
       "pick_amigable": "Slavia Praha Menos de 1.5 Goles Recibidos (Muro)"
     },
     {
+      "deporte": "NBA",
+      "partido": "Boston Celtics @ Atlanta Hawks",
+      "equipo": "Boston Celtics",
+      "jugador": "Jayson Tatum",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
+      "pick": "Jayson Tatum UNDER 25.5 Puntos",
+      "probabilidad": 77.1,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.38,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "Jayson Tatum Menos de 25.5 Puntos"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Viking vs Feyenoord",
       "equipo": "Feyenoord",
@@ -732,6 +792,22 @@
       "badge_floor": "🎯 Tiros al Arco",
       "pick_amigable": "Ferran Torres Más de 0.5 Tiros al Arco",
       "proyeccion": 1.36
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Boston Celtics @ Atlanta Hawks",
+      "equipo": "Boston Celtics",
+      "jugador": "Paul George",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png",
+      "pick": "Paul George UNDER 5.5 Rebotes",
+      "probabilidad": 72.5,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.36,
+      "ratio_l10": "5/7",
+      "badge_floor": "",
+      "pick_amigable": "Paul George Menos de 5.5 Rebotes"
     },
     {
       "deporte": "SOCCER",
@@ -828,6 +904,54 @@
       "badge_floor": "🎯 Tiros al Arco",
       "pick_amigable": "Ridle Baku Más de 0.5 Tiros al Arco",
       "proyeccion": 1.16
+    },
+    {
+      "deporte": "NBA",
+      "partido": "San Antonio Spurs @ Memphis Grizzlies",
+      "equipo": "Memphis Grizzlies",
+      "jugador": "Taylor Hendricks",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4684806.png",
+      "pick": "Taylor Hendricks UNDER 16.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 65.8,
+      "racha_l5": "🟢🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/10",
+      "badge_floor": "",
+      "pick_amigable": "Taylor Hendricks Menos de 16.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "San Antonio Spurs @ Memphis Grizzlies",
+      "equipo": "Memphis Grizzlies",
+      "jugador": "Jaylen Wells",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5112087.png",
+      "pick": "Jaylen Wells UNDER 16.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 64.5,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/10",
+      "badge_floor": "",
+      "pick_amigable": "Jaylen Wells Menos de 16.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "San Antonio Spurs @ Memphis Grizzlies",
+      "equipo": "San Antonio Spurs",
+      "jugador": "Dylan Harper",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
+      "pick": "Dylan Harper UNDER 4.5 Asistencias",
+      "probabilidad": 64.4,
+      "racha_l5": "🟢🟢🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.67,
+      "ratio_l10": "4/5",
+      "badge_floor": "🛡️ SÓLIDO 4/5",
+      "pick_amigable": "Dylan Harper Menos de 4.5 Asistencias"
     },
     {
       "deporte": "SOCCER",
@@ -973,6 +1097,22 @@
       "proyeccion": 0.74
     },
     {
+      "deporte": "NBA",
+      "partido": "San Antonio Spurs @ Memphis Grizzlies",
+      "equipo": "San Antonio Spurs",
+      "jugador": "De'Aaron Fox",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066259.png",
+      "pick": "De'Aaron Fox UNDER 5.5 Asistencias",
+      "probabilidad": 58.4,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.43,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "De'Aaron Fox Menos de 5.5 Asistencias"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "AS Roma vs Sporting CP",
       "equipo": "Sporting CP",
@@ -1039,11 +1179,30 @@
   ],
   "props_resumenes": [
     {
+      "deporte": "NBA",
+      "texto": "**1. [Atlanta Hawks]** `Jalen Johnson OVER 36.5 Pts+Reb+Ast (PRA)` (`🔒 TRUE FLOOR`) ➡️ **Prob: `83.2%`** (`@1.87` | Proy: `42.0` | 🟢🟢🟢🟢🟢)\n**2. [Atlanta Hawks]** `Nickeil Alexander-Walker UNDER 3.5 Triples (3PM)` (`🔒 TRUE FLOOR`) ➡️ **Prob: `72.1%`** (`@1.69` | Proy: `2.2` | 🟢🟢🟢🟢🟢)\n\n> 💰 **Cuota Real Combinada:** `3.16x` | **Prob. Conjunta Calibrada:** `60.0%` | **Stake:** `5.0%`"
+    },
+    {
       "deporte": "SOCCER",
       "texto": "**1. [AS Roma vs Sporting CP]** `Luis Suárez OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `85.9%`** (`@1.22` | Proy: `1.96`)\n**2. [Napoli vs Club Brugge KV]** `Nicolo Tresoldi OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `83.2%`** (`@1.22` | Proy: `1.78`)\n**3. [AS Roma vs Sporting CP]** `Donyell Malen OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `83.0%`** (`@1.22` | Proy: `1.77`)\n**4. [Aston Villa vs Paris Saint Germain]** `Nicolas Jackson OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `79.3%`** (`@1.22` | Proy: `1.58`)\n\n> 💰 **Cuota Combinada:** `2.22x` | **Prob. Conjunta:** `47.0%` | **Stake:** `0.5%`"
     }
   ],
   "guiones": [
+    {
+      "titulo": "🏀 #1 Boston Celtics @ Atlanta Hawks — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Boston Celtics** toma el mando del partido (`56.4%` Prob Calibrada vs `🔴 DvP #9 Muro Defensivo (108.8 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Derrick White** y el soporte en tableros/creación de **Jayson Tatum** $\\rightarrow$ **Atlanta Hawks** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Jalen Johnson**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Boston Celtics (ML)` (`56.4%`)\n  • 🔥 **Suceso 2 (Eje `Boston Celtics`):** `Derrick White OVER 20.5 Pts+Reb+Ast (PRA)` (Proy: `21.0` | `54.3%`)\n  • 🤝 **Suceso 3 (Sinergia `Boston Celtics`):** `Jayson Tatum UNDER 25.5 Puntos` (Proy: `20.5` | `77.1%`)\n  • 📡 **Suceso 4 (Persecución `Atlanta Hawks`):** `Jalen Johnson OVER 36.5 Pts+Reb+Ast (PRA)` (Proy: `42.0` | `83.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`29.1%`** | Cuota Est: `5.50x` | Stake: `1.6%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #2 San Antonio Spurs @ Memphis Grizzlies — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **San Antonio Spurs** toma el mando del partido (`68.0%` Prob Calibrada vs `🔴 DvP #3 Muro Defensivo (104.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Victor Wembanyama** y el soporte en tableros/creación de **Dylan Harper** $\\rightarrow$ **Memphis Grizzlies** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Cam Spencer**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana San Antonio Spurs (ML)` (`68.0%`)\n  • 🔥 **Suceso 2 (Eje `San Antonio Spurs`):** `Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA)` (Proy: `49.5` | `62.0%`)\n  • 🤝 **Suceso 3 (Sinergia `San Antonio Spurs`):** `Dylan Harper UNDER 4.5 Asistencias` (Proy: `3.7` | `64.4%`)\n  • 📡 **Suceso 4 (Persecución `Memphis Grizzlies`):** `Cam Spencer OVER 23.5 Pts+Reb+Ast (PRA)` (Proy: `25.2` | `62.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`29.8%`** | Cuota Est: `5.50x` | Stake: `1.7%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [San Antonio Spurs @ Memphis Grizzlies]** `Gana San Antonio Spurs + Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA) (San Antonio Spurs) + Cam Spencer OVER 23.5 Pts+Reb+Ast (PRA) (Memphis Grizzlies)`\n   └ 🎯 **Prob. SGP Correlacionada:** `29.8%` | **Stake Sugerido:** `1.7%`\n**2. [Boston Celtics @ Atlanta Hawks]** `Gana Boston Celtics + Derrick White OVER 20.5 Pts+Reb+Ast (PRA) (Boston Celtics) + Jalen Johnson OVER 36.5 Pts+Reb+Ast (PRA) (Atlanta Hawks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `29.1%` | **Stake Sugerido:** `1.6%`",
+      "deporte": "NBA"
+    },
     {
       "titulo": "🎬 Guion Dominio NCAAB: Illinois Fighting Illini @ Minnesota Golden Gophers",
       "valor": "1️⃣ **Hándicap:** `Illinois Fighting Illini -11.5` (`54.8%`)\n2️⃣ **Totales:** `Menos de 162.5 pts` (`74.0%`)\n📊 *Proyección Tempo-Free:* `Illinois Fighting Illini 82.8 - 69.7 Minnesota Golden Gophers`",
@@ -1146,6 +1305,266 @@
     }
   ],
   "picks_hoy": [
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-08",
+      "duelo": "San Antonio Spurs @ Memphis Grizzlies",
+      "pick_principal": "Ganador: San Antonio Spurs",
+      "cuota": 1.27,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "5c975759ee91",
+      "equipo_a": "San Antonio Spurs",
+      "equipo_b": "Memphis Grizzlies",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Memphis Grizzlies:** `🔴 DvP #3 Muro Defensivo (104.7 PA)` | eFG `49.6%` • 3PAr `43%` • Pintura `41p` (`⚖️ Zonas Balanceadas`)\n> **San Antonio Spurs:** `🔴 DvP #11 Muro Defensivo (109.6 PA)` | eFG `58.5%` • 3PAr `44%` • Pintura `49p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "San Antonio Spurs",
+        "prob": 68.0
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "Memphis Grizzlies +9.5",
+        "prob": 60.1
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 217.0 pts",
+        "prob": 53.0
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "Memphis Grizzlies",
+          "jugador": "Taylor Hendricks",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4684806.png",
+          "pick": "Taylor Hendricks UNDER 16.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 65.8,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/10",
+          "badge_floor": "",
+          "pick_amigable": "Taylor Hendricks Menos de 16.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "Memphis Grizzlies",
+          "jugador": "Jaylen Wells",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5112087.png",
+          "pick": "Jaylen Wells UNDER 16.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 64.5,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/10",
+          "badge_floor": "",
+          "pick_amigable": "Jaylen Wells Menos de 16.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "San Antonio Spurs",
+          "jugador": "Dylan Harper",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
+          "pick": "Dylan Harper UNDER 4.5 Asistencias",
+          "probabilidad": 64.4,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.67,
+          "ratio_l10": "4/5",
+          "badge_floor": "🛡️ SÓLIDO 4/5",
+          "pick_amigable": "Dylan Harper Menos de 4.5 Asistencias",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "San Antonio Spurs",
+          "jugador": "De'Aaron Fox",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066259.png",
+          "pick": "De'Aaron Fox UNDER 5.5 Asistencias",
+          "probabilidad": 58.4,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.43,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "De'Aaron Fox Menos de 5.5 Asistencias",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #2 San Antonio Spurs @ Memphis Grizzlies — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **San Antonio Spurs** toma el mando del partido (`68.0%` Prob Calibrada vs `🔴 DvP #3 Muro Defensivo (104.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Victor Wembanyama** y el soporte en tableros/creación de **Dylan Harper** $\\rightarrow$ **Memphis Grizzlies** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Cam Spencer**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana San Antonio Spurs (ML)` (`68.0%`)\n  • 🔥 **Suceso 2 (Eje `San Antonio Spurs`):** `Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA)` (Proy: `49.5` | `62.0%`)\n  • 🤝 **Suceso 3 (Sinergia `San Antonio Spurs`):** `Dylan Harper UNDER 4.5 Asistencias` (Proy: `3.7` | `64.4%`)\n  • 📡 **Suceso 4 (Persecución `Memphis Grizzlies`):** `Cam Spencer OVER 23.5 Pts+Reb+Ast (PRA)` (Proy: `25.2` | `62.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`29.8%`** | Cuota Est: `5.50x` | Stake: `1.7%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [San Antonio Spurs @ Memphis Grizzlies]** `Gana San Antonio Spurs + Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA) (San Antonio Spurs) + Cam Spencer OVER 23.5 Pts+Reb+Ast (PRA) (Memphis Grizzlies)`\n   └ 🎯 **Prob. SGP Correlacionada:** `29.8%` | **Stake Sugerido:** `1.7%`\n**2. [Boston Celtics @ Atlanta Hawks]** `Gana Boston Celtics + Derrick White OVER 20.5 Pts+Reb+Ast (PRA) (Boston Celtics) + Jalen Johnson OVER 36.5 Pts+Reb+Ast (PRA) (Atlanta Hawks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `29.1%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Memphis Grizzlies: +8.5 pts",
+        "linea_2": "Altas / Bajas: 219.5 pts",
+        "casino": "Pinnacle",
+        "captura": "2026-12-08 08:00:06"
+      },
+      "fecha_corta": "08 Dic",
+      "hora_partido": "8:30 PM CST",
+      "fecha_hora": "08 Dic • 8:30 PM CST",
+      "commence_utc": "2026-12-09T02:30:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-08",
+      "duelo": "Boston Celtics @ Atlanta Hawks",
+      "pick_principal": "Ganador: Boston Celtics",
+      "cuota": 1.55,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "eca4a831d61e",
+      "equipo_a": "Boston Celtics",
+      "equipo_b": "Atlanta Hawks",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Atlanta Hawks:** `🔴 DvP #9 Muro Defensivo (108.8 PA)` | eFG `53.2%` • 3PAr `44%` • Pintura `52p` (`🧱 Muro en Aro Rival • 🎯 Lluvia 3PT Abierta`)\n> **Boston Celtics:** `🔴 DvP #1 Muro Defensivo (103.3 PA)` | eFG `55.7%` • 3PAr `44%` • Pintura `43p` (`🎯 Lluvia 3PT Abierta`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "Atlanta Hawks +5.0",
+        "prob": 58.6
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "Boston Celtics",
+        "prob": 56.4
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 217.0 pts",
+        "prob": 51.2
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Atlanta Hawks",
+          "equipo": "Atlanta Hawks",
+          "jugador": "Jalen Johnson",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4701230.png",
+          "pick": "Jalen Johnson OVER 36.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 83.2,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/8",
+          "badge_floor": "🔒 TRUE FLOOR 7/8",
+          "pick_amigable": "Jalen Johnson Más de 36.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Atlanta Hawks",
+          "equipo": "Atlanta Hawks",
+          "jugador": "Nickeil Alexander-Walker",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png",
+          "pick": "Nickeil Alexander-Walker UNDER 3.5 Triples (3PM)",
+          "probabilidad": 72.1,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.69,
+          "ratio_l10": "7/8",
+          "badge_floor": "🔒 TRUE FLOOR 7/8",
+          "pick_amigable": "Nickeil Alexander-Walker Menos de 3.5 Triples (3PM)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Atlanta Hawks",
+          "equipo": "Boston Celtics",
+          "jugador": "Jayson Tatum",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
+          "pick": "Jayson Tatum UNDER 25.5 Puntos",
+          "probabilidad": 77.1,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.38,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Jayson Tatum Menos de 25.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Atlanta Hawks",
+          "equipo": "Boston Celtics",
+          "jugador": "Paul George",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png",
+          "pick": "Paul George UNDER 5.5 Rebotes",
+          "probabilidad": 72.5,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.36,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Paul George Menos de 5.5 Rebotes",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #1 Boston Celtics @ Atlanta Hawks — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Boston Celtics** toma el mando del partido (`56.4%` Prob Calibrada vs `🔴 DvP #9 Muro Defensivo (108.8 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Derrick White** y el soporte en tableros/creación de **Jayson Tatum** $\\rightarrow$ **Atlanta Hawks** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Jalen Johnson**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Boston Celtics (ML)` (`56.4%`)\n  • 🔥 **Suceso 2 (Eje `Boston Celtics`):** `Derrick White OVER 20.5 Pts+Reb+Ast (PRA)` (Proy: `21.0` | `54.3%`)\n  • 🤝 **Suceso 3 (Sinergia `Boston Celtics`):** `Jayson Tatum UNDER 25.5 Puntos` (Proy: `20.5` | `77.1%`)\n  • 📡 **Suceso 4 (Persecución `Atlanta Hawks`):** `Jalen Johnson OVER 36.5 Pts+Reb+Ast (PRA)` (Proy: `42.0` | `83.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`29.1%`** | Cuota Est: `5.50x` | Stake: `1.6%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [San Antonio Spurs @ Memphis Grizzlies]** `Gana San Antonio Spurs + Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA) (San Antonio Spurs) + Cam Spencer OVER 23.5 Pts+Reb+Ast (PRA) (Memphis Grizzlies)`\n   └ 🎯 **Prob. SGP Correlacionada:** `29.8%` | **Stake Sugerido:** `1.7%`\n**2. [Boston Celtics @ Atlanta Hawks]** `Gana Boston Celtics + Derrick White OVER 20.5 Pts+Reb+Ast (PRA) (Boston Celtics) + Jalen Johnson OVER 36.5 Pts+Reb+Ast (PRA) (Atlanta Hawks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `29.1%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Atlanta Hawks: +5.5 pts",
+        "linea_2": "Altas / Bajas: 217.5 pts",
+        "casino": "Pinnacle",
+        "captura": "2026-12-08 08:00:05"
+      },
+      "fecha_corta": "08 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "08 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-09T00:00:00Z"
+    },
     {
       "deporte": "SOCCER",
       "liga": "UEFA Champions League",
@@ -5171,8 +5590,88 @@
       "linea_2": "Altas / Bajas: 217.5 pts",
       "casino": "Pinnacle",
       "captura": "2026-12-08 08:00:05",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Atlanta Hawks",
+          "equipo": "Atlanta Hawks",
+          "jugador": "Jalen Johnson",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4701230.png",
+          "pick": "Jalen Johnson OVER 36.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 83.2,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/8",
+          "badge_floor": "🔒 TRUE FLOOR 7/8",
+          "pick_amigable": "Jalen Johnson Más de 36.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Atlanta Hawks",
+          "equipo": "Atlanta Hawks",
+          "jugador": "Nickeil Alexander-Walker",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png",
+          "pick": "Nickeil Alexander-Walker UNDER 3.5 Triples (3PM)",
+          "probabilidad": 72.1,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.69,
+          "ratio_l10": "7/8",
+          "badge_floor": "🔒 TRUE FLOOR 7/8",
+          "pick_amigable": "Nickeil Alexander-Walker Menos de 3.5 Triples (3PM)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Atlanta Hawks",
+          "equipo": "Boston Celtics",
+          "jugador": "Jayson Tatum",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
+          "pick": "Jayson Tatum UNDER 25.5 Puntos",
+          "probabilidad": 77.1,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.38,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Jayson Tatum Menos de 25.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Boston Celtics @ Atlanta Hawks",
+          "equipo": "Boston Celtics",
+          "jugador": "Paul George",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png",
+          "pick": "Paul George UNDER 5.5 Rebotes",
+          "probabilidad": 72.5,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.36,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Paul George Menos de 5.5 Rebotes",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #1 Boston Celtics @ Atlanta Hawks — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Boston Celtics** toma el mando del partido (`56.4%` Prob Calibrada vs `🔴 DvP #9 Muro Defensivo (108.8 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Derrick White** y el soporte en tableros/creación de **Jayson Tatum** $\\rightarrow$ **Atlanta Hawks** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Jalen Johnson**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Boston Celtics (ML)` (`56.4%`)\n  • 🔥 **Suceso 2 (Eje `Boston Celtics`):** `Derrick White OVER 20.5 Pts+Reb+Ast (PRA)` (Proy: `21.0` | `54.3%`)\n  • 🤝 **Suceso 3 (Sinergia `Boston Celtics`):** `Jayson Tatum UNDER 25.5 Puntos` (Proy: `20.5` | `77.1%`)\n  • 📡 **Suceso 4 (Persecución `Atlanta Hawks`):** `Jalen Johnson OVER 36.5 Pts+Reb+Ast (PRA)` (Proy: `42.0` | `83.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`29.1%`** | Cuota Est: `5.50x` | Stake: `1.6%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [San Antonio Spurs @ Memphis Grizzlies]** `Gana San Antonio Spurs + Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA) (San Antonio Spurs) + Cam Spencer OVER 23.5 Pts+Reb+Ast (PRA) (Memphis Grizzlies)`\n   └ 🎯 **Prob. SGP Correlacionada:** `29.8%` | **Stake Sugerido:** `1.7%`\n**2. [Boston Celtics @ Atlanta Hawks]** `Gana Boston Celtics + Derrick White OVER 20.5 Pts+Reb+Ast (PRA) (Boston Celtics) + Jalen Johnson OVER 36.5 Pts+Reb+Ast (PRA) (Atlanta Hawks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `29.1%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "08 Dic",
       "hora_partido": "6:00 PM CST",
@@ -5194,8 +5693,88 @@
       "linea_2": "Altas / Bajas: 219.5 pts",
       "casino": "Pinnacle",
       "captura": "2026-12-08 08:00:06",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "Memphis Grizzlies",
+          "jugador": "Taylor Hendricks",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4684806.png",
+          "pick": "Taylor Hendricks UNDER 16.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 65.8,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/10",
+          "badge_floor": "",
+          "pick_amigable": "Taylor Hendricks Menos de 16.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "Memphis Grizzlies",
+          "jugador": "Jaylen Wells",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5112087.png",
+          "pick": "Jaylen Wells UNDER 16.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 64.5,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/10",
+          "badge_floor": "",
+          "pick_amigable": "Jaylen Wells Menos de 16.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "San Antonio Spurs",
+          "jugador": "Dylan Harper",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
+          "pick": "Dylan Harper UNDER 4.5 Asistencias",
+          "probabilidad": 64.4,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.67,
+          "ratio_l10": "4/5",
+          "badge_floor": "🛡️ SÓLIDO 4/5",
+          "pick_amigable": "Dylan Harper Menos de 4.5 Asistencias",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "San Antonio Spurs",
+          "jugador": "De'Aaron Fox",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066259.png",
+          "pick": "De'Aaron Fox UNDER 5.5 Asistencias",
+          "probabilidad": 58.4,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.43,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "De'Aaron Fox Menos de 5.5 Asistencias",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #2 San Antonio Spurs @ Memphis Grizzlies — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **San Antonio Spurs** toma el mando del partido (`68.0%` Prob Calibrada vs `🔴 DvP #3 Muro Defensivo (104.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Victor Wembanyama** y el soporte en tableros/creación de **Dylan Harper** $\\rightarrow$ **Memphis Grizzlies** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Cam Spencer**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana San Antonio Spurs (ML)` (`68.0%`)\n  • 🔥 **Suceso 2 (Eje `San Antonio Spurs`):** `Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA)` (Proy: `49.5` | `62.0%`)\n  • 🤝 **Suceso 3 (Sinergia `San Antonio Spurs`):** `Dylan Harper UNDER 4.5 Asistencias` (Proy: `3.7` | `64.4%`)\n  • 📡 **Suceso 4 (Persecución `Memphis Grizzlies`):** `Cam Spencer OVER 23.5 Pts+Reb+Ast (PRA)` (Proy: `25.2` | `62.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`29.8%`** | Cuota Est: `5.50x` | Stake: `1.7%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [San Antonio Spurs @ Memphis Grizzlies]** `Gana San Antonio Spurs + Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA) (San Antonio Spurs) + Cam Spencer OVER 23.5 Pts+Reb+Ast (PRA) (Memphis Grizzlies)`\n   └ 🎯 **Prob. SGP Correlacionada:** `29.8%` | **Stake Sugerido:** `1.7%`\n**2. [Boston Celtics @ Atlanta Hawks]** `Gana Boston Celtics + Derrick White OVER 20.5 Pts+Reb+Ast (PRA) (Boston Celtics) + Jalen Johnson OVER 36.5 Pts+Reb+Ast (PRA) (Atlanta Hawks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `29.1%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "08 Dic",
       "hora_partido": "8:30 PM CST",
@@ -8012,6 +8591,46 @@
     {
       "deporte": "NBA",
       "liga": "NBA",
+      "fecha": "2026-12-07",
+      "duelo": "Golden State Warriors @ New Orleans Pelicans",
+      "pick_principal": "Ganador: New Orleans Pelicans",
+      "cuota": 2.35,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-07",
+      "duelo": "Brooklyn Nets @ Chicago Bulls",
+      "pick_principal": "Ganador: Chicago Bulls",
+      "cuota": 1.72,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-07",
+      "duelo": "Charlotte Hornets @ Toronto Raptors",
+      "pick_principal": "Ganador: Toronto Raptors",
+      "cuota": 1.47,
+      "estado": "Ganado",
+      "ganancia": 0.47
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-07",
+      "duelo": "Miami Heat @ Indiana Pacers",
+      "pick_principal": "Ganador: Indiana Pacers",
+      "cuota": 1.64,
+      "estado": "Ganado",
+      "ganancia": 0.64
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
       "fecha": "2026-12-06",
       "duelo": "Sacramento Kings @ Denver Nuggets",
       "pick_principal": "Ganador: Denver Nuggets",
@@ -8768,46 +9387,6 @@
       "cuota": 1.6,
       "estado": "Perdido",
       "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-11-25",
-      "duelo": "Miami Heat @ Philadelphia 76ers",
-      "pick_principal": "Ganador: Miami Heat",
-      "cuota": 3.0,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NFL",
-      "liga": "NFL",
-      "fecha": "2026-11-25",
-      "duelo": "GB @ LA",
-      "pick_principal": "Ganador: LA",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "SOCCER",
-      "liga": "Liga MX",
-      "fecha": "2026-11-25",
-      "duelo": "Monterrey vs Club America",
-      "pick_principal": "⚽ Más de 1.5 Goles",
-      "cuota": 1.31,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "SOCCER",
-      "liga": "Liga MX",
-      "fecha": "2026-11-25",
-      "duelo": "Toluca vs Atlas",
-      "pick_principal": "⚽ Más de 1.5 Goles",
-      "cuota": 1.16,
-      "estado": "Ganado",
-      "ganancia": 0.16
     }
   ]
 }
