@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 17:12 CST",
+  "updated_at": "2026-12-07 18:12 CST",
   "fecha_operativa": "2026-12-07",
   "kpis": {
     "ganados": 552,
@@ -8,7 +8,7 @@
     "win_rate": 59.0,
     "unidades_netas": -123.03,
     "roi_global": -13.1,
-    "picks_hoy": 4,
+    "picks_hoy": 5,
     "aperturas_activas": 23,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
@@ -16,7 +16,7 @@
     "props_true_floor_soccer_hoy": 0,
     "props_nba_hit_rate": 56.3,
     "props_true_floor_hit_rate": 83.3,
-    "props_nfl_hit_rate": 58.7,
+    "props_nfl_hit_rate": 58.9,
     "props_nfl_true_floor_hit_rate": 100.0,
     "props_soccer_hit_rate": 0.0,
     "props_soccer_true_floor_hit_rate": 0.0
@@ -56,31 +56,31 @@
     }
   },
   "props_calibracion_nfl": {
-    "auditados": 46,
-    "ganados": 27,
-    "perdidos": 19,
+    "auditados": 90,
+    "ganados": 53,
+    "perdidos": 37,
     "push": 0,
-    "hit_rate_pct": 58.7,
-    "unidades": 4.05,
-    "roi_pct": 8.8,
+    "hit_rate_pct": 58.9,
+    "unidades": 10.51,
+    "roi_pct": 11.7,
     "true_floor": {
-      "auditados": 2,
-      "ganados": 2,
+      "auditados": 3,
+      "ganados": 3,
       "perdidos": 0,
       "hit_rate_pct": 100.0,
-      "unidades": 1.74,
+      "unidades": 2.61,
       "roi_pct": 87.0
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 4,
-        "total": 6,
-        "pct": 66.7
+        "ganados": 6,
+        "total": 12,
+        "pct": 50.0
       },
       "75-79%": {
         "ganados": 5,
-        "total": 5,
-        "pct": 100.0
+        "total": 6,
+        "pct": 83.3
       },
       "80%+": {
         "ganados": 3,
@@ -369,6 +369,26 @@
           "valor": "• **Hándicap Más Sólido:** `Golden State Warriors @ New Orleans Pelicans` ➡️ **New Orleans Pelicans +3.0** (`63.3%`)\n• **Total Más Sólido (O/U):** `Golden State Warriors @ New Orleans Pelicans` ➡️ **MENOS DE (Under) 235.0** (`64.3%`)"
         }
       ]
+    },
+    {
+      "deporte": "NFL",
+      "titulo": "💎 NFL CYPHER AI: FILTRO MAESTRO 'PICKS DIAMANTE' (2026-12-07)",
+      "descripcion": "Selección institucional de **Francotirador V11.0 (Cero Relleno)**. Solo aparecen partidos que superaron **EPA Filtrado 60/40 SOS, Clima en Vivo, Árbitro, Regresos, Candado GTD y Escudo RLM Semanal**.",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 BALA DE PLATA ÚNICA: APUESTA DIRECTA BLINDADA (1 SELECCIÓN)",
+          "valor": "**1. DAL @ SEA** — `💎💎💎 DIAMANTE PURO (Grado A+)`\n> 🎯 **Pick Diamante:** `DAL +6.5` (`73.7%` Prob Calibrada | Cuota: `2.02`)\n> 🛡️ **Auditoría 3 Compuertas:** Cobertura Key# `73.7%` | Titulares 100% Sanos\n> ⭐ **Prop Ancla del Juego:** `SEA: QB S.Darnold UNDER 248.5 Yds Pase (Proy: 213.3 | Prob: 68.7%)`"
+        },
+        {
+          "titulo": "💰 Matemática del Boleto Diamante",
+          "valor": "> **Cuota Total:** `2.02x`\n> **Probabilidad Conjunta Real:** `73.7%`\n> **Stake Institucional Sugerido:** `5.0%` del Bankroll *(Se recomienda jugar también cada Bala de Plata en derecho)*"
+        },
+        {
+          "titulo": "📌 Radares Especiales de la Jornada (Líderes por Mercado)",
+          "valor": "• **Hándicap Más Sólido:** `DAL @ SEA` ➡️ **DAL +6.5** (`73.7%`)\n• **Total Más Sólido (O/U):** `DAL @ SEA` ➡️ **MENOS DE (Under) 51.5** (`66.3%`)"
+        }
+      ]
     }
   ],
   "props": [
@@ -501,6 +521,22 @@
       "pick_amigable": "Bam Adebayo Menos de 5.5 Asistencias"
     },
     {
+      "deporte": "NFL",
+      "partido": "DAL @ SEA",
+      "equipo": "SEA",
+      "jugador": "QB S.Darnold",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB S.Darnold UNDER 248.5 Yds Pase",
+      "probabilidad": 68.7,
+      "racha_l5": "🟢🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.43,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB S.Darnold Menos de 248.5 Yds Pase"
+    },
+    {
       "deporte": "NBA",
       "partido": "Miami Heat @ Indiana Pacers",
       "equipo": "Indiana Pacers",
@@ -581,6 +617,22 @@
       "pick_amigable": "Julius Randle Más de 30.5 Pts+Reb+Ast (PRA)"
     },
     {
+      "deporte": "NFL",
+      "partido": "DAL @ SEA",
+      "equipo": "SEA",
+      "jugador": "RB Z.Charbonnet",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB Z.Charbonnet UNDER 79.5 Yds Tierra",
+      "probabilidad": 63.3,
+      "racha_l5": "🟢🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.34,
+      "ratio_l10": "3/4",
+      "badge_floor": "🛡️ SÓLIDO 3/4",
+      "pick_amigable": "RB Z.Charbonnet Menos de 79.5 Yds Tierra"
+    },
+    {
       "deporte": "NBA",
       "partido": "Miami Heat @ Indiana Pacers",
       "equipo": "Miami Heat",
@@ -627,12 +679,48 @@
       "ratio_l10": "7/9",
       "badge_floor": "🛡️ SÓLIDO 7/9",
       "pick_amigable": "Jeremiah Fears Más de 24.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "DAL @ SEA",
+      "equipo": "DAL",
+      "jugador": "QB D.Prescott",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB D.Prescott OVER 1.5 Pases TD",
+      "probabilidad": 58.4,
+      "racha_l5": "🔴🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.91,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB D.Prescott Más de 1.5 Pases TD"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "DAL @ SEA",
+      "equipo": "DAL",
+      "jugador": "RB J.Williams",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB J.Williams OVER 57.5 Yds Tierra",
+      "probabilidad": 55.4,
+      "racha_l5": "🔴🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 2.5,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "RB J.Williams Más de 57.5 Yds Tierra"
     }
   ],
   "props_resumenes": [
     {
       "deporte": "NBA",
       "texto": "**1. [Golden State Warriors]** `Brandin Podziemski OVER 22.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `84.9%`** (`@1.87` | Proy: `27.3` | 🟢🔴🟢🟢🟢)\n**2. [Toronto Raptors]** `Scottie Barnes OVER 40.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `81.0%`** (`@1.87` | Proy: `46.8` | 🔴🟢🔴🟢🟢)\n**3. [Chicago Bulls]** `Matas Buzelis OVER 24.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `74.7%`** (`@1.87` | Proy: `28.1` | 🔴🟢🟢🟢🔴)\n**4. [Toronto Raptors]** `Immanuel Quickley OVER 6.5 Asistencias` (`🛡️ SÓLIDO`) ➡️ **Prob: `72.2%`** (`@2.50` | Proy: `10.7` | 🟢🔴🟢🟢🟢)\n\n> 💰 **Cuota Real Combinada:** `16.35x` | **Prob. Conjunta Calibrada:** `37.1%` | **Stake:** `4.9%`"
+    },
+    {
+      "deporte": "NFL",
+      "texto": "**1. [SEA]** `QB S.Darnold UNDER 248.5 Yds Pase` (`🛡️ SÓLIDO`) ➡️ **Prob: `68.7%`** (`@1.43` | Proy: `213.3` | 🟢🔴🔴🟢🟢)\n**2. [SEA]** `RB Z.Charbonnet UNDER 79.5 Yds Tierra` (`🛡️ SÓLIDO`) ➡️ **Prob: `63.3%`** (`@1.34` | Proy: `74.1` | 🟢🟢🔴🟢)\n**3. [DAL]** `QB D.Prescott OVER 1.5 Pases TD` (`🛡️ SÓLIDO`) ➡️ **Prob: `58.4%`** (`@1.91` | Proy: `2.2` | 🔴🟢🟢🟢🟢)\n**4. [DAL]** `RB J.Williams OVER 57.5 Yds Tierra` (`🛡️ SÓLIDO`) ➡️ **Prob: `55.4%`** (`@2.50` | Proy: `67.4` | 🔴🟢🟢🟢🟢)\n\n> 💰 **Cuota Real Combinada:** `9.21x` | **Prob. Conjunta Calibrada:** `14.1%` | **Stake:** `0.5%`"
     }
   ],
   "guiones": [
@@ -660,6 +748,16 @@
       "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
       "valor": "**1. [Charlotte Hornets @ Toronto Raptors]** `Gana Toronto Raptors + Scottie Barnes OVER 40.5 Pts+Reb+Ast (PRA) (Toronto Raptors) + Grayson Allen OVER 17.5 Pts+Reb+Ast (PRA) (Charlotte Hornets)`\n   └ 🎯 **Prob. SGP Correlacionada:** `42.7%` | **Stake Sugerido:** `3.6%`\n**2. [Miami Heat @ Indiana Pacers]** `MENOS DE (Under) 234.0 + Davion Mitchell OVER 24.5 Pts+Reb+Ast (PRA) + Kelly Oubre Jr. OVER 18.5 Pts+Reb+Ast (PRA)`\n   └ 🎯 **Prob. SGP Correlacionada:** `29.7%` | **Stake Sugerido:** `1.7%`\n**3. [Golden State Warriors @ New Orleans Pelicans]** `MENOS DE (Under) 235.0 + New Orleans Pelicans +3.0 + Jeremiah Fears UNDER 16.5 Puntos`\n   └ 🎯 **Prob. SGP Correlacionada:** `29.3%` | **Stake Sugerido:** `1.7%`",
       "deporte": "NBA"
+    },
+    {
+      "titulo": "🏈 #1 DAL @ SEA — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **DAL** toma el control del marcador (`59.1%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB J.Williams** (`DvP Tierra #3`) $\\rightarrow$ **SEA** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR J.Smith-Njigba** [🦓 Ref Under (Brad Rogers)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana DAL (ML)` (`59.1%`)\n  • 🏃 **Suceso 2 (Reloj `DAL`):** `RB J.Williams OVER 57.5 Yds Tierra` (Proy: `67.4` | `55.4%`)\n  • 🎯 **Suceso 3 (Aire `DAL`):** `QB D.Prescott OVER 1.5 Pases TD` (Proy: `2.2` | `58.4%`)\n  • 📡 **Suceso 4 (Persecución `SEA`):** `WR J.Smith-Njigba OVER 7.5 Recepciones` (Proy: `8.0` | `55.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`20.8%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [DAL @ SEA]** `Gana DAL + RB J.Williams OVER 57.5 Yds Tierra (DAL) + WR J.Smith-Njigba OVER 7.5 Recepciones (SEA)`\n   └ 🎯 **Prob. SGP Correlacionada:** `20.8%` | **Stake Sugerido:** `0.8%`",
+      "deporte": "NFL"
     }
   ],
   "picks_hoy": [
@@ -1177,6 +1275,136 @@
       "hora_partido": "6:00 PM CST",
       "fecha_hora": "07 Dic • 6:00 PM CST",
       "commence_utc": "2026-12-08T00:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-07",
+      "duelo": "DAL @ SEA",
+      "pick_principal": "Ganador: DAL",
+      "cuota": 3.32,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "ec112f319d1a",
+      "equipo_a": "DAL",
+      "equipo_b": "SEA",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (51.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`66.3%` | Cuota: `2.00`) *(Ap: `50.5`)*\n> **Proyección V11.0:** `45.3` pts (`DAL: 24.6` - `SEA: 20.7`)\n> 📈 **Hit Rate Over 51.5 (L5):** `40%` (`DAL:` 🟢🔴🟢🟢🟢 | `SEA:` 🔴🔴🔴🔴🔴)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "DAL +6.5",
+        "prob": 73.7
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 51.5 pts",
+        "prob": 66.3
+      },
+      "pick_3": {
+        "etiqueta": "Ganador",
+        "texto": "DAL",
+        "prob": 59.1
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "DAL @ SEA",
+          "equipo": "SEA",
+          "jugador": "QB S.Darnold",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB S.Darnold UNDER 248.5 Yds Pase",
+          "probabilidad": 68.7,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.43,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB S.Darnold Menos de 248.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "DAL @ SEA",
+          "equipo": "SEA",
+          "jugador": "RB Z.Charbonnet",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB Z.Charbonnet UNDER 79.5 Yds Tierra",
+          "probabilidad": 63.3,
+          "racha_l5": "🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.34,
+          "ratio_l10": "3/4",
+          "badge_floor": "🛡️ SÓLIDO 3/4",
+          "pick_amigable": "RB Z.Charbonnet Menos de 79.5 Yds Tierra",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "DAL @ SEA",
+          "equipo": "DAL",
+          "jugador": "QB D.Prescott",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB D.Prescott OVER 1.5 Pases TD",
+          "probabilidad": 58.4,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.91,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB D.Prescott Más de 1.5 Pases TD",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "DAL @ SEA",
+          "equipo": "DAL",
+          "jugador": "RB J.Williams",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB J.Williams OVER 57.5 Yds Tierra",
+          "probabilidad": 55.4,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 2.5,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB J.Williams Más de 57.5 Yds Tierra",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 DAL @ SEA — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **DAL** toma el control del marcador (`59.1%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB J.Williams** (`DvP Tierra #3`) $\\rightarrow$ **SEA** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR J.Smith-Njigba** [🦓 Ref Under (Brad Rogers)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana DAL (ML)` (`59.1%`)\n  • 🏃 **Suceso 2 (Reloj `DAL`):** `RB J.Williams OVER 57.5 Yds Tierra` (Proy: `67.4` | `55.4%`)\n  • 🎯 **Suceso 3 (Aire `DAL`):** `QB D.Prescott OVER 1.5 Pases TD` (Proy: `2.2` | `58.4%`)\n  • 📡 **Suceso 4 (Persecución `SEA`):** `WR J.Smith-Njigba OVER 7.5 Recepciones` (Proy: `8.0` | `55.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`20.8%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [DAL @ SEA]** `Gana DAL + RB J.Williams OVER 57.5 Yds Tierra (DAL) + WR J.Smith-Njigba OVER 7.5 Recepciones (SEA)`\n   └ 🎯 **Prob. SGP Correlacionada:** `20.8%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap SEA: -6.0 pts",
+        "linea_2": "Altas / Bajas: 50.5 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-11-25 10:00:10"
+      },
+      "fecha_corta": "07 Dic",
+      "hora_partido": "7:15 PM CST",
+      "fecha_hora": "07 Dic • 7:15 PM CST",
+      "commence_utc": "2026-12-08T01:15:00Z"
     }
   ],
   "aperturas": [
@@ -1602,8 +1830,88 @@
       "linea_2": "Altas / Bajas: 50.5 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-11-25 10:00:10",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "DAL @ SEA",
+          "equipo": "SEA",
+          "jugador": "QB S.Darnold",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB S.Darnold UNDER 248.5 Yds Pase",
+          "probabilidad": 68.7,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.43,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB S.Darnold Menos de 248.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "DAL @ SEA",
+          "equipo": "SEA",
+          "jugador": "RB Z.Charbonnet",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB Z.Charbonnet UNDER 79.5 Yds Tierra",
+          "probabilidad": 63.3,
+          "racha_l5": "🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.34,
+          "ratio_l10": "3/4",
+          "badge_floor": "🛡️ SÓLIDO 3/4",
+          "pick_amigable": "RB Z.Charbonnet Menos de 79.5 Yds Tierra",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "DAL @ SEA",
+          "equipo": "DAL",
+          "jugador": "QB D.Prescott",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB D.Prescott OVER 1.5 Pases TD",
+          "probabilidad": 58.4,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.91,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB D.Prescott Más de 1.5 Pases TD",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "DAL @ SEA",
+          "equipo": "DAL",
+          "jugador": "RB J.Williams",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB J.Williams OVER 57.5 Yds Tierra",
+          "probabilidad": 55.4,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 2.5,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB J.Williams Más de 57.5 Yds Tierra",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 DAL @ SEA — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **DAL** toma el control del marcador (`59.1%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB J.Williams** (`DvP Tierra #3`) $\\rightarrow$ **SEA** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR J.Smith-Njigba** [🦓 Ref Under (Brad Rogers)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana DAL (ML)` (`59.1%`)\n  • 🏃 **Suceso 2 (Reloj `DAL`):** `RB J.Williams OVER 57.5 Yds Tierra` (Proy: `67.4` | `55.4%`)\n  • 🎯 **Suceso 3 (Aire `DAL`):** `QB D.Prescott OVER 1.5 Pases TD` (Proy: `2.2` | `58.4%`)\n  • 📡 **Suceso 4 (Persecución `SEA`):** `WR J.Smith-Njigba OVER 7.5 Recepciones` (Proy: `8.0` | `55.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`20.8%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [DAL @ SEA]** `Gana DAL + RB J.Williams OVER 57.5 Yds Tierra (DAL) + WR J.Smith-Njigba OVER 7.5 Recepciones (SEA)`\n   └ 🎯 **Prob. SGP Correlacionada:** `20.8%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "07 Dic",
       "hora_partido": "7:15 PM CST",
