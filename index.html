@@ -526,6 +526,7 @@
     body[data-sport="NBA"]    { --cypher-glow: rgba(249, 115, 22, 0.24); --cypher-glow-sec: rgba(234, 88, 12, 0.11); }
     body[data-sport="SOCCER"] { --cypher-glow: rgba(16, 185, 129, 0.24); --cypher-glow-sec: rgba(0, 229, 255, 0.10); }
     body[data-sport="NFL"]    { --cypher-glow: rgba(59, 130, 246, 0.26); --cypher-glow-sec: rgba(99, 102, 241, 0.12); }
+    body[data-sport="NHL"]    { --cypher-glow: rgba(56, 189, 248, 0.26); --cypher-glow-sec: rgba(14, 165, 233, 0.12); }
     body[data-sport="TENNIS"] { --cypher-glow: rgba(163, 230, 53, 0.22); --cypher-glow-sec: rgba(16, 185, 129, 0.10); }
     body[data-sport="MLB"]    { --cypher-glow: rgba(239, 68, 68, 0.24);  --cypher-glow-sec: rgba(245, 158, 11, 0.10); }
 
@@ -654,6 +655,7 @@
       <button class="sport-pill active" data-sport="ALL">⚡ Todos</button>
       <button class="sport-pill" data-sport="NBA">🏀 NBA</button>
       <button class="sport-pill" data-sport="NFL">🏈 NFL</button>
+      <button class="sport-pill" data-sport="NHL">🏒 NHL</button>
       <button class="sport-pill" data-sport="SOCCER">⚽ Soccer</button>
       <button class="sport-pill" data-sport="TENNIS">🎾 Tenis</button>
       <button class="sport-pill" data-sport="MLB">⚾ MLB</button>
@@ -802,7 +804,7 @@
     let currentModalMatch = null;
     let currentModalTeam = 'ALL';
 
-    const icons = { NBA: '🏀', NFL: '🏈', SOCCER: '⚽', TENNIS: '🎾', MLB: '⚾' };
+    const icons = { NBA: '🏀', NFL: '🏈', NHL: '🏒', SOCCER: '⚽', TENNIS: '🎾', MLB: '⚾' };
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
     const cleanMd = (s) => esc(s)
       .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
@@ -813,7 +815,7 @@
     const CypherFX = (() => {
       function setSportGlow(deporteRaw) {
         const d = String(deporteRaw || 'ALL').toUpperCase();
-        const validos = ['NBA', 'SOCCER', 'NFL', 'TENNIS', 'MLB'];
+        const validos = ['NBA', 'SOCCER', 'NFL', 'NHL', 'TENNIS', 'MLB'];
         document.body.setAttribute('data-sport', validos.includes(d) ? d : 'ALL');
       }
 
@@ -1557,7 +1559,7 @@
         const raw = localStorage.getItem('cypher_push_prefs');
         if (raw) return JSON.parse(raw);
       } catch (e) {}
-      return { sport_nba: '1', sport_nfl: '1', sport_soccer: '1', sport_tennis: '1', sport_mlb: '1' };
+      return { sport_nba: '1', sport_nfl: '1', sport_nhl: '1', sport_soccer: '1', sport_tennis: '1', sport_mlb: '1' };
     }
 
     function guardarPrefsPush(prefs) {
@@ -1568,7 +1570,7 @@
       const params = new URLSearchParams(window.location.search);
       const sp = (params.get('sport') || '').toUpperCase();
       const vw = (params.get('view') || '').toLowerCase();
-      if (['ALL', 'NBA', 'NFL', 'SOCCER', 'TENNIS', 'MLB'].includes(sp)) {
+      if (['ALL', 'NBA', 'NFL', 'NHL', 'SOCCER', 'TENNIS', 'MLB'].includes(sp)) {
         activeSport = sp;
         document.querySelectorAll('#sportPills .sport-pill').forEach((x) => {
           const on = x.dataset.sport === sp;
