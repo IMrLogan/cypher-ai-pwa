@@ -95,11 +95,13 @@
     saveLiveTickets(live); saveSlip([]); document.querySelectorAll('[data-slip-id]').forEach(b => { b.classList.remove('in-slip'); b.textContent = '+ Boleto'; }); cambiarKellyTab('LIVE');
   };
 
+  const _d0 = new Date(Date.now() - 6*3600*1000).toISOString().slice(0,10).replace(/-/g,'');
+  const _d1 = new Date(Date.now() + 18*3600*1000).toISOString().slice(0,10).replace(/-/g,'');
   const ESPN_URLS = {
-    NBA: ['https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard'],
-    NCAAB: ['https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=350'],
+    NBA: [`https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=${_d0}`, `https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=${_d1}`],
+    NCAAB: [`https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=350&dates=${_d0}`, `https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=350&dates=${_d1}`],
     NFL: ['https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard'],
-    NHL: ['https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard'],
+    NHL: [`https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=${_d0}`, `https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=${_d1}`],
     SOCCER: ['https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard','https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard','https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard','https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard','https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard','https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/scoreboard'],
     UFC: ['https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard']
   };
