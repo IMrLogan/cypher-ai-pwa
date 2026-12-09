@@ -692,6 +692,7 @@
       border-radius: 8px;
     }
     </style>
+  <link rel="stylesheet" href="kelly_live.css">
 </head>
 <body>
   <header>
@@ -1163,7 +1164,10 @@
               <span class="badge purple">${pr.probabilidad ? Number(pr.probabilidad).toFixed(1) + '% prob.' : pr.deporte}</span>
             </div>
             ${hasBadges ? `<div class="prop-badges-row">${badgeFloor}${badgeOdds}${badgeProy}</div>` : ''}
-            <div class="prop-pick">${esc(limpiarTextoPick(pr.pick_amigable || pr.pick))}</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+              <div class="prop-pick">${esc(limpiarTextoPick(pr.pick_amigable || pr.pick))}</div>
+              ${window.renderSlipBtn ? window.renderSlipBtn({id:'PROP:'+(pr.partido||'')+':'+(pr.jugador||'')+':'+(pr.pick||''),deporte:pr.deporte||'NBA',partido:pr.partido||'',jugador:pr.jugador||'',pick:limpiarTextoPick(pr.pick_amigable||pr.pick),cuota:Number(pr.cuota_real||1.85),prob:Number(pr.probabilidad||74),tipo:'PROP'}) : ''}
+            </div>
             <div class="prop-foot">
               <span>${pr.equipo ? esc(pr.equipo) : (icons[pr.deporte] || '') + ' ' + esc(pr.partido)}</span>
               <span>${pr.deporte === 'SOCCER' ? 'Stats:' : 'Reciente:'} ${esc(pr.racha_l5 || '—')}</span>
@@ -1223,7 +1227,7 @@
             <div class="pick-tier primary">
               <div class="tier-head">
                 <span>🥇 Pick #1 • ${esc(p1.etiqueta)}</span>
-                ${prob1}
+                <div style="display:flex;align-items:center;gap:6px;">${prob1}${window.renderSlipBtn ? window.renderSlipBtn({id:'GAME:'+p.id+':1',deporte:p.deporte,partido:p.duelo,pick:limpiarTextoPick(p1.texto),cuota:Number(p.cuota||1.91),prob:Number(p1.prob||58),tipo:'GAME'}) : ''}</div>
               </div>
               <div class="tier-val">${esc(limpiarTextoPick(p1.texto))}</div>
             </div>
@@ -1900,5 +1904,6 @@
   setTimeout(actualizarRadar, 300);
 })();
 </script>
+  <script src="kelly_live.js"></script>
 </body>
 </html>
