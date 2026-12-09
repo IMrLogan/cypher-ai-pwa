@@ -138,7 +138,7 @@
 
   async function evaluarLeg(leg) {
     const obj = parseObjetivo(leg), evs = await getEvsDep(leg.deporte);
-    const tk = norm(leg.partido).split(/\s*(?:@|\bvs\.?\b|\bat\b)\s*/).filter(Boolean);
+    const tk = String(leg.partido || '').split(/\s*(?:@|\bvs\.?\b|\bat\b)\s*/i).map(x => norm(x)).filter(Boolean);
     const ev = evs.find(e => {
       const cs = ((e.competitions && e.competitions[0]) || {}).competitors || [];
       const names = cs.map(c => norm((c.team && c.team.displayName) || (c.athlete && c.athlete.displayName) || ''));
