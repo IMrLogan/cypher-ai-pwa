@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 08:42 CST",
+  "updated_at": "2026-12-09 10:12 CST",
   "fecha_operativa": "2026-12-09",
   "kpis": {
     "ganados": 549,
@@ -9,7 +9,7 @@
     "unidades_netas": -121.89,
     "roi_global": -13.0,
     "picks_hoy": 2,
-    "aperturas_activas": 67,
+    "aperturas_activas": 83,
     "props_true_floor_hoy": 4,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
@@ -1767,6 +1767,374 @@
       "commence_utc": "2026-12-15T01:15:00Z"
     },
     {
+      "id": "d1e2ea1a6e9e",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-17",
+      "duelo": "SF @ LAC",
+      "equipo_a": "SF",
+      "equipo_b": "LAC",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "linea_1": "Hándicap LAC: +13.0 pts",
+      "linea_2": "Altas / Bajas: 47.5 pts",
+      "casino": "BetOnline.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "17 Dic",
+      "hora_partido": "7:15 PM CST",
+      "fecha_hora": "17 Dic • 7:15 PM CST",
+      "commence_utc": "2026-12-18T01:15:00Z"
+    },
+    {
+      "id": "45a81c7a1fae",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-19",
+      "duelo": "SEA @ PHI",
+      "equipo_a": "SEA",
+      "equipo_b": "PHI",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+      "linea_1": "Hándicap PHI: +7.5 pts",
+      "linea_2": "Altas / Bajas: 40.0 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "19 Dic",
+      "hora_partido": "4:00 PM CST",
+      "fecha_hora": "19 Dic • 4:00 PM CST",
+      "commence_utc": "2026-12-19T22:00:00Z"
+    },
+    {
+      "id": "0eeee5791e26",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-19",
+      "duelo": "CHI @ BUF",
+      "equipo_a": "CHI",
+      "equipo_b": "BUF",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+      "linea_1": "Hándicap BUF: -2.0 pts",
+      "linea_2": "Altas / Bajas: 52.0 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "19 Dic",
+      "hora_partido": "7:20 PM CST",
+      "fecha_hora": "19 Dic • 7:20 PM CST",
+      "commence_utc": "2026-12-20T01:20:00Z"
+    },
+    {
+      "id": "19fd4b571afa",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-20",
+      "duelo": "ATL @ WAS",
+      "equipo_a": "ATL",
+      "equipo_b": "WAS",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+      "linea_1": "Hándicap WAS: -5.5 pts",
+      "linea_2": "Altas / Bajas: 42.0 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "20 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "20 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-20T18:00:00Z"
+    },
+    {
+      "id": "36148aebf419",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-20",
+      "duelo": "BAL @ PIT",
+      "equipo_a": "BAL",
+      "equipo_b": "PIT",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+      "linea_1": "Hándicap PIT: -3.0 pts",
+      "linea_2": "Altas / Bajas: 39.5 pts",
+      "casino": "BetOnline.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "20 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "20 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-20T18:00:00Z"
+    },
+    {
+      "id": "bd7190dc47f4",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-20",
+      "duelo": "CIN @ CAR",
+      "equipo_a": "CIN",
+      "equipo_b": "CAR",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+      "linea_1": "Hándicap CAR: +3.5 pts",
+      "linea_2": "Altas / Bajas: 51.5 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "20 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "20 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-20T18:00:00Z"
+    },
+    {
+      "id": "795eff263fb2",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-20",
+      "duelo": "CLE @ NYG",
+      "equipo_a": "CLE",
+      "equipo_b": "NYG",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+      "linea_1": "Hándicap NYG: -3.0 pts",
+      "linea_2": "Altas / Bajas: 41.0 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "20 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "20 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-20T18:00:00Z"
+    },
+    {
+      "id": "9dab668f76ad",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-20",
+      "duelo": "MIA @ GB",
+      "equipo_a": "MIA",
+      "equipo_b": "GB",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+      "linea_1": "Hándicap GB: -14.5 pts",
+      "linea_2": "Altas / Bajas: 42.5 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "20 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "20 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-20T18:00:00Z"
+    },
+    {
+      "id": "74c8e4e96d44",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-20",
+      "duelo": "JAX @ HOU",
+      "equipo_a": "JAX",
+      "equipo_b": "HOU",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+      "linea_1": "Hándicap HOU: +1.0 pts",
+      "linea_2": "Altas / Bajas: 46.5 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "20 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "20 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-20T18:00:00Z"
+    },
+    {
+      "id": "573719236ec5",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-20",
+      "duelo": "IND @ TEN",
+      "equipo_a": "IND",
+      "equipo_b": "TEN",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+      "linea_1": "Hándicap TEN: -2.5 pts",
+      "linea_2": "Altas / Bajas: 46.5 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "20 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "20 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-20T18:00:00Z"
+    },
+    {
+      "id": "e7d083fbad3f",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-20",
+      "duelo": "NO @ TB",
+      "equipo_a": "NO",
+      "equipo_b": "TB",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+      "linea_1": "Hándicap TB: -5.5 pts",
+      "linea_2": "Altas / Bajas: 42.5 pts",
+      "casino": "BetOnline.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "20 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "20 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-20T18:00:00Z"
+    },
+    {
+      "id": "fc1c75971a26",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-20",
+      "duelo": "NYJ @ ARI",
+      "equipo_a": "NYJ",
+      "equipo_b": "ARI",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+      "linea_1": "Hándicap ARI: +3.5 pts",
+      "linea_2": "Altas / Bajas: 45.5 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "20 Dic",
+      "hora_partido": "3:05 PM CST",
+      "fecha_hora": "20 Dic • 3:05 PM CST",
+      "commence_utc": "2026-12-20T21:05:00Z"
+    },
+    {
+      "id": "099994fbd2d0",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-20",
+      "duelo": "DAL @ LA",
+      "equipo_a": "DAL",
+      "equipo_b": "LA",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "linea_1": "Hándicap LA: -6.5 pts",
+      "linea_2": "Altas / Bajas: 51.5 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "20 Dic",
+      "hora_partido": "3:25 PM CST",
+      "fecha_hora": "20 Dic • 3:25 PM CST",
+      "commence_utc": "2026-12-20T21:25:00Z"
+    },
+    {
+      "id": "298496d84017",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-20",
+      "duelo": "DEN @ LV",
+      "equipo_a": "DEN",
+      "equipo_b": "LV",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+      "linea_1": "Hándicap LV: +4.5 pts",
+      "linea_2": "Altas / Bajas: 43.5 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "20 Dic",
+      "hora_partido": "3:25 PM CST",
+      "fecha_hora": "20 Dic • 3:25 PM CST",
+      "commence_utc": "2026-12-20T21:25:00Z"
+    },
+    {
+      "id": "f890a5c3117c",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-20",
+      "duelo": "DET @ MIN",
+      "equipo_a": "DET",
+      "equipo_b": "MIN",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+      "linea_1": "Hándicap MIN: -2.5 pts",
+      "linea_2": "Altas / Bajas: 45.5 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "20 Dic",
+      "hora_partido": "7:20 PM CST",
+      "fecha_hora": "20 Dic • 7:20 PM CST",
+      "commence_utc": "2026-12-21T01:20:00Z"
+    },
+    {
+      "id": "27e76d3fb236",
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-21",
+      "duelo": "NE @ KC",
+      "equipo_a": "NE",
+      "equipo_b": "KC",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+      "linea_1": "Hándicap KC: -9.5 pts",
+      "linea_2": "Altas / Bajas: 41.5 pts",
+      "casino": "LowVig.ag",
+      "captura": "2026-12-09 10:00:09",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "21 Dic",
+      "hora_partido": "7:15 PM CST",
+      "fecha_hora": "21 Dic • 7:15 PM CST",
+      "commence_utc": "2026-12-22T01:15:00Z"
+    },
+    {
       "id": "218829e354ae",
       "deporte": "SOCCER",
       "liga": "UEFA Champions League",
@@ -2946,9 +3314,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "7:30 PM CST",
+      "fecha_hora": "09 Dic • 7:30 PM CST",
+      "commence_utc": "2026-12-10T01:30:00Z"
     },
     {
       "id": "d322aedd7d58",
@@ -2969,9 +3337,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "09 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-09T23:00:00Z"
     },
     {
       "id": "635fac4d4a3b",
@@ -2992,9 +3360,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "1:00 PM CST",
+      "fecha_hora": "09 Dic • 1:00 PM CST",
+      "commence_utc": "2026-12-09T19:00:00Z"
     },
     {
       "id": "767531207912",
@@ -3015,9 +3383,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "5:30 PM CST",
+      "fecha_hora": "09 Dic • 5:30 PM CST",
+      "commence_utc": "2026-12-09T23:30:00Z"
     },
     {
       "id": "74188bccaf13",
@@ -3038,9 +3406,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "c61c9aa15637",
@@ -3061,9 +3429,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "10f6ee3760be",
@@ -3084,9 +3452,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "84d8245d7664",
@@ -3107,9 +3475,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "10:00 AM CST",
+      "fecha_hora": "09 Dic • 10:00 AM CST",
+      "commence_utc": "2026-12-09T16:00:00Z"
     },
     {
       "id": "81413be4ecee",
@@ -3129,10 +3497,10 @@
       "props_partido": [],
       "guiones_partido": [],
       "apertura_ref": null,
-      "fecha_corta": "08 Dic",
-      "hora_partido": "7:00 PM CST",
-      "fecha_hora": "08 Dic • 7:00 PM CST",
-      "commence_utc": "2026-12-09T01:00:00Z"
+      "fecha_corta": "09 Dic",
+      "hora_partido": "1:00 PM CST",
+      "fecha_hora": "09 Dic • 1:00 PM CST",
+      "commence_utc": "2026-12-09T19:00:00Z"
     },
     {
       "id": "1a4935195d1f",
@@ -3153,9 +3521,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "3:00 PM CST",
+      "fecha_hora": "09 Dic • 3:00 PM CST",
+      "commence_utc": "2026-12-09T21:00:00Z"
     },
     {
       "id": "6764a462d541",
@@ -3176,9 +3544,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "09 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-09T23:00:00Z"
     },
     {
       "id": "4d1c2ebbb993",
@@ -3199,9 +3567,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "5:30 PM CST",
+      "fecha_hora": "09 Dic • 5:30 PM CST",
+      "commence_utc": "2026-12-09T23:30:00Z"
     },
     {
       "id": "12176efe3d2f",
@@ -3222,9 +3590,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "5:30 PM CST",
+      "fecha_hora": "09 Dic • 5:30 PM CST",
+      "commence_utc": "2026-12-09T23:30:00Z"
     },
     {
       "id": "171419fc42c5",
@@ -3244,10 +3612,10 @@
       "props_partido": [],
       "guiones_partido": [],
       "apertura_ref": null,
-      "fecha_corta": "08 Dic",
-      "hora_partido": "7:00 PM CST",
-      "fecha_hora": "08 Dic • 7:00 PM CST",
-      "commence_utc": "2026-12-09T01:00:00Z"
+      "fecha_corta": "09 Dic",
+      "hora_partido": "1:00 PM CST",
+      "fecha_hora": "09 Dic • 1:00 PM CST",
+      "commence_utc": "2026-12-09T19:00:00Z"
     },
     {
       "id": "69b8ccec619b",
@@ -3268,9 +3636,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "af5501b414f8",
@@ -3291,9 +3659,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "37910ea69eb4",
@@ -3314,9 +3682,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "647c40310af5",
@@ -3336,10 +3704,10 @@
       "props_partido": [],
       "guiones_partido": [],
       "apertura_ref": null,
-      "fecha_corta": "08 Dic",
-      "hora_partido": "8:00 PM CST",
-      "fecha_hora": "08 Dic • 8:00 PM CST",
-      "commence_utc": "2026-12-09T02:00:00Z"
+      "fecha_corta": "09 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "354935fd6469",
@@ -3360,9 +3728,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "27702b62c229",
@@ -3383,9 +3751,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "bfc45b174415",
@@ -3406,9 +3774,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "2427ef5420b5",
@@ -3428,10 +3796,10 @@
       "props_partido": [],
       "guiones_partido": [],
       "apertura_ref": null,
-      "fecha_corta": "08 Dic",
-      "hora_partido": "8:00 PM CST",
-      "fecha_hora": "08 Dic • 8:00 PM CST",
-      "commence_utc": "2026-12-09T02:00:00Z"
+      "fecha_corta": "09 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "ee78adb419dc",
@@ -3452,9 +3820,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "ea5f6fa53e48",
@@ -3475,9 +3843,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:30 PM CST",
+      "fecha_hora": "09 Dic • 6:30 PM CST",
+      "commence_utc": "2026-12-10T00:30:00Z"
     },
     {
       "id": "14fd78a87993",
@@ -3498,9 +3866,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:30 PM CST",
+      "fecha_hora": "09 Dic • 6:30 PM CST",
+      "commence_utc": "2026-12-10T00:30:00Z"
     },
     {
       "id": "77a2ef761cd6",
@@ -3521,9 +3889,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:30 PM CST",
+      "fecha_hora": "09 Dic • 6:30 PM CST",
+      "commence_utc": "2026-12-10T00:30:00Z"
     },
     {
       "id": "336e2656e10d",
@@ -3544,9 +3912,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "6:30 PM CST",
+      "fecha_hora": "09 Dic • 6:30 PM CST",
+      "commence_utc": "2026-12-10T00:30:00Z"
     },
     {
       "id": "e9c1c2e8ea57",
@@ -3566,10 +3934,10 @@
       "props_partido": [],
       "guiones_partido": [],
       "apertura_ref": null,
-      "fecha_corta": "08 Dic",
-      "hora_partido": "7:09 PM CST",
-      "fecha_hora": "08 Dic • 7:09 PM CST",
-      "commence_utc": "2026-12-09T01:09:00Z"
+      "fecha_corta": "09 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "09 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-10T00:00:00Z"
     },
     {
       "id": "d995786616a2",
@@ -3590,9 +3958,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "7:00 PM CST",
+      "fecha_hora": "09 Dic • 7:00 PM CST",
+      "commence_utc": "2026-12-10T01:00:00Z"
     },
     {
       "id": "5c3b5e3c4ce9",
@@ -3613,9 +3981,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "7:00 PM CST",
+      "fecha_hora": "09 Dic • 7:00 PM CST",
+      "commence_utc": "2026-12-10T01:00:00Z"
     },
     {
       "id": "94f676019189",
@@ -3636,9 +4004,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "7:30 PM CST",
+      "fecha_hora": "09 Dic • 7:30 PM CST",
+      "commence_utc": "2026-12-10T01:30:00Z"
     },
     {
       "id": "39eecb67100a",
@@ -3659,9 +4027,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "8:00 PM CST",
+      "fecha_hora": "09 Dic • 8:00 PM CST",
+      "commence_utc": "2026-12-10T02:00:00Z"
     },
     {
       "id": "5384561cbb59",
@@ -3682,9 +4050,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "8:00 PM CST",
+      "fecha_hora": "09 Dic • 8:00 PM CST",
+      "commence_utc": "2026-12-10T02:00:00Z"
     },
     {
       "id": "8d949dac0dd8",
@@ -3704,10 +4072,10 @@
       "props_partido": [],
       "guiones_partido": [],
       "apertura_ref": null,
-      "fecha_corta": "08 Dic",
-      "hora_partido": "7:00 PM CST",
-      "fecha_hora": "08 Dic • 7:00 PM CST",
-      "commence_utc": "2026-12-09T01:00:00Z"
+      "fecha_corta": "09 Dic",
+      "hora_partido": "1:00 PM CST",
+      "fecha_hora": "09 Dic • 1:00 PM CST",
+      "commence_utc": "2026-12-09T19:00:00Z"
     },
     {
       "id": "b06ae113de58",
@@ -3728,9 +4096,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "8:00 PM CST",
+      "fecha_hora": "09 Dic • 8:00 PM CST",
+      "commence_utc": "2026-12-10T02:00:00Z"
     },
     {
       "id": "ea497d4bc258",
@@ -3751,9 +4119,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "8:30 PM CST",
+      "fecha_hora": "09 Dic • 8:30 PM CST",
+      "commence_utc": "2026-12-10T02:30:00Z"
     },
     {
       "id": "07f1ff33df46",
@@ -3774,9 +4142,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "7:30 PM CST",
+      "fecha_hora": "09 Dic • 7:30 PM CST",
+      "commence_utc": "2026-12-10T01:30:00Z"
     },
     {
       "id": "08da26eedbf2",
@@ -3797,9 +4165,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "09 Dic",
-      "hora_partido": "",
-      "fecha_hora": "09 Dic",
-      "commence_utc": ""
+      "hora_partido": "9:00 PM CST",
+      "fecha_hora": "09 Dic • 9:00 PM CST",
+      "commence_utc": "2026-12-10T03:00:00Z"
     }
   ],
   "historial": [
