@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-09 16:42 CST",
+  "updated_at": "2026-12-09 17:12 CST",
   "fecha_operativa": "2026-12-09",
   "kpis": {
-    "ganados": 573,
+    "ganados": 575,
     "perdidos": 417,
-    "total_auditados": 990,
-    "win_rate": 57.9,
-    "unidades_netas": -133.47,
-    "roi_global": -13.5,
+    "total_auditados": 992,
+    "win_rate": 58.0,
+    "unidades_netas": -132.65,
+    "roi_global": -13.4,
     "picks_hoy": 35,
     "aperturas_activas": 83,
     "props_true_floor_hoy": 4,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
     "props_true_floor_soccer_hoy": 4,
-    "props_nba_hit_rate": 56.0,
-    "props_true_floor_hit_rate": 83.3,
+    "props_nba_hit_rate": 55.7,
+    "props_true_floor_hit_rate": 75.0,
     "props_nfl_hit_rate": 58.9,
     "props_nfl_true_floor_hit_rate": 100.0,
     "props_soccer_hit_rate": 46.0,
     "props_soccer_true_floor_hit_rate": 75.0
   },
   "props_calibracion_nba": {
-    "auditados": 150,
-    "ganados": 84,
-    "perdidos": 66,
+    "auditados": 158,
+    "ganados": 88,
+    "perdidos": 70,
     "push": 0,
-    "hit_rate_pct": 56.0,
-    "unidades": 5.12,
-    "roi_pct": 3.4,
+    "hit_rate_pct": 55.7,
+    "unidades": 3.7,
+    "roi_pct": 2.3,
     "true_floor": {
-      "auditados": 6,
-      "ganados": 5,
-      "perdidos": 1,
-      "hit_rate_pct": 83.3,
-      "unidades": 2.03,
-      "roi_pct": 33.9
+      "auditados": 8,
+      "ganados": 6,
+      "perdidos": 2,
+      "hit_rate_pct": 75.0,
+      "unidades": 1.72,
+      "roi_pct": 21.6
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 20,
-        "total": 30,
-        "pct": 66.7
+        "ganados": 22,
+        "total": 32,
+        "pct": 68.8
       },
       "75-79%": {
         "ganados": 19,
-        "total": 32,
-        "pct": 59.4
+        "total": 33,
+        "pct": 57.6
       },
       "80%+": {
         "ganados": 13,
-        "total": 20,
-        "pct": 65.0
+        "total": 21,
+        "pct": 61.9
       }
     }
   },
@@ -205,12 +205,12 @@
   ],
   "resumen_deportes": {
     "NBA": {
-      "ganados": 187,
+      "ganados": 189,
       "perdidos": 95,
-      "total": 282,
-      "win_rate": 66.3,
-      "unidades": -9.21,
-      "roi": -3.3
+      "total": 284,
+      "win_rate": 66.5,
+      "unidades": -8.39,
+      "roi": -3.0
     },
     "NCAAB": {
       "ganados": 16,
@@ -388,7 +388,7 @@
     },
     {
       "fecha": "2026-12-08",
-      "unidades": -120.31
+      "unidades": -119.49
     }
   ],
   "diamantes": [
@@ -5833,6 +5833,26 @@
   ],
   "historial": [
     {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-08",
+      "duelo": "San Antonio Spurs @ Memphis Grizzlies",
+      "pick_principal": "Ganador: San Antonio Spurs",
+      "cuota": 1.27,
+      "estado": "Ganado",
+      "ganancia": 0.27
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-08",
+      "duelo": "Boston Celtics @ Atlanta Hawks",
+      "pick_principal": "Ganador: Boston Celtics",
+      "cuota": 1.55,
+      "estado": "Ganado",
+      "ganancia": 0.55
+    },
+    {
       "deporte": "SOCCER",
       "liga": "UEFA Champions League",
       "fecha": "2026-12-08",
@@ -6611,26 +6631,6 @@
       "cuota": 1.27,
       "estado": "Ganado",
       "ganancia": 0.27
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-03",
-      "duelo": "Cleveland Cavaliers @ Chicago Bulls",
-      "pick_principal": "Ganador: Chicago Bulls",
-      "cuota": 2.58,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-03",
-      "duelo": "Washington Wizards @ Miami Heat",
-      "pick_principal": "Ganador: Miami Heat",
-      "cuota": 1.26,
-      "estado": "Ganado",
-      "ganancia": 0.26
     }
   ]
 }
