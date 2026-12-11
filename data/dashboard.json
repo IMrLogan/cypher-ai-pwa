@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 04:42 CST",
+  "updated_at": "2026-12-11 08:12 CST",
   "fecha_operativa": "2026-12-11",
   "kpis": {
     "ganados": 584,
@@ -9,7 +9,7 @@
     "unidades_netas": -132.58,
     "roi_global": -13.1,
     "picks_hoy": 0,
-    "aperturas_activas": 34,
+    "aperturas_activas": 35,
     "props_true_floor_hoy": 1,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
@@ -698,6 +698,29 @@
   ],
   "picks_hoy": [],
   "aperturas": [
+    {
+      "id": "5070d42d2a00",
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-11",
+      "duelo": "San Antonio Spurs @ Boston Celtics",
+      "equipo_a": "San Antonio Spurs",
+      "equipo_b": "Boston Celtics",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "linea_1": "Hándicap Boston Celtics: +2.0 pts",
+      "linea_2": "Altas / Bajas: 214.5 pts",
+      "casino": "Pinnacle",
+      "captura": "2026-12-11 08:00:04",
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "11 Dic",
+      "hora_partido": "7:00 PM CST",
+      "fecha_hora": "11 Dic • 7:00 PM CST",
+      "commence_utc": "2026-12-12T01:00:00Z"
+    },
     {
       "id": "5e2242a87ae6",
       "deporte": "NFL",
