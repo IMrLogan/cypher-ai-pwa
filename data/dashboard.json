@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 01:12 CST",
+  "updated_at": "2026-12-11 04:42 CST",
   "fecha_operativa": "2026-12-11",
   "kpis": {
     "ganados": 584,
@@ -10,16 +10,16 @@
     "roi_global": -13.1,
     "picks_hoy": 0,
     "aperturas_activas": 34,
-    "props_true_floor_hoy": 0,
+    "props_true_floor_hoy": 1,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
-    "props_true_floor_soccer_hoy": 0,
+    "props_true_floor_soccer_hoy": 1,
     "props_nba_hit_rate": 55.7,
     "props_true_floor_hit_rate": 75.0,
     "props_nfl_hit_rate": 57.4,
     "props_nfl_true_floor_hit_rate": 100.0,
-    "props_soccer_hit_rate": 41.4,
-    "props_soccer_true_floor_hit_rate": 75.0
+    "props_soccer_hit_rate": 42.9,
+    "props_soccer_true_floor_hit_rate": 73.7
   },
   "props_calibracion_nba": {
     "auditados": 158,
@@ -90,28 +90,28 @@
     }
   },
   "props_calibracion_soccer": {
-    "auditados": 87,
-    "ganados": 36,
-    "perdidos": 51,
-    "push": 6,
-    "hit_rate_pct": 41.4,
-    "unidades": -35.77,
-    "roi_pct": -41.1,
+    "auditados": 140,
+    "ganados": 60,
+    "perdidos": 80,
+    "push": 7,
+    "hit_rate_pct": 42.9,
+    "unidades": -54.82,
+    "roi_pct": -39.2,
     "true_floor": {
-      "auditados": 16,
-      "ganados": 12,
-      "perdidos": 4,
-      "hit_rate_pct": 75.0,
-      "unidades": -1.17,
-      "roi_pct": -7.3
+      "auditados": 19,
+      "ganados": 14,
+      "perdidos": 5,
+      "hit_rate_pct": 73.7,
+      "unidades": -1.67,
+      "roi_pct": -8.8
     },
     "mercados": {
       "sot_05": {
         "label": "🎯 Tiros al Arco 0.5+",
-        "ganados": 30,
-        "total": 55,
-        "pct": 54.5,
-        "unidades": -15.78
+        "ganados": 52,
+        "total": 96,
+        "pct": 54.2,
+        "unidades": -27.25
       },
       "sot_15": {
         "label": "🎯 Tiros al Arco 1.5+",
@@ -122,34 +122,34 @@
       },
       "goal_or_assist": {
         "label": "🤝 Anota o Asiste",
-        "ganados": 4,
-        "total": 14,
-        "pct": 28.6,
-        "unidades": -6.59
+        "ganados": 6,
+        "total": 18,
+        "pct": 33.3,
+        "unidades": -6.17
       },
       "anytime_goal": {
         "label": "⚽ Anota Gol",
         "ganados": 2,
-        "total": 18,
-        "pct": 11.1,
-        "unidades": -13.4
+        "total": 26,
+        "pct": 7.7,
+        "unidades": -21.4
       }
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 6,
-        "total": 13,
-        "pct": 46.2
+        "ganados": 12,
+        "total": 22,
+        "pct": 54.5
       },
       "75-79%": {
-        "ganados": 10,
-        "total": 12,
-        "pct": 83.3
+        "ganados": 14,
+        "total": 18,
+        "pct": 77.8
       },
       "80%+": {
-        "ganados": 4,
-        "total": 7,
-        "pct": 57.1
+        "ganados": 8,
+        "total": 16,
+        "pct": 50.0
       }
     }
   },
@@ -391,10 +391,311 @@
       "unidades": -119.38
     }
   ],
-  "diamantes": [],
-  "props": [],
-  "props_resumenes": [],
-  "guiones": [],
+  "diamantes": [
+    {
+      "deporte": "SOCCER",
+      "titulo": "🛡️ CYPHER AI SOCCER: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-11)",
+      "descripcion": "El **Filtro Maestro de Francotirador V11.1** bloqueó el Boleto Diamante de hoy: ningún partido combinó **cuota >= `1.55`, `+EV` real, piernas frescas y sin RLM en contra**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay Principal hoy. Revisa los **Player Props (Tiros al Arco / G+A / Gol)** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radar Informativo (Solo Referencia Estadística)",
+          "valor": "• **Mejor Ambos Anotan:** `Udinese vs Frosinone` ➡️ **SÍ** (`60.2%`)\n• **Mejor Línea de Goles:** `Udinese vs Frosinone` ➡️ **Más de 1.5 Goles** (`76.5%`)"
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "deporte": "SOCCER",
+      "partido": "Udinese vs Frosinone",
+      "equipo": "Frosinone",
+      "jugador": "Farès Ghedjemis",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/356536.png",
+      "pick": "Farès Ghedjemis OVER 0.5 Tiros al Arco",
+      "probabilidad": 75.2,
+      "racha_l5": "2G/4A/17SOT",
+      "es_true_floor": true,
+      "cuota_real": 1.25,
+      "badge_floor": "🔒 TRUE FLOOR",
+      "pick_amigable": "Farès Ghedjemis Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.4
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Hamburger SV vs FC Schalke 04",
+      "equipo": "Hamburger SV",
+      "jugador": "Hamburger SV",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Hamburger SV OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Hamburger SV Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Hamburger SV vs FC Schalke 04",
+      "equipo": "FC Schalke 04",
+      "jugador": "FC Schalke 04",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "FC Schalke 04 OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "FC Schalke 04 Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Udinese vs Frosinone",
+      "equipo": "Udinese",
+      "jugador": "Udinese",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Udinese OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Udinese Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Elche vs Sevilla",
+      "equipo": "Elche",
+      "jugador": "Elche",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Elche OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Elche Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Elche vs Sevilla",
+      "equipo": "Elche",
+      "jugador": "Elche",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Elche OVER 4.5 Córners del Equipo",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Elche Más de 4.5 Córners del Equipo"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Elche vs Sevilla",
+      "equipo": "Sevilla",
+      "jugador": "Sevilla",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Sevilla OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Sevilla Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Udinese vs Frosinone",
+      "equipo": "Udinese",
+      "jugador": "Udinese",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Udinese OVER 4.5 Córners del Equipo",
+      "probabilidad": 86.3,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Udinese Más de 4.5 Córners del Equipo"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Elche vs Sevilla",
+      "equipo": "Sevilla",
+      "jugador": "Sevilla",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Sevilla OVER 2.5 Remates a Puerta",
+      "probabilidad": 82.7,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Sevilla Más de 2.5 Remates a Puerta"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Hamburger SV vs FC Schalke 04",
+      "equipo": "FC Schalke 04",
+      "jugador": "FC Schalke 04",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "FC Schalke 04 UNDER 1.5 Goles Recibidos (Muro)",
+      "probabilidad": 78.6,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "FC Schalke 04 Menos de 1.5 Goles Recibidos (Muro)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Udinese vs Frosinone",
+      "equipo": "Frosinone",
+      "jugador": "Tomas Bobcek",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/306390.png",
+      "pick": "Tomas Bobcek OVER 0.5 Tiros al Arco",
+      "probabilidad": 74.8,
+      "racha_l5": "4G/1A/6SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.26,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Tomas Bobcek Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.38
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Auxerre vs Toulouse",
+      "equipo": "Toulouse",
+      "jugador": "Casper Tengstedt",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/306664.png",
+      "pick": "Casper Tengstedt OVER 0.5 Tiros al Arco",
+      "probabilidad": 68.5,
+      "racha_l5": "6G/2A/13SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.37,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Casper Tengstedt Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.16
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Hamburger SV vs FC Schalke 04",
+      "equipo": "Hamburger SV",
+      "jugador": "Fabio Vieira",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/88865.png",
+      "pick": "Fabio Vieira OVER 0.5 Tiros al Arco",
+      "probabilidad": 62.5,
+      "racha_l5": "1G/0A/9SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.5,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Fabio Vieira Más de 0.5 Tiros al Arco",
+      "proyeccion": 0.98
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Auxerre vs Toulouse",
+      "equipo": "Auxerre",
+      "jugador": "Cameron Archer",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/293347.png",
+      "pick": "Cameron Archer OVER 0.5 Tiros al Arco",
+      "probabilidad": 62.5,
+      "racha_l5": "7G/0A/11SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.5,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Cameron Archer Más de 0.5 Tiros al Arco",
+      "proyeccion": 0.98
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Auxerre vs Toulouse",
+      "equipo": "Toulouse",
+      "jugador": "Jacen Russell-Rowe",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/297121.png",
+      "pick": "Jacen Russell-Rowe OVER 0.5 Tiros al Arco",
+      "probabilidad": 62.4,
+      "racha_l5": "3G/0A/13SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.51,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Jacen Russell-Rowe Más de 0.5 Tiros al Arco",
+      "proyeccion": 0.98
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Auxerre vs Toulouse",
+      "equipo": "Auxerre",
+      "jugador": "Cameron Archer",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/293347.png",
+      "pick": "Cameron Archer Anota en Cualquier Momento",
+      "probabilidad": 39.8,
+      "racha_l5": "7G/0A/11SOT",
+      "es_true_floor": false,
+      "cuota_real": 3.0,
+      "badge_floor": "⚽ Goleador",
+      "pick_amigable": "Cameron Archer Anota en Cualquier Momento",
+      "proyeccion": 0.59
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "SOCCER",
+      "texto": "**1. [Udinese vs Frosinone]** `Farès Ghedjemis OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `75.2%`** (`@1.25` | Proy: `1.40`)\n**2. [Udinese vs Frosinone]** `Tomas Bobcek OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `74.8%`** (`@1.26` | Proy: `1.38`)\n**3. [Auxerre vs Toulouse]** `Casper Tengstedt OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `68.5%`** (`@1.37` | Proy: `1.16`)\n**4. [Hamburger SV vs FC Schalke 04]** `Fabio Vieira OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `62.5%`** (`@1.50` | Proy: `0.98`)\n\n> 💰 **Cuota Combinada:** `3.24x` | **Prob. Conjunta:** `24.1%` | **Stake:** `1.0%`"
+    }
+  ],
+  "guiones": [
+    {
+      "titulo": "⚽ #1 Hamburger SV vs FC Schalke 04 — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Hamburger SV** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Fabio Vieira** $\\rightarrow$ Rompe el cerrojo mientras **FC Schalke 04** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Hamburger SV o Empate)` (`70.9%`)\n  • 🎯 **Suceso 2 (Punta `Hamburger SV`):** `Fabio Vieira OVER 0.5 Tiros al Arco` (`62.5%`)\n  • ⚽ **Suceso 3 (Pegada `Hamburger SV`):** `Hamburger SV OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `FC Schalke 04`):** `FC Schalke 04 OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`44.3%`** | Cuota Est: `5.10x` | Stake: `3.7%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #2 Udinese vs Frosinone — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Frosinone** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Farès Ghedjemis** $\\rightarrow$ Rompe el cerrojo mientras **Udinese** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Frosinone o Empate)` (`65.5%`)\n  • 🎯 **Suceso 2 (Punta `Frosinone`):** `Farès Ghedjemis OVER 0.5 Tiros al Arco` (`75.2%`)\n  • ⚽ **Suceso 3 (Pegada `Frosinone`):** `Tomas Bobcek Anota o Asiste` (`59.5%`)\n  • 🟨 **Suceso 4 (Desgaste `Udinese`):** `Udinese OVER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`33.7%`** | Cuota Est: `5.10x` | Stake: `2.1%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #3 Auxerre vs Toulouse — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Toulouse** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Casper Tengstedt** $\\rightarrow$ Rompe el cerrojo mientras **Auxerre** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Toulouse o Empate)` (`69.3%`)\n  • 🎯 **Suceso 2 (Punta `Toulouse`):** `Casper Tengstedt OVER 0.5 Tiros al Arco` (`68.5%`)\n  • ⚽ **Suceso 3 (Pegada `Toulouse`):** `Casper Tengstedt Anota en Cualquier Momento` (`41.2%`)\n  • 🟨 **Suceso 4 (Desgaste `Auxerre`):** `Auxerre UNDER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`22.5%`** | Cuota Est: `5.10x` | Stake: `0.8%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #4 Elche vs Sevilla — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Sevilla** monopoliza la posesión y el ritmo (`1.27 xG`) $\\rightarrow$ Genera volumen directo para **Sevilla** $\\rightarrow$ Rompe el cerrojo mientras **Elche** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Sevilla o Empate)` (`67.3%`)\n  • 🎯 **Suceso 2 (Punta `Sevilla`):** `Sevilla OVER 2.5 Remates a Puerta` (`82.7%`)\n  • ⚽ **Suceso 3 (Pegada `Sevilla`):** `Sevilla OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Elche`):** `Elche UNDER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`55.0%`** | Cuota Est: `5.10x` | Stake: `5.0%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+      "valor": "**1. [Elche vs Sevilla]** `X2 (Sevilla o Empate) + Sevilla OVER 2.5 Remates a Puerta + Sevilla OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Hamburger SV vs FC Schalke 04]** `1X (Hamburger SV o Empate) + Fabio Vieira OVER 0.5 Tiros al Arco + Hamburger SV OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `44.3%` | **Stake Sugerido:** `3.7%`\n**3. [Udinese vs Frosinone]** `X2 (Frosinone o Empate) + Farès Ghedjemis OVER 0.5 Tiros al Arco + Tomas Bobcek Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `33.7%` | **Stake Sugerido:** `2.1%`",
+      "deporte": "SOCCER"
+    }
+  ],
   "picks_hoy": [],
   "aperturas": [
     {
@@ -1102,8 +1403,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.84 / 2.12",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-11 01:00:16",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Hamburger SV vs FC Schalke 04",
+          "equipo": "Hamburger SV",
+          "jugador": "Hamburger SV",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Hamburger SV OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Hamburger SV Más de 0.5 Goles (Anota Gol)",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Hamburger SV vs FC Schalke 04",
+          "equipo": "FC Schalke 04",
+          "jugador": "FC Schalke 04",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "FC Schalke 04 OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "FC Schalke 04 Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Hamburger SV vs FC Schalke 04",
+          "equipo": "FC Schalke 04",
+          "jugador": "FC Schalke 04",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "FC Schalke 04 UNDER 1.5 Goles Recibidos (Muro)",
+          "probabilidad": 78.6,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "FC Schalke 04 Menos de 1.5 Goles Recibidos (Muro)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Hamburger SV vs FC Schalke 04",
+          "equipo": "Hamburger SV",
+          "jugador": "Fabio Vieira",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/88865.png",
+          "pick": "Fabio Vieira OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.5,
+          "racha_l5": "1G/0A/9SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.5,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Fabio Vieira Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.98,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #1 Hamburger SV vs FC Schalke 04 — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Hamburger SV** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Fabio Vieira** $\\rightarrow$ Rompe el cerrojo mientras **FC Schalke 04** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Hamburger SV o Empate)` (`70.9%`)\n  • 🎯 **Suceso 2 (Punta `Hamburger SV`):** `Fabio Vieira OVER 0.5 Tiros al Arco` (`62.5%`)\n  • ⚽ **Suceso 3 (Pegada `Hamburger SV`):** `Hamburger SV OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `FC Schalke 04`):** `FC Schalke 04 OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`44.3%`** | Cuota Est: `5.10x` | Stake: `3.7%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Elche vs Sevilla]** `X2 (Sevilla o Empate) + Sevilla OVER 2.5 Remates a Puerta + Sevilla OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Hamburger SV vs FC Schalke 04]** `1X (Hamburger SV o Empate) + Fabio Vieira OVER 0.5 Tiros al Arco + Hamburger SV OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `44.3%` | **Stake Sugerido:** `3.7%`\n**3. [Udinese vs Frosinone]** `X2 (Frosinone o Empate) + Farès Ghedjemis OVER 0.5 Tiros al Arco + Tomas Bobcek Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `33.7%` | **Stake Sugerido:** `2.1%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "11 Dic",
       "hora_partido": "",
@@ -1125,8 +1506,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.60 / 2.62",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-11 01:00:22",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Udinese vs Frosinone",
+          "equipo": "Frosinone",
+          "jugador": "Farès Ghedjemis",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/356536.png",
+          "pick": "Farès Ghedjemis OVER 0.5 Tiros al Arco",
+          "probabilidad": 75.2,
+          "racha_l5": "2G/4A/17SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.25,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Farès Ghedjemis Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.4,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Udinese vs Frosinone",
+          "equipo": "Udinese",
+          "jugador": "Udinese",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Udinese OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Udinese Más de 0.5 Goles (Anota Gol)",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Udinese vs Frosinone",
+          "equipo": "Udinese",
+          "jugador": "Udinese",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Udinese OVER 4.5 Córners del Equipo",
+          "probabilidad": 86.3,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Udinese Más de 4.5 Córners del Equipo",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Udinese vs Frosinone",
+          "equipo": "Frosinone",
+          "jugador": "Tomas Bobcek",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/306390.png",
+          "pick": "Tomas Bobcek OVER 0.5 Tiros al Arco",
+          "probabilidad": 74.8,
+          "racha_l5": "4G/1A/6SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.26,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Tomas Bobcek Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.38,
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #2 Udinese vs Frosinone — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Frosinone** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Farès Ghedjemis** $\\rightarrow$ Rompe el cerrojo mientras **Udinese** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Frosinone o Empate)` (`65.5%`)\n  • 🎯 **Suceso 2 (Punta `Frosinone`):** `Farès Ghedjemis OVER 0.5 Tiros al Arco` (`75.2%`)\n  • ⚽ **Suceso 3 (Pegada `Frosinone`):** `Tomas Bobcek Anota o Asiste` (`59.5%`)\n  • 🟨 **Suceso 4 (Desgaste `Udinese`):** `Udinese OVER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`33.7%`** | Cuota Est: `5.10x` | Stake: `2.1%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Elche vs Sevilla]** `X2 (Sevilla o Empate) + Sevilla OVER 2.5 Remates a Puerta + Sevilla OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Hamburger SV vs FC Schalke 04]** `1X (Hamburger SV o Empate) + Fabio Vieira OVER 0.5 Tiros al Arco + Hamburger SV OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `44.3%` | **Stake Sugerido:** `3.7%`\n**3. [Udinese vs Frosinone]** `X2 (Frosinone o Empate) + Farès Ghedjemis OVER 0.5 Tiros al Arco + Tomas Bobcek Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `33.7%` | **Stake Sugerido:** `2.1%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "11 Dic",
       "hora_partido": "1:45 PM CST",
@@ -1148,8 +1609,83 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.84 / 2.12",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-11 01:00:28",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Auxerre vs Toulouse",
+          "equipo": "Toulouse",
+          "jugador": "Casper Tengstedt",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/306664.png",
+          "pick": "Casper Tengstedt OVER 0.5 Tiros al Arco",
+          "probabilidad": 68.5,
+          "racha_l5": "6G/2A/13SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.37,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Casper Tengstedt Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.16,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Auxerre vs Toulouse",
+          "equipo": "Auxerre",
+          "jugador": "Cameron Archer",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/293347.png",
+          "pick": "Cameron Archer OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.5,
+          "racha_l5": "7G/0A/11SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.5,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Cameron Archer Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.98,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Auxerre vs Toulouse",
+          "equipo": "Toulouse",
+          "jugador": "Jacen Russell-Rowe",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/297121.png",
+          "pick": "Jacen Russell-Rowe OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.4,
+          "racha_l5": "3G/0A/13SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.51,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Jacen Russell-Rowe Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.98,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Auxerre vs Toulouse",
+          "equipo": "Auxerre",
+          "jugador": "Cameron Archer",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/293347.png",
+          "pick": "Cameron Archer Anota en Cualquier Momento",
+          "probabilidad": 39.8,
+          "racha_l5": "7G/0A/11SOT",
+          "es_true_floor": false,
+          "cuota_real": 3.0,
+          "badge_floor": "⚽ Goleador",
+          "pick_amigable": "Cameron Archer Anota en Cualquier Momento",
+          "proyeccion": 0.59,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #3 Auxerre vs Toulouse — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Toulouse** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Casper Tengstedt** $\\rightarrow$ Rompe el cerrojo mientras **Auxerre** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Toulouse o Empate)` (`69.3%`)\n  • 🎯 **Suceso 2 (Punta `Toulouse`):** `Casper Tengstedt OVER 0.5 Tiros al Arco` (`68.5%`)\n  • ⚽ **Suceso 3 (Pegada `Toulouse`):** `Casper Tengstedt Anota en Cualquier Momento` (`41.2%`)\n  • 🟨 **Suceso 4 (Desgaste `Auxerre`):** `Auxerre UNDER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`22.5%`** | Cuota Est: `5.10x` | Stake: `0.8%`*",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "11 Dic",
       "hora_partido": "1:45 PM CST",
@@ -1171,8 +1707,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.98 / 1.97",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-11 01:00:35",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Elche vs Sevilla",
+          "equipo": "Elche",
+          "jugador": "Elche",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Elche OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Elche Más de 0.5 Goles (Anota Gol)",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Elche vs Sevilla",
+          "equipo": "Elche",
+          "jugador": "Elche",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Elche OVER 4.5 Córners del Equipo",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Elche Más de 4.5 Córners del Equipo",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Elche vs Sevilla",
+          "equipo": "Sevilla",
+          "jugador": "Sevilla",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Sevilla OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Sevilla Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Elche vs Sevilla",
+          "equipo": "Sevilla",
+          "jugador": "Sevilla",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Sevilla OVER 2.5 Remates a Puerta",
+          "probabilidad": 82.7,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Sevilla Más de 2.5 Remates a Puerta",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #4 Elche vs Sevilla — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Sevilla** monopoliza la posesión y el ritmo (`1.27 xG`) $\\rightarrow$ Genera volumen directo para **Sevilla** $\\rightarrow$ Rompe el cerrojo mientras **Elche** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Sevilla o Empate)` (`67.3%`)\n  • 🎯 **Suceso 2 (Punta `Sevilla`):** `Sevilla OVER 2.5 Remates a Puerta` (`82.7%`)\n  • ⚽ **Suceso 3 (Pegada `Sevilla`):** `Sevilla OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Elche`):** `Elche UNDER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`55.0%`** | Cuota Est: `5.10x` | Stake: `5.0%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Elche vs Sevilla]** `X2 (Sevilla o Empate) + Sevilla OVER 2.5 Remates a Puerta + Sevilla OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Hamburger SV vs FC Schalke 04]** `1X (Hamburger SV o Empate) + Fabio Vieira OVER 0.5 Tiros al Arco + Hamburger SV OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `44.3%` | **Stake Sugerido:** `3.7%`\n**3. [Udinese vs Frosinone]** `X2 (Frosinone o Empate) + Farès Ghedjemis OVER 0.5 Tiros al Arco + Tomas Bobcek Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `33.7%` | **Stake Sugerido:** `2.1%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "11 Dic",
       "hora_partido": "2:00 PM CST",
