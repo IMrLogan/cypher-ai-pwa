@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 17:12 CST",
+  "updated_at": "2026-12-10 18:12 CST",
   "fecha_operativa": "2026-12-10",
   "kpis": {
     "ganados": 584,
@@ -8,7 +8,7 @@
     "win_rate": 57.8,
     "unidades_netas": -132.58,
     "roi_global": -13.1,
-    "picks_hoy": 38,
+    "picks_hoy": 39,
     "aperturas_activas": 90,
     "props_true_floor_hoy": 4,
     "props_true_floor_nba_hoy": 1,
@@ -16,7 +16,7 @@
     "props_true_floor_soccer_hoy": 3,
     "props_nba_hit_rate": 55.7,
     "props_true_floor_hit_rate": 75.0,
-    "props_nfl_hit_rate": 58.9,
+    "props_nfl_hit_rate": 57.4,
     "props_nfl_true_floor_hit_rate": 100.0,
     "props_soccer_hit_rate": 41.4,
     "props_soccer_true_floor_hit_rate": 75.0
@@ -56,13 +56,13 @@
     }
   },
   "props_calibracion_nfl": {
-    "auditados": 90,
-    "ganados": 53,
-    "perdidos": 37,
+    "auditados": 94,
+    "ganados": 54,
+    "perdidos": 40,
     "push": 0,
-    "hit_rate_pct": 58.9,
-    "unidades": 10.51,
-    "roi_pct": 11.7,
+    "hit_rate_pct": 57.4,
+    "unidades": 7.94,
+    "roi_pct": 8.4,
     "true_floor": {
       "auditados": 3,
       "ganados": 3,
@@ -425,6 +425,26 @@
         {
           "titulo": "💎 Bala de Plata #2: SE Louisiana Lions @ California Golden Bears (NCAA D1)",
           "valor": "**Mercado:** Hándicap (Spread)\n`SE Louisiana Lions +19.5` ➡️ **Prob:** `86.6%` | **Cuota:** `1.91` | **Edge:** `+34.2%`"
+        }
+      ]
+    },
+    {
+      "deporte": "NFL",
+      "titulo": "💎 NFL CYPHER AI: FILTRO MAESTRO 'PICKS DIAMANTE' (2026-12-10)",
+      "descripcion": "Selección institucional de **Francotirador V11.0 (Cero Relleno)**. Solo aparecen partidos que superaron **EPA Filtrado 60/40 SOS, Clima en Vivo, Árbitro, Regresos, Candado GTD y Escudo RLM Semanal**.",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 BALA DE PLATA ÚNICA: APUESTA DIRECTA BLINDADA (1 SELECCIÓN)",
+          "valor": "**1. MIN @ NE** — `💎💎💎 DIAMANTE PURO (Grado A+)`\n> 🎯 **Pick Diamante:** `NE +4.5` (`67.7%` Prob Calibrada | Cuota: `2.00`)\n> 🛡️ **Auditoría 3 Compuertas:** Cobertura Key# `67.7%` | Titulares 100% Sanos\n> ⭐ **Prop Ancla del Juego:** `NE: QB T.DeVito UNDER 172.5 Yds Pase (Proy: 109.9 | Prob: 77.5%)`"
+        },
+        {
+          "titulo": "💰 Matemática del Boleto Diamante",
+          "valor": "> **Cuota Total:** `2.00x`\n> **Probabilidad Conjunta Real:** `67.7%`\n> **Stake Institucional Sugerido:** `5.0%` del Bankroll *(Se recomienda jugar también cada Bala de Plata en derecho)*"
+        },
+        {
+          "titulo": "📌 Radares Especiales de la Jornada (Líderes por Mercado)",
+          "valor": "• **Hándicap Más Sólido:** `MIN @ NE` ➡️ **NE +4.5** (`67.7%`)\n• **Total Más Sólido (O/U):** `MIN @ NE` ➡️ **MÁS DE (Over) 39.5** (`50.8%`)"
         }
       ]
     },
@@ -1113,6 +1133,22 @@
       "ratio_l10": "2/2",
       "badge_floor": "🛡️ SÓLIDO 2/2",
       "pick_amigable": "Tyrese Haliburton Menos de 7.5 Asistencias"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "MIN @ NE",
+      "equipo": "NE",
+      "jugador": "QB T.DeVito",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB T.DeVito UNDER 172.5 Yds Pase",
+      "probabilidad": 77.5,
+      "racha_l5": "🟢🟢🟢🔴🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.42,
+      "ratio_l10": "3/5",
+      "badge_floor": "",
+      "pick_amigable": "QB T.DeVito Menos de 172.5 Yds Pase"
     },
     {
       "deporte": "NBA",
@@ -1899,6 +1935,22 @@
       "pick_amigable": "Kyrie Irving Menos de 6.5 Asistencias"
     },
     {
+      "deporte": "NFL",
+      "partido": "MIN @ NE",
+      "equipo": "MIN",
+      "jugador": "WR T.Hockenson",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR T.Hockenson OVER 39.5 Yds Rec",
+      "probabilidad": 64.4,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 2.4,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "WR T.Hockenson Más de 39.5 Yds Rec"
+    },
+    {
       "deporte": "NBA",
       "partido": "Oklahoma City Thunder @ Phoenix Suns",
       "equipo": "Phoenix Suns",
@@ -1913,6 +1965,22 @@
       "ratio_l10": "6/8",
       "badge_floor": "🛡️ SÓLIDO 6/8",
       "pick_amigable": "Collin Gillespie Más de 1.5 Triples (3PM)"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "MIN @ NE",
+      "equipo": "NE",
+      "jugador": "WR M.Hollins",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR M.Hollins OVER 2.5 Recepciones",
+      "probabilidad": 63.7,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.61,
+      "ratio_l10": "7/8",
+      "badge_floor": "🛡️ SÓLIDO 7/8",
+      "pick_amigable": "WR M.Hollins Más de 2.5 Recepciones"
     },
     {
       "deporte": "SOCCER",
@@ -2363,6 +2431,22 @@
       "pick_amigable": "Cameron Johnson Más de 10.5 Puntos"
     },
     {
+      "deporte": "NFL",
+      "partido": "MIN @ NE",
+      "equipo": "MIN",
+      "jugador": "WR J.Jefferson",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR J.Jefferson OVER 86.5 Yds Rec",
+      "probabilidad": 57.7,
+      "racha_l5": "🔴🔴🔴🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 2.75,
+      "ratio_l10": "1/8",
+      "badge_floor": "",
+      "pick_amigable": "WR J.Jefferson Más de 86.5 Yds Rec"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Bayer Leverkusen vs Beşiktaş",
       "equipo": "Beşiktaş",
@@ -2577,6 +2661,10 @@
       "texto": "**1. [Orlando Magic]** `Tristan da Silva OVER 2.5 Triples (3PM)` (`🔒 TRUE FLOOR`) ➡️ **Prob: `77.3%`** (`@1.73` | Proy: `5.3` | 🟢🟢🟢🟢🟢)\n**2. [Orlando Magic]** `Franz Wagner OVER 37.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `86.7%`** (`@1.87` | Proy: `44.3` | 🔴🔴🟢🟢🟢)\n**3. [Washington Wizards]** `Tre Johnson UNDER 16.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `83.8%`** (`@1.87` | Proy: `10.3` | 🟢🟢🟢🔴🟢)\n**4. [Charlotte Hornets]** `Moussa Diabate OVER 23.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `83.3%`** (`@1.87` | Proy: `29.0` | 🔴🟢🔴🔴🟢)\n\n> 💰 **Cuota Real Combinada:** `11.31x` | **Prob. Conjunta Calibrada:** `46.8%` | **Stake:** `5.0%`"
     },
     {
+      "deporte": "NFL",
+      "texto": "**1. [NE]** `QB T.DeVito UNDER 172.5 Yds Pase` (`🛡️ SÓLIDO`) ➡️ **Prob: `77.5%`** (`@1.42` | Proy: `109.9` | 🟢🟢🟢🔴🔴)\n**2. [MIN]** `WR T.Hockenson OVER 39.5 Yds Rec` (`🛡️ SÓLIDO`) ➡️ **Prob: `64.4%`** (`@2.40` | Proy: `56.8` | 🟢🔴🟢🟢🟢)\n**3. [NE]** `WR M.Hollins OVER 2.5 Recepciones` (`🛡️ SÓLIDO`) ➡️ **Prob: `63.7%`** (`@1.61` | Proy: `3.4` | 🟢🟢🟢🟢🟢)\n**4. [MIN]** `WR J.Jefferson OVER 86.5 Yds Rec` (`🛡️ SÓLIDO`) ➡️ **Prob: `57.7%`** (`@2.75` | Proy: `104.9` | 🔴🔴🔴🔴🟢)\n\n> 💰 **Cuota Real Combinada:** `15.02x` | **Prob. Conjunta Calibrada:** `18.4%` | **Stake:** `1.9%`"
+    },
+    {
       "deporte": "SOCCER",
       "texto": "**1. [AC Milan vs Sunderland]** `Alphadjo Cissè OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `75.7%`** (`@1.24` | Proy: `1.42`)\n**2. [Ararat-Armenia vs NEC Nijmegen]** `Bryan Linssen OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `75.2%`** (`@1.25` | Proy: `1.40`)\n**3. [Lech Poznan vs Ferencvarosi TC]** `Kristoffer Zachariassen OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `75.2%`** (`@1.25` | Proy: `1.40`)\n\n> 💰 **Cuota Combinada:** `1.94x` | **Prob. Conjunta:** `42.8%` | **Stake:** `1.0%`"
     }
@@ -2666,6 +2754,16 @@
       "titulo": "🎬 Guion Dominio NCAAB: Nicholls Colonels @ Rice Owls",
       "valor": "1️⃣ **Hándicap:** `Rice Owls -11.5` (`62.8%`)\n2️⃣ **Totales:** `Menos de 147.5 pts` (`52.9%`)\n📊 *Proyección Tempo-Free:* `Nicholls Colonels 66.3 - 82.5 Rice Owls`",
       "deporte": "NCAAB"
+    },
+    {
+      "titulo": "🏈 #1 MIN @ NE — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **NE** toma el control del marcador (`55.1%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB R.Stevenson** (`DvP Tierra #15`) $\\rightarrow$ **MIN** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR J.Jefferson** [🦓 Ref Under (Bill Vinovich)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana NE (ML)` (`55.1%`)\n  • 🏃 **Suceso 2 (Reloj `NE`):** `RB R.Stevenson OVER 53.5 Yds Tierra` (Proy: `54.4` | `51.0%`)\n  • 🎯 **Suceso 3 (Aire `NE`):** `WR M.Hollins OVER 2.5 Recepciones` (Proy: `3.4` | `63.7%`)\n  • 📡 **Suceso 4 (Persecución `MIN`):** `WR J.Jefferson OVER 86.5 Yds Rec` (Proy: `104.9` | `57.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`18.6%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [MIN @ NE]** `Gana NE + RB R.Stevenson OVER 53.5 Yds Tierra (NE) + WR J.Jefferson OVER 86.5 Yds Rec (MIN)`\n   └ 🎯 **Prob. SGP Correlacionada:** `18.6%` | **Stake Sugerido:** `0.8%`",
+      "deporte": "NFL"
     },
     {
       "titulo": "🎬 Guion Lluvia de Goles Draftea: ANA @ MTL",
@@ -4438,6 +4536,136 @@
       "hora_partido": "6:00 PM CST",
       "fecha_hora": "10 Dic • 6:00 PM CST",
       "commence_utc": "2026-12-11T00:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-10",
+      "duelo": "MIN @ NE",
+      "pick_principal": "Ganador: NE",
+      "cuota": 3.15,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "04501cea9f83",
+      "equipo_a": "MIN",
+      "equipo_b": "NE",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (39.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MÁS DE (Over)` (`50.8%` | Cuota: `1.97`) *(Ap: `39.5`)*\n> **Proyección V11.0:** `41.8` pts (`MIN: 20.0` - `NE: 21.8`)\n> 📈 **Hit Rate Over 39.5 (L5):** `90%` (`MIN:` 🔴🟢🟢🟢🟢 | `NE:` 🟢🟢🟢🟢🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "NE +4.5",
+        "prob": 67.7
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "NE",
+        "prob": 55.1
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 39.5 pts",
+        "prob": 50.8
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "MIN @ NE",
+          "equipo": "NE",
+          "jugador": "QB T.DeVito",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB T.DeVito UNDER 172.5 Yds Pase",
+          "probabilidad": 77.5,
+          "racha_l5": "🟢🟢🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.42,
+          "ratio_l10": "3/5",
+          "badge_floor": "",
+          "pick_amigable": "QB T.DeVito Menos de 172.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "MIN @ NE",
+          "equipo": "MIN",
+          "jugador": "WR T.Hockenson",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR T.Hockenson OVER 39.5 Yds Rec",
+          "probabilidad": 64.4,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 2.4,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR T.Hockenson Más de 39.5 Yds Rec",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "MIN @ NE",
+          "equipo": "NE",
+          "jugador": "WR M.Hollins",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR M.Hollins OVER 2.5 Recepciones",
+          "probabilidad": 63.7,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.61,
+          "ratio_l10": "7/8",
+          "badge_floor": "🛡️ SÓLIDO 7/8",
+          "pick_amigable": "WR M.Hollins Más de 2.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "MIN @ NE",
+          "equipo": "MIN",
+          "jugador": "WR J.Jefferson",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR J.Jefferson OVER 86.5 Yds Rec",
+          "probabilidad": 57.7,
+          "racha_l5": "🔴🔴🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 2.75,
+          "ratio_l10": "1/8",
+          "badge_floor": "",
+          "pick_amigable": "WR J.Jefferson Más de 86.5 Yds Rec",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 MIN @ NE — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **NE** toma el control del marcador (`55.1%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB R.Stevenson** (`DvP Tierra #15`) $\\rightarrow$ **MIN** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR J.Jefferson** [🦓 Ref Under (Bill Vinovich)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana NE (ML)` (`55.1%`)\n  • 🏃 **Suceso 2 (Reloj `NE`):** `RB R.Stevenson OVER 53.5 Yds Tierra` (Proy: `54.4` | `51.0%`)\n  • 🎯 **Suceso 3 (Aire `NE`):** `WR M.Hollins OVER 2.5 Recepciones` (Proy: `3.4` | `63.7%`)\n  • 📡 **Suceso 4 (Persecución `MIN`):** `WR J.Jefferson OVER 86.5 Yds Rec` (Proy: `104.9` | `57.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`18.6%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [MIN @ NE]** `Gana NE + RB R.Stevenson OVER 53.5 Yds Tierra (NE) + WR J.Jefferson OVER 86.5 Yds Rec (MIN)`\n   └ 🎯 **Prob. SGP Correlacionada:** `18.6%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap NE: +5.0 pts",
+        "linea_2": "Altas / Bajas: 39.5 pts",
+        "casino": "LowVig.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "10 Dic",
+      "hora_partido": "7:15 PM CST",
+      "fecha_hora": "10 Dic • 7:15 PM CST",
+      "commence_utc": "2026-12-11T01:15:00Z"
     },
     {
       "deporte": "NHL",
@@ -6869,8 +7097,88 @@
       "linea_2": "Altas / Bajas: 39.5 pts",
       "casino": "LowVig.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "MIN @ NE",
+          "equipo": "NE",
+          "jugador": "QB T.DeVito",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB T.DeVito UNDER 172.5 Yds Pase",
+          "probabilidad": 77.5,
+          "racha_l5": "🟢🟢🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.42,
+          "ratio_l10": "3/5",
+          "badge_floor": "",
+          "pick_amigable": "QB T.DeVito Menos de 172.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "MIN @ NE",
+          "equipo": "MIN",
+          "jugador": "WR T.Hockenson",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR T.Hockenson OVER 39.5 Yds Rec",
+          "probabilidad": 64.4,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 2.4,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR T.Hockenson Más de 39.5 Yds Rec",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "MIN @ NE",
+          "equipo": "NE",
+          "jugador": "WR M.Hollins",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR M.Hollins OVER 2.5 Recepciones",
+          "probabilidad": 63.7,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.61,
+          "ratio_l10": "7/8",
+          "badge_floor": "🛡️ SÓLIDO 7/8",
+          "pick_amigable": "WR M.Hollins Más de 2.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "MIN @ NE",
+          "equipo": "MIN",
+          "jugador": "WR J.Jefferson",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR J.Jefferson OVER 86.5 Yds Rec",
+          "probabilidad": 57.7,
+          "racha_l5": "🔴🔴🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 2.75,
+          "ratio_l10": "1/8",
+          "badge_floor": "",
+          "pick_amigable": "WR J.Jefferson Más de 86.5 Yds Rec",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 MIN @ NE — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **NE** toma el control del marcador (`55.1%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB R.Stevenson** (`DvP Tierra #15`) $\\rightarrow$ **MIN** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR J.Jefferson** [🦓 Ref Under (Bill Vinovich)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana NE (ML)` (`55.1%`)\n  • 🏃 **Suceso 2 (Reloj `NE`):** `RB R.Stevenson OVER 53.5 Yds Tierra` (Proy: `54.4` | `51.0%`)\n  • 🎯 **Suceso 3 (Aire `NE`):** `WR M.Hollins OVER 2.5 Recepciones` (Proy: `3.4` | `63.7%`)\n  • 📡 **Suceso 4 (Persecución `MIN`):** `WR J.Jefferson OVER 86.5 Yds Rec` (Proy: `104.9` | `57.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`18.6%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [MIN @ NE]** `Gana NE + RB R.Stevenson OVER 53.5 Yds Tierra (NE) + WR J.Jefferson OVER 86.5 Yds Rec (MIN)`\n   └ 🎯 **Prob. SGP Correlacionada:** `18.6%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "10 Dic",
       "hora_partido": "7:15 PM CST",
