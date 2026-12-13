@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-13 16:12 CST",
+  "updated_at": "2026-12-13 16:42 CST",
   "fecha_operativa": "2026-12-13",
   "kpis": {
-    "ganados": 627,
-    "perdidos": 471,
-    "total_auditados": 1098,
-    "win_rate": 57.1,
-    "unidades_netas": -139.65,
-    "roi_global": -12.7,
-    "picks_hoy": 31,
+    "ganados": 632,
+    "perdidos": 477,
+    "total_auditados": 1109,
+    "win_rate": 57.0,
+    "unidades_netas": -142.6,
+    "roi_global": -12.9,
+    "picks_hoy": 34,
     "aperturas_activas": 89,
     "props_true_floor_hoy": 17,
     "props_true_floor_nba_hoy": 2,
@@ -229,12 +229,12 @@
       "roi": -1.8
     },
     "NHL": {
-      "ganados": 19,
-      "perdidos": 5,
-      "total": 24,
-      "win_rate": 79.2,
-      "unidades": 5.35,
-      "roi": 22.3
+      "ganados": 24,
+      "perdidos": 11,
+      "total": 35,
+      "win_rate": 68.6,
+      "unidades": 2.4,
+      "roi": 6.9
     },
     "UFC": {
       "ganados": 8,
@@ -388,7 +388,7 @@
     },
     {
       "fecha": "2026-12-12",
-      "unidades": -122.58
+      "unidades": -125.53
     }
   ],
   "diamantes": [
@@ -445,6 +445,22 @@
         {
           "titulo": "📌 Radares Especiales de la Jornada (Líderes por Mercado)",
           "valor": "• **Hándicap Más Sólido:** `CHI @ MIA` ➡️ **MIA +16.5** (`73.9%`)\n• **Total Más Sólido (O/U):** `TEN @ DET` ➡️ **MENOS DE (Under) 53.5** (`64.9%`)"
+        }
+      ]
+    },
+    {
+      "deporte": "NHL",
+      "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NHL — 2026-12-13",
+      "descripcion": "Selección de máxima ventaja matemática en mercados **Draftea** (2 jugada(s) élite).",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 Bala de Plata #1: Tampa Bay Lightning @ St. Louis Blues",
+          "valor": "**Mercado Draftea:** Handicap\n`St. Louis Blues +1.5` ➡️ **Prob:** `78.3%` | **Cuota:** `1.62` | **Edge:** `+19.1%`"
+        },
+        {
+          "titulo": "💎 Bala de Plata #2: Columbus Blue Jackets @ New York Rangers",
+          "valor": "**Mercado Draftea:** Handicap\n`New York Rangers +1.5` ➡️ **Prob:** `76.8%` | **Cuota:** `1.62` | **Edge:** `+17.6%`"
         }
       ]
     },
@@ -3175,6 +3191,16 @@
       "deporte": "NFL"
     },
     {
+      "titulo": "🎬 Guion Lluvia de Goles Draftea: CBJ @ NYR",
+      "valor": "1️⃣ **Goles Totales:** `Más de 6.5` (`47.1%`)\n2️⃣ **Ambos Anotan (60m Sin TE):** `Sí` (`90.8%`)\n3️⃣ **Total de Goles (New York Rangers):** `Más de 2.5` (`67.9%`)\n📊 *Proyección 60m:* `CBJ 2.82 - 3.36 NYR`",
+      "deporte": "NHL"
+    },
+    {
+      "titulo": "🎬 Guion Lluvia de Goles Draftea: TBL @ STL",
+      "valor": "1️⃣ **Goles Totales:** `Más de 6.5` (`49.6%`)\n2️⃣ **Ambos Anotan (60m Sin TE):** `Sí` (`91.3%`)\n3️⃣ **Total de Goles (St. Louis Blues):** `Más de 3.5` (`49.6%`)\n📊 *Proyección 60m:* `TBL 2.83 - 3.51 STL`",
+      "deporte": "NHL"
+    },
+    {
       "titulo": "⚽ #1 Lazio vs AS Roma — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
       "valor": "📖 **Cadena Causal:** **AS Roma** monopoliza la posesión y el ritmo (`1.41 xG`) $\\rightarrow$ Genera volumen directo para **Donyell Malen** $\\rightarrow$ Rompe el cerrojo mientras **Lazio** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (AS Roma o Empate)` (`65.2%`)\n  • 🎯 **Suceso 2 (Punta `AS Roma`):** `Donyell Malen OVER 0.5 Tiros al Arco` (`85.3%`)\n  • ⚽ **Suceso 3 (Pegada `AS Roma`):** `Donyell Malen Anota o Asiste` (`64.7%`)\n  • 🟨 **Suceso 4 (Desgaste `Lazio`):** `Lazio UNDER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`41.4%`** | Cuota Est: `5.10x` | Stake: `3.3%`*",
       "deporte": "SOCCER"
@@ -5806,6 +5832,132 @@
       "hora_partido": "9:15 AM CST",
       "fecha_hora": "13 Dic • 9:15 AM CST",
       "commence_utc": "2026-12-13T15:15:00Z"
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-13",
+      "duelo": "Tampa Bay Lightning @ St. Louis Blues",
+      "pick_principal": "Handicap: St. Louis Blues +1.5",
+      "cuota": 1.62,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "d4ca09b1d0f7",
+      "equipo_a": "Tampa Bay Lightning",
+      "equipo_b": "St. Louis Blues",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `TBL 2.83` - `3.51 STL` (Total Vegas: `6.5`)\n• **Prob. 60m:** `STL 52.4%` | `Empate (TE) 16.2%` | `TBL 31.4%`\n• **Ambos Anotan (60m):** `Sí 91.3%` | **Racha L10:** `TBL 3G (OT1)` vs `STL 5G (L2)`\n• ⚠️ `STL` en Back-to-Back (0 días descanso)\n• ⚠️ `TBL` en Back-to-Back de visita (probable portero su"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Handicap",
+        "texto": "St. Louis Blues +1.5",
+        "prob": 78.3
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 1.85 vs 2.08",
+        "linea_2": "Goles Totales: 6.0 goles",
+        "casino": "Pinnacle",
+        "captura": "2026-12-13 08:30:02"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "7:00 PM CST",
+      "fecha_hora": "13 Dic • 7:00 PM CST",
+      "commence_utc": "2026-12-14T01:00:00Z"
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-13",
+      "duelo": "Anaheim Ducks @ Toronto Maple Leafs",
+      "pick_principal": "Total de Goles (Anaheim Ducks): Anaheim Ducks Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "d0838c3cb64b",
+      "equipo_a": "Anaheim Ducks",
+      "equipo_b": "Toronto Maple Leafs",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `ANA 3.23` - `2.89 TOR` (Total Vegas: `6.5`)\n• **Prob. 60m:** `TOR 36.4%` | `Empate (TE) 16.9%` | `ANA 46.7%`\n• **Ambos Anotan (60m):** `Sí 90.8%` | **Racha L10:** `ANA 4G (OT1)` vs `TOR 4G (W1)`\n• ⚠️ `TOR` en Back-to-Back (0 días descanso)\n• ⚠️ `ANA` en Back-to-Back de visita (probable portero su"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Total de Goles (Anaheim Ducks)",
+        "texto": "Anaheim Ducks Más de 2.5 Goles",
+        "prob": 65.4
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 2.10 vs 1.81",
+        "linea_2": "Goles Totales: 6.5 goles",
+        "casino": "Pinnacle",
+        "captura": "2026-12-13 08:30:02"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "13 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-14T00:00:00Z"
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-13",
+      "duelo": "Columbus Blue Jackets @ New York Rangers",
+      "pick_principal": "Handicap: New York Rangers +1.5",
+      "cuota": 1.62,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "2cfeb61cc4e6",
+      "equipo_a": "Columbus Blue Jackets",
+      "equipo_b": "New York Rangers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `CBJ 2.82` - `3.36 NYR` (Total Vegas: `6.5`)\n• **Prob. 60m:** `NYR 50.0%` | `Empate (TE) 16.6%` | `CBJ 33.4%`\n• **Ambos Anotan (60m):** `Sí 90.8%` | **Racha L10:** `CBJ 6G (L1)` vs `NYR 3G (W1)`\n• ⚠️ `CBJ` en Back-to-Back de visita (probable portero suplente)\n• 📊 Movimiento Total: 6.0 → 6.5 (Over)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Handicap",
+        "texto": "New York Rangers +1.5",
+        "prob": 76.8
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 2.21 vs 1.73",
+        "linea_2": "Goles Totales: 6.0 goles",
+        "casino": "Pinnacle",
+        "captura": "2026-12-13 08:30:02"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "13 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-13T23:00:00Z"
     },
     {
       "deporte": "NCAAB",
@@ -11614,6 +11766,116 @@
       "ganancia": -1.0
     },
     {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-12",
+      "duelo": "Nashville Predators @ Seattle Kraken",
+      "pick_principal": "Total de Goles (Seattle Kraken): Seattle Kraken Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-12",
+      "duelo": "Vancouver Canucks @ Los Angeles Kings",
+      "pick_principal": "Handicap: Vancouver Canucks +1.5",
+      "cuota": 1.85,
+      "estado": "Ganado",
+      "ganancia": 0.85
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-12",
+      "duelo": "Washington Capitals @ Colorado Avalanche",
+      "pick_principal": "Total de Goles (Washington Capitals): Washington Capitals Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-12",
+      "duelo": "St. Louis Blues @ Dallas Stars",
+      "pick_principal": "Total de Goles (Dallas Stars): Dallas Stars Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Ganado",
+      "ganancia": 0.55
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-12",
+      "duelo": "Vegas Golden Knights @ Toronto Maple Leafs",
+      "pick_principal": "Total de Goles (Vegas Golden Knights): Vegas Golden Knights Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Ganado",
+      "ganancia": 0.55
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-12",
+      "duelo": "Edmonton Oilers @ Ottawa Senators",
+      "pick_principal": "Total de Goles (Edmonton Oilers): Edmonton Oilers Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-12",
+      "duelo": "Florida Panthers @ Detroit Red Wings",
+      "pick_principal": "Total de Goles (Florida Panthers): Florida Panthers Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Ganado",
+      "ganancia": 0.55
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-12",
+      "duelo": "Utah Mammoth @ Chicago Blackhawks",
+      "pick_principal": "Total de Goles (Utah Mammoth): Utah Mammoth Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Ganado",
+      "ganancia": 0.55
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-12",
+      "duelo": "Anaheim Ducks @ Buffalo Sabres",
+      "pick_principal": "Total de Goles (Anaheim Ducks): Anaheim Ducks Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-12",
+      "duelo": "Winnipeg Jets @ Minnesota Wild",
+      "pick_principal": "Goles Totales: Más de 5.5 Goles",
+      "cuota": 2.0,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-12",
+      "duelo": "Pittsburgh Penguins @ Tampa Bay Lightning",
+      "pick_principal": "Goles Totales: Más de 3.5 Goles",
+      "cuota": 2.23,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
       "deporte": "NCAAB",
       "liga": "NCAA D1",
       "fecha": "2026-12-12",
@@ -12202,116 +12464,6 @@
       "cuota": 1.28,
       "estado": "Ganado",
       "ganancia": 0.28
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-10",
-      "duelo": "Minnesota Timberwolves @ Sacramento Kings",
-      "pick_principal": "Ganador: Minnesota Timberwolves",
-      "cuota": 1.25,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-10",
-      "duelo": "Utah Jazz @ Los Angeles Lakers",
-      "pick_principal": "Ganador: Los Angeles Lakers",
-      "cuota": 1.44,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-10",
-      "duelo": "Denver Nuggets @ Golden State Warriors",
-      "pick_principal": "Ganador: Golden State Warriors",
-      "cuota": 2.16,
-      "estado": "Ganado",
-      "ganancia": 1.16
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-10",
-      "duelo": "Oklahoma City Thunder @ Phoenix Suns",
-      "pick_principal": "Ganador: Oklahoma City Thunder",
-      "cuota": 1.67,
-      "estado": "Ganado",
-      "ganancia": 0.67
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-10",
-      "duelo": "Toronto Raptors @ Milwaukee Bucks",
-      "pick_principal": "Ganador: Toronto Raptors",
-      "cuota": 1.4,
-      "estado": "Ganado",
-      "ganancia": 0.4
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-10",
-      "duelo": "Portland Trail Blazers @ Dallas Mavericks",
-      "pick_principal": "Ganador: Portland Trail Blazers",
-      "cuota": 2.1,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-10",
-      "duelo": "Cleveland Cavaliers @ Miami Heat",
-      "pick_principal": "Ganador: Miami Heat",
-      "cuota": 1.96,
-      "estado": "Ganado",
-      "ganancia": 0.96
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-10",
-      "duelo": "New Orleans Pelicans @ Brooklyn Nets",
-      "pick_principal": "Ganador: New Orleans Pelicans",
-      "cuota": 1.92,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-10",
-      "duelo": "Indiana Pacers @ Washington Wizards",
-      "pick_principal": "Ganador: Indiana Pacers",
-      "cuota": 1.53,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-10",
-      "duelo": "Detroit Pistons @ Philadelphia 76ers",
-      "pick_principal": "Ganador: Philadelphia 76ers",
-      "cuota": 1.58,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-10",
-      "duelo": "Chicago Bulls @ Orlando Magic",
-      "pick_principal": "Ganador: Orlando Magic",
-      "cuota": 1.32,
-      "estado": "Perdido",
-      "ganancia": -1.0
     }
   ]
 }
