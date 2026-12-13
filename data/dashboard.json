@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-13 08:42 CST",
+  "updated_at": "2026-12-13 09:42 CST",
   "fecha_operativa": "2026-12-13",
   "kpis": {
-    "ganados": 607,
-    "perdidos": 448,
-    "total_auditados": 1055,
-    "win_rate": 57.5,
-    "unidades_netas": -135.63,
-    "roi_global": -12.9,
+    "ganados": 615,
+    "perdidos": 452,
+    "total_auditados": 1067,
+    "win_rate": 57.6,
+    "unidades_netas": -132.59,
+    "roi_global": -12.4,
     "picks_hoy": 1,
     "aperturas_activas": 89,
     "props_true_floor_hoy": 12,
@@ -237,12 +237,12 @@
       "roi": 22.3
     },
     "UFC": {
-      "ganados": 0,
-      "perdidos": 0,
-      "total": 0,
-      "win_rate": 0.0,
-      "unidades": 0,
-      "roi": 0.0
+      "ganados": 8,
+      "perdidos": 4,
+      "total": 12,
+      "win_rate": 66.7,
+      "unidades": 3.04,
+      "roi": 25.3
     },
     "SOCCER": {
       "ganados": 223,
@@ -388,7 +388,7 @@
     },
     {
       "fecha": "2026-12-12",
-      "unidades": -120.47
+      "unidades": -117.43
     }
   ],
   "diamantes": [
@@ -5652,6 +5652,126 @@
       "ganancia": -1.0
     },
     {
+      "deporte": "UFC",
+      "liga": "UFC Bout",
+      "fecha": "2026-12-12",
+      "duelo": "Roque Conceição vs Nilson Rojas",
+      "pick_principal": "Total de Rounds: Más de 2.5 Rounds",
+      "cuota": 1.87,
+      "estado": "Ganado",
+      "ganancia": 0.87
+    },
+    {
+      "deporte": "UFC",
+      "liga": "UFC Bout",
+      "fecha": "2026-12-12",
+      "duelo": "Angela Hill vs Shanelle Dyer",
+      "pick_principal": "Ganador (Moneyline): Shanelle Dyer ML",
+      "cuota": 1.95,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "UFC",
+      "liga": "UFC Bout",
+      "fecha": "2026-12-12",
+      "duelo": "John Yannis vs Malcolm Wellmaker",
+      "pick_principal": "Total de Rounds: Más de 2.5 Rounds",
+      "cuota": 1.87,
+      "estado": "Ganado",
+      "ganancia": 0.87
+    },
+    {
+      "deporte": "UFC",
+      "liga": "UFC Bout",
+      "fecha": "2026-12-12",
+      "duelo": "Jacqueline Cavalcanti vs Michelle Montague",
+      "pick_principal": "Ganador (Moneyline): Michelle Montague ML",
+      "cuota": 1.95,
+      "estado": "Ganado",
+      "ganancia": 0.95
+    },
+    {
+      "deporte": "UFC",
+      "liga": "UFC Bout",
+      "fecha": "2026-12-12",
+      "duelo": "Junior Tafa vs Quentin Pasley",
+      "pick_principal": "Ganador (Moneyline): Quentin Pasley ML",
+      "cuota": 1.95,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "UFC",
+      "liga": "UFC Bout",
+      "fecha": "2026-12-12",
+      "duelo": "Chris Gutierrez vs Cody Haddon",
+      "pick_principal": "Total de Rounds: Más de 2.5 Rounds",
+      "cuota": 1.87,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "UFC",
+      "liga": "UFC Bout",
+      "fecha": "2026-12-12",
+      "duelo": "Kyler Phillips vs Ethyn Ewing",
+      "pick_principal": "Total de Rounds: Más de 2.5 Rounds",
+      "cuota": 1.87,
+      "estado": "Ganado",
+      "ganancia": 0.87
+    },
+    {
+      "deporte": "UFC",
+      "liga": "UFC Bout",
+      "fecha": "2026-12-12",
+      "duelo": "Chris Ewert vs Damian Pinas",
+      "pick_principal": "Total de Rounds: Más de 2.5 Rounds",
+      "cuota": 1.87,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "UFC",
+      "liga": "UFC Bout",
+      "fecha": "2026-12-12",
+      "duelo": "King Green vs Jared Gordon",
+      "pick_principal": "Total de Rounds: Más de 2.5 Rounds",
+      "cuota": 1.87,
+      "estado": "Ganado",
+      "ganancia": 0.87
+    },
+    {
+      "deporte": "UFC",
+      "liga": "UFC Bout",
+      "fecha": "2026-12-12",
+      "duelo": "Brandon Moreno vs Charles Johnson",
+      "pick_principal": "Total de Rounds: Más de 2.5 Rounds",
+      "cuota": 1.87,
+      "estado": "Ganado",
+      "ganancia": 0.87
+    },
+    {
+      "deporte": "UFC",
+      "liga": "UFC Bout",
+      "fecha": "2026-12-12",
+      "duelo": "Sergei Pavlovich vs Alex Pereira",
+      "pick_principal": "Total de Rounds: Menos de 4.5 Rounds",
+      "cuota": 1.87,
+      "estado": "Ganado",
+      "ganancia": 0.87
+    },
+    {
+      "deporte": "UFC",
+      "liga": "UFC Bout",
+      "fecha": "2026-12-12",
+      "duelo": "Charles Oliveira vs Diego Lopes",
+      "pick_principal": "Total de Rounds: Menos de 4.5 Rounds",
+      "cuota": 1.87,
+      "estado": "Ganado",
+      "ganancia": 0.87
+    },
+    {
       "deporte": "NBA",
       "liga": "NBA",
       "fecha": "2026-12-11",
@@ -6307,126 +6427,6 @@
       "fecha": "2026-12-09",
       "duelo": "Purdue Fort Wayne Mastodons @ Xavier Musketeers",
       "pick_principal": "Totales (Altas/Bajas): Menos de 155.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-09",
-      "duelo": "American University Eagles @ George Washington Revolutionaries",
-      "pick_principal": "Hándicap (Spread): American University Eagles +14.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-09",
-      "duelo": "St. Bonaventure Bonnies @ Siena Saints",
-      "pick_principal": "Hándicap (Spread): Siena Saints +2.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-09",
-      "duelo": "Coastal Carolina Chanticleers @ East Carolina Pirates",
-      "pick_principal": "Moneyline (Ganador): East Carolina Pirates ML",
-      "cuota": 1.57,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-09",
-      "duelo": "Jacksonville Dolphins @ South Florida Bulls",
-      "pick_principal": "Hándicap (Spread): Jacksonville Dolphins +17.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-09",
-      "duelo": "The Citadel Bulldogs @ Georgia Tech Yellow Jackets",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 154.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-09",
-      "duelo": "NJIT Highlanders @ New Haven Chargers",
-      "pick_principal": "Totales (Altas/Bajas): Más de 131.5 pts",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-09",
-      "duelo": "James Madison Dukes @ North Carolina A&T Aggies",
-      "pick_principal": "Hándicap (Spread): North Carolina A&T Aggies +4.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-09",
-      "duelo": "North Dakota Fighting Hawks @ SIU Edwardsville Cougars",
-      "pick_principal": "Totales (Altas/Bajas): Más de 141.5 pts",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-09",
-      "duelo": "Kennesaw State Owls @ Georgia State Panthers",
-      "pick_principal": "Hándicap (Spread): Georgia State Panthers +1.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-09",
-      "duelo": "Rider Broncs @ Georgetown Hoyas",
-      "pick_principal": "Hándicap (Spread): Rider Broncs +28.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-09",
-      "duelo": "Eastern Illinois Panthers @ Kansas City Roos",
-      "pick_principal": "Hándicap (Spread): Eastern Illinois Panthers +10.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-09",
-      "duelo": "Georgia Southern Eagles @ Wofford Terriers",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 165.5 pts",
       "cuota": 1.91,
       "estado": "Ganado",
       "ganancia": 0.91
