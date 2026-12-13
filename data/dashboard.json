@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 10:42 CST",
+  "updated_at": "2026-12-13 11:12 CST",
   "fecha_operativa": "2026-12-13",
   "kpis": {
     "ganados": 618,
@@ -8,11 +8,11 @@
     "win_rate": 57.8,
     "unidades_netas": -128.84,
     "roi_global": -12.0,
-    "picks_hoy": 7,
+    "picks_hoy": 20,
     "aperturas_activas": 89,
-    "props_true_floor_hoy": 14,
+    "props_true_floor_hoy": 17,
     "props_true_floor_nba_hoy": 2,
-    "props_true_floor_nfl_hoy": 0,
+    "props_true_floor_nfl_hoy": 3,
     "props_true_floor_soccer_hoy": 12,
     "props_nba_hit_rate": 53.7,
     "props_true_floor_hit_rate": 63.6,
@@ -413,6 +413,26 @@
       ]
     },
     {
+      "deporte": "NFL",
+      "titulo": "💎 NFL CYPHER AI: FILTRO MAESTRO 'PICKS DIAMANTE' (2026-12-13)",
+      "descripcion": "Selección institucional de **Francotirador V11.0 (Cero Relleno)**. Solo aparecen partidos que superaron **EPA Filtrado 60/40 SOS, Clima en Vivo, Árbitro, Regresos, Candado GTD y Escudo RLM Semanal**.",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 BOLETO INSIGNIA: PARLAY DIAMANTE VIP (3 SELECCIONES BLINDADAS)",
+          "valor": "**1. CHI @ MIA** — `💎💎💎 DIAMANTE PURO (Grado A+)`\n> 🎯 **Pick Diamante:** `MIA +16.5` (`73.9%` Prob Calibrada | Cuota: `1.91`)\n> 🛡️ **Auditoría 3 Compuertas:** Cobertura Key# `73.9%` | Matchup EPA\n> ⭐ **Prop Ancla del Juego:** `MIA: WR C.Douglas OVER 49.5 Yds Rec (Proy: 54.8 | Prob: 61.3%)`\n\n**2. DEN @ NYJ** — `💎💎💎 DIAMANTE PURO (Grado A+)`\n> 🎯 **Pick Diamante:** `NYJ +3.0` (`63.3%` Prob Calibrada | Cuota: `1.91`)\n> 🛡️ **Auditoría 3 Compuertas:** Cobertura Key# `63.3%` | Refuerzo WR O.Cooper + Titulares 100% Sanos\n> ⭐ **Prop Ancla del Juego:** `DEN: RB J.Coleman OVER 59.5 Yds Tierra (Proy: 71.6 | Prob: 70.7%)`\n\n**3. LA @ SF** — `💎💎💎 DIAMANTE PURO (Grado A+)`\n> 🎯 **Pick Diamante:** `Gana SF (ML)` (`62.9%` Prob Calibrada | Cuota: `1.91`)\n> 🛡️ **Auditoría 3 Compuertas:** Correlated MC `62.9%` | Trincheras Estables + 🔥 RLM a Favor\n> ⭐ **Prop Ancla del Juego:** `SF: WR C.McCaffrey UNDER 4.5 Recepciones (Proy: 3.8 | Prob: 67.2%)`"
+        },
+        {
+          "titulo": "💰 Matemática del Boleto Diamante",
+          "valor": "> **Cuota Total:** `6.97x`\n> **Probabilidad Conjunta Real:** `29.5%`\n> **Stake Institucional Sugerido:** `3.2%` del Bankroll *(Se recomienda jugar también cada Bala de Plata en derecho)*"
+        },
+        {
+          "titulo": "📌 Radares Especiales de la Jornada (Líderes por Mercado)",
+          "valor": "• **Hándicap Más Sólido:** `CHI @ MIA` ➡️ **MIA +16.5** (`73.9%`)\n• **Total Más Sólido (O/U):** `TEN @ DET` ➡️ **MENOS DE (Under) 53.5** (`64.9%`)"
+        }
+      ]
+    },
+    {
       "deporte": "SOCCER",
       "titulo": "💎 CYPHER AI SOCCER V11.1: FILTRO MAESTRO 'PICKS DIAMANTE' (2026-12-13)",
       "descripcion": "Selección institucional de **Francotirador V11.1 (Cuota >= `1.55` y `+EV` Obligatorio)**. Solo aparecen partidos que superaron **Dixon-Coles + XGBoost Universal, Pinnacle Sharp Steam y Escudo RLM**.",
@@ -434,6 +454,22 @@
     }
   ],
   "props": [
+    {
+      "deporte": "NFL",
+      "partido": "TEN @ DET",
+      "equipo": "DET",
+      "jugador": "QB J.Goff",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB J.Goff OVER 254.5 Yds Pase",
+      "probabilidad": 88.5,
+      "racha_l5": "🔴🟢🟢🟢🟢",
+      "es_true_floor": true,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🔒 TRUE FLOOR 6/8",
+      "pick_amigable": "QB J.Goff Más de 254.5 Yds Pase"
+    },
     {
       "deporte": "SOCCER",
       "partido": "Rennes vs Monaco",
@@ -643,6 +679,22 @@
       "proyeccion": 1.38
     },
     {
+      "deporte": "NFL",
+      "partido": "TEN @ DET",
+      "equipo": "TEN",
+      "jugador": "WR C.Tate",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR C.Tate OVER 4.5 Recepciones",
+      "probabilidad": 74.8,
+      "racha_l5": "🟢🟢🔴🟢🟢",
+      "es_true_floor": true,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🔒 TRUE FLOOR 6/8",
+      "pick_amigable": "WR C.Tate Más de 4.5 Recepciones"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Arsenal vs Bournemouth",
       "equipo": "Bournemouth",
@@ -657,6 +709,38 @@
       "badge_floor": "🔒 TRUE FLOOR",
       "pick_amigable": "Marcus Tavernier Más de 0.5 Tiros al Arco",
       "proyeccion": 1.35
+    },
+    {
+      "deporte": "NFL",
+      "partido": "BUF @ GB",
+      "equipo": "GB",
+      "jugador": "QB J.Love",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB J.Love OVER 254.5 Yds Pase",
+      "probabilidad": 73.9,
+      "racha_l5": "🟢🟢🔴🔴🟢",
+      "es_true_floor": true,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🔒 TRUE FLOOR 6/8",
+      "pick_amigable": "QB J.Love Más de 254.5 Yds Pase"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "TEN @ DET",
+      "equipo": "TEN",
+      "jugador": "QB C.Ward",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB C.Ward OVER 212.5 Yds Pase",
+      "probabilidad": 88.5,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB C.Ward Más de 212.5 Yds Pase"
     },
     {
       "deporte": "SOCCER",
@@ -1027,6 +1111,86 @@
       "pick_amigable": "Guadalajara Chivas Más de 4.5 Córners del Equipo"
     },
     {
+      "deporte": "NFL",
+      "partido": "HOU @ WAS",
+      "equipo": "WAS",
+      "jugador": "WR S.Diggs",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR S.Diggs OVER 46.5 Yds Rec",
+      "probabilidad": 84.4,
+      "racha_l5": "🟢🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/8",
+      "badge_floor": "",
+      "pick_amigable": "WR S.Diggs Más de 46.5 Yds Rec"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "HOU @ WAS",
+      "equipo": "HOU",
+      "jugador": "QB C.Stroud",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB C.Stroud OVER 230.5 Yds Pase",
+      "probabilidad": 84.2,
+      "racha_l5": "🟢🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB C.Stroud Más de 230.5 Yds Pase"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "NO @ CAR",
+      "equipo": "CAR",
+      "jugador": "QB B.Young",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB B.Young OVER 233.5 Yds Pase",
+      "probabilidad": 83.4,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB B.Young Más de 233.5 Yds Pase"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "BUF @ GB",
+      "equipo": "BUF",
+      "jugador": "RB J.Cook",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB J.Cook OVER 92.5 Yds Tierra",
+      "probabilidad": 81.1,
+      "racha_l5": "🟢🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "RB J.Cook Más de 92.5 Yds Tierra"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "KC @ CIN",
+      "equipo": "KC",
+      "jugador": "QB P.Mahomes",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB P.Mahomes OVER 252.5 Yds Pase",
+      "probabilidad": 80.3,
+      "racha_l5": "🔴🟢🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB P.Mahomes Más de 252.5 Yds Pase"
+    },
+    {
       "deporte": "NBA",
       "partido": "Toronto Raptors @ Oklahoma City Thunder",
       "equipo": "Toronto Raptors",
@@ -1073,6 +1237,38 @@
       "ratio_l10": "2/3",
       "badge_floor": "",
       "pick_amigable": "Aday Mara Más de 22.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "NYG @ SEA",
+      "equipo": "SEA",
+      "jugador": "RB Z.Charbonnet",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB Z.Charbonnet OVER 71.5 Yds Tierra",
+      "probabilidad": 78.0,
+      "racha_l5": "🔴🟢🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/5",
+      "badge_floor": "",
+      "pick_amigable": "RB Z.Charbonnet Más de 71.5 Yds Tierra"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "LAC @ LV",
+      "equipo": "LAC",
+      "jugador": "QB J.Herbert",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB J.Herbert OVER 168.5 Yds Pase",
+      "probabilidad": 76.8,
+      "racha_l5": "🟢🟢🔴🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB J.Herbert Más de 168.5 Yds Pase"
     },
     {
       "deporte": "NBA",
@@ -1123,6 +1319,22 @@
       "proyeccion": 1.42
     },
     {
+      "deporte": "NFL",
+      "partido": "LAC @ LV",
+      "equipo": "LAC",
+      "jugador": "RB O.Hampton",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB O.Hampton OVER 66.5 Yds Tierra",
+      "probabilidad": 75.3,
+      "racha_l5": "🔴🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/8",
+      "badge_floor": "",
+      "pick_amigable": "RB O.Hampton Más de 66.5 Yds Tierra"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Inter vs Torino",
       "equipo": "Inter",
@@ -1139,6 +1351,38 @@
       "proyeccion": 1.38
     },
     {
+      "deporte": "NFL",
+      "partido": "ATL @ CLE",
+      "equipo": "CLE",
+      "jugador": "RB S.Sanders",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB S.Sanders OVER 45.5 Yds Tierra",
+      "probabilidad": 73.9,
+      "racha_l5": "",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "1/2",
+      "badge_floor": "",
+      "pick_amigable": "RB S.Sanders Más de 45.5 Yds Tierra"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "TB @ BAL",
+      "equipo": "BAL",
+      "jugador": "QB J.Brissett",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB J.Brissett OVER 260.5 Yds Pase",
+      "probabilidad": 73.9,
+      "racha_l5": "🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "2/3",
+      "badge_floor": "",
+      "pick_amigable": "QB J.Brissett Más de 260.5 Yds Pase"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "USA vs Jamaica",
       "equipo": "USA",
@@ -1153,6 +1397,22 @@
       "badge_floor": "🎯 Tiros al Arco",
       "pick_amigable": "Julian Hall Más de 0.5 Tiros al Arco",
       "proyeccion": 1.31
+    },
+    {
+      "deporte": "NFL",
+      "partido": "HOU @ WAS",
+      "equipo": "HOU",
+      "jugador": "WR N.Collins",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR N.Collins OVER 59.5 Yds Rec",
+      "probabilidad": 72.4,
+      "racha_l5": "🔴🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/8",
+      "badge_floor": "",
+      "pick_amigable": "WR N.Collins Más de 59.5 Yds Rec"
     },
     {
       "deporte": "NBA",
@@ -1203,6 +1463,54 @@
       "proyeccion": 1.26
     },
     {
+      "deporte": "NFL",
+      "partido": "KC @ CIN",
+      "equipo": "CIN",
+      "jugador": "QB J.Burrow",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB J.Burrow UNDER 2.5 Pases TD",
+      "probabilidad": 71.3,
+      "racha_l5": "🔴🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/8",
+      "badge_floor": "",
+      "pick_amigable": "QB J.Burrow Menos de 2.5 Pases TD"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "NO @ CAR",
+      "equipo": "NO",
+      "jugador": "WR C.Olave",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR C.Olave OVER 4.5 Recepciones",
+      "probabilidad": 71.2,
+      "racha_l5": "🟢🔴🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/8",
+      "badge_floor": "",
+      "pick_amigable": "WR C.Olave Más de 4.5 Recepciones"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "NYG @ SEA",
+      "equipo": "NYG",
+      "jugador": "RB C.Skattebo",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB C.Skattebo UNDER 67.5 Yds Tierra",
+      "probabilidad": 71.0,
+      "racha_l5": "🟢🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "RB C.Skattebo Menos de 67.5 Yds Tierra"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Guadalajara Chivas vs Cruz Azul",
       "equipo": "Cruz Azul",
@@ -1217,6 +1525,22 @@
       "badge_floor": "🎯 Tiros al Arco",
       "pick_amigable": "Nicolás Ibáñez Más de 0.5 Tiros al Arco",
       "proyeccion": 1.23
+    },
+    {
+      "deporte": "NFL",
+      "partido": "DEN @ NYJ",
+      "equipo": "DEN",
+      "jugador": "RB J.Coleman",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB J.Coleman OVER 59.5 Yds Tierra",
+      "probabilidad": 70.7,
+      "racha_l5": "🔴🔴🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "2/7",
+      "badge_floor": "",
+      "pick_amigable": "RB J.Coleman Más de 59.5 Yds Tierra"
     },
     {
       "deporte": "SOCCER",
@@ -1235,6 +1559,22 @@
       "proyeccion": 1.21
     },
     {
+      "deporte": "NFL",
+      "partido": "HOU @ WAS",
+      "equipo": "WAS",
+      "jugador": "QB J.Daniels",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB J.Daniels OVER 168.5 Yds Pase",
+      "probabilidad": 70.2,
+      "racha_l5": "🟢🟢🟢🔴🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "QB J.Daniels Más de 168.5 Yds Pase"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Brighton vs Everton",
       "equipo": "Everton",
@@ -1249,6 +1589,22 @@
       "badge_floor": "🎯 Tiros al Arco",
       "pick_amigable": "Thierno Barry Más de 0.5 Tiros al Arco",
       "proyeccion": 1.21
+    },
+    {
+      "deporte": "NFL",
+      "partido": "KC @ CIN",
+      "equipo": "KC",
+      "jugador": "WR R.Rice",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR R.Rice OVER 46.5 Yds Rec",
+      "probabilidad": 69.8,
+      "racha_l5": "🟢🟢🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/8",
+      "badge_floor": "🛡️ SÓLIDO 7/8",
+      "pick_amigable": "WR R.Rice Más de 46.5 Yds Rec"
     },
     {
       "deporte": "SOCCER",
@@ -1283,6 +1639,22 @@
       "pick_amigable": "Kelly Oubre Jr. Menos de 2.5 Triples (3PM)"
     },
     {
+      "deporte": "NFL",
+      "partido": "IND @ PHI",
+      "equipo": "PHI",
+      "jugador": "WR D.Smith",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR D.Smith OVER 5.5 Recepciones",
+      "probabilidad": 68.6,
+      "racha_l5": "🟢🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/7",
+      "badge_floor": "",
+      "pick_amigable": "WR D.Smith Más de 5.5 Recepciones"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Atletico Madrid vs Valencia",
       "equipo": "Atletico Madrid",
@@ -1312,6 +1684,38 @@
       "cuota_real": 1.37,
       "badge_floor": "",
       "pick_amigable": "Jonathan David Más de 0.5 Tiros al Arco"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "IND @ PHI",
+      "equipo": "IND",
+      "jugador": "RB J.Taylor",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB J.Taylor OVER 64.5 Yds Tierra",
+      "probabilidad": 68.2,
+      "racha_l5": "🔴🔴🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/8",
+      "badge_floor": "",
+      "pick_amigable": "RB J.Taylor Más de 64.5 Yds Tierra"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "NO @ CAR",
+      "equipo": "NO",
+      "jugador": "RB T.Etienne",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB T.Etienne OVER 53.5 Yds Tierra",
+      "probabilidad": 68.2,
+      "racha_l5": "🟢🔴🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/7",
+      "badge_floor": "",
+      "pick_amigable": "RB T.Etienne Más de 53.5 Yds Tierra"
     },
     {
       "deporte": "SOCCER",
@@ -1457,6 +1861,54 @@
       "proyeccion": 1.12
     },
     {
+      "deporte": "NFL",
+      "partido": "LA @ SF",
+      "equipo": "SF",
+      "jugador": "WR C.McCaffrey",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR C.McCaffrey UNDER 4.5 Recepciones",
+      "probabilidad": 67.2,
+      "racha_l5": "🟢🟢🟢🔴🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/8",
+      "badge_floor": "",
+      "pick_amigable": "WR C.McCaffrey Menos de 4.5 Recepciones"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "IND @ PHI",
+      "equipo": "PHI",
+      "jugador": "RB S.Barkley",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB S.Barkley OVER 44.5 Yds Tierra",
+      "probabilidad": 67.0,
+      "racha_l5": "🔴🔴🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/8",
+      "badge_floor": "",
+      "pick_amigable": "RB S.Barkley Más de 44.5 Yds Tierra"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "TB @ BAL",
+      "equipo": "TB",
+      "jugador": "WR E.Egbuka",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR E.Egbuka OVER 3.5 Recepciones",
+      "probabilidad": 67.0,
+      "racha_l5": "🟢🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "WR E.Egbuka Más de 3.5 Recepciones"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Napoli vs AC Milan",
       "equipo": "Napoli",
@@ -1487,6 +1939,22 @@
       "badge_floor": "🎯 Tiros al Arco",
       "pick_amigable": "Mattia Zaccagni Más de 0.5 Tiros al Arco",
       "proyeccion": 1.1
+    },
+    {
+      "deporte": "NFL",
+      "partido": "TEN @ DET",
+      "equipo": "DET",
+      "jugador": "WR A.St. Brown",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR A.St. Brown OVER 5.5 Recepciones",
+      "probabilidad": 66.5,
+      "racha_l5": "🟢🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "WR A.St. Brown Más de 5.5 Recepciones"
     },
     {
       "deporte": "NBA",
@@ -1521,6 +1989,38 @@
       "proyeccion": 1.08
     },
     {
+      "deporte": "NFL",
+      "partido": "LA @ SF",
+      "equipo": "LA",
+      "jugador": "QB M.Stafford",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB M.Stafford OVER 186.5 Yds Pase",
+      "probabilidad": 65.4,
+      "racha_l5": "🔴🟢🟢🔴🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB M.Stafford Más de 186.5 Yds Pase"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "NO @ CAR",
+      "equipo": "CAR",
+      "jugador": "WR T.McMillan",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR T.McMillan OVER 4.5 Recepciones",
+      "probabilidad": 65.3,
+      "racha_l5": "🔴🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "WR T.McMillan Más de 4.5 Recepciones"
+    },
+    {
       "deporte": "NBA",
       "partido": "Boston Celtics @ Brooklyn Nets",
       "equipo": "Brooklyn Nets",
@@ -1535,6 +2035,38 @@
       "ratio_l10": "4/8",
       "badge_floor": "",
       "pick_amigable": "Danny Wolf Más de 5.5 Rebotes"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "DEN @ NYJ",
+      "equipo": "NYJ",
+      "jugador": "QB G.Smith",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB G.Smith OVER 178.5 Yds Pase",
+      "probabilidad": 65.2,
+      "racha_l5": "🟢🔴🔴🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB G.Smith Más de 178.5 Yds Pase"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "IND @ PHI",
+      "equipo": "IND",
+      "jugador": "WR T.Warren",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR T.Warren OVER 29.5 Yds Rec",
+      "probabilidad": 65.1,
+      "racha_l5": "🔴🟢🔴🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "WR T.Warren Más de 29.5 Yds Rec"
     },
     {
       "deporte": "SOCCER",
@@ -1599,6 +2131,38 @@
       "ratio_l10": "6/9",
       "badge_floor": "",
       "pick_amigable": "Devin Vassell Más de 19.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "BUF @ GB",
+      "equipo": "GB",
+      "jugador": "WR M.Golden",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR M.Golden OVER 4.5 Recepciones",
+      "probabilidad": 64.5,
+      "racha_l5": "🟢🟢🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/8",
+      "badge_floor": "🛡️ SÓLIDO 7/8",
+      "pick_amigable": "WR M.Golden Más de 4.5 Recepciones"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "KC @ CIN",
+      "equipo": "CIN",
+      "jugador": "RB S.Perine",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB S.Perine UNDER 33.5 Yds Tierra",
+      "probabilidad": 64.3,
+      "racha_l5": "🔴🟢🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "RB S.Perine Menos de 33.5 Yds Tierra"
     },
     {
       "deporte": "SOCCER",
@@ -1745,6 +2309,38 @@
       "proyeccion": 1.0
     },
     {
+      "deporte": "NFL",
+      "partido": "LA @ SF",
+      "equipo": "LA",
+      "jugador": "RB B.Corum",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB B.Corum UNDER 93.5 Yds Tierra",
+      "probabilidad": 63.0,
+      "racha_l5": "🟢🟢🔴🔴🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "RB B.Corum Menos de 93.5 Yds Tierra"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "LA @ SF",
+      "equipo": "SF",
+      "jugador": "RB C.McCaffrey",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB C.McCaffrey UNDER 61.5 Yds Tierra",
+      "probabilidad": 63.0,
+      "racha_l5": "🔴🔴🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/8",
+      "badge_floor": "",
+      "pick_amigable": "RB C.McCaffrey Menos de 61.5 Yds Tierra"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Rennes vs Monaco",
       "equipo": "Monaco",
@@ -1759,6 +2355,86 @@
       "badge_floor": "🎯 Tiros al Arco",
       "pick_amigable": "Folarin Balogun Más de 0.5 Tiros al Arco",
       "proyeccion": 0.99
+    },
+    {
+      "deporte": "NFL",
+      "partido": "TB @ BAL",
+      "equipo": "BAL",
+      "jugador": "WR Z.Flowers",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR Z.Flowers OVER 4.5 Recepciones",
+      "probabilidad": 62.5,
+      "racha_l5": "🔴🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "WR Z.Flowers Más de 4.5 Recepciones"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "NYG @ SEA",
+      "equipo": "SEA",
+      "jugador": "WR J.Smith-Njigba",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR J.Smith-Njigba UNDER 6.5 Recepciones",
+      "probabilidad": 62.5,
+      "racha_l5": "🟢🔴🔴🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/8",
+      "badge_floor": "",
+      "pick_amigable": "WR J.Smith-Njigba Menos de 6.5 Recepciones"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "LAC @ LV",
+      "equipo": "LV",
+      "jugador": "WR A.Jeanty",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR A.Jeanty OVER 43.5 Yds Rec",
+      "probabilidad": 62.1,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "WR A.Jeanty Más de 43.5 Yds Rec"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "DEN @ NYJ",
+      "equipo": "DEN",
+      "jugador": "QB B.Nix",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB B.Nix UNDER 1.5 Pases TD",
+      "probabilidad": 62.0,
+      "racha_l5": "🔴🔴🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB B.Nix Menos de 1.5 Pases TD"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "CHI @ MIA",
+      "equipo": "MIA",
+      "jugador": "WR C.Douglas",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR C.Douglas OVER 49.5 Yds Rec",
+      "probabilidad": 61.3,
+      "racha_l5": "🟢🟢🔴🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/8",
+      "badge_floor": "",
+      "pick_amigable": "WR C.Douglas Más de 49.5 Yds Rec"
     },
     {
       "deporte": "NBA",
@@ -1793,6 +2469,38 @@
       "pick_amigable": "Darius Acuff Jr. Menos de 4.5 Rebotes"
     },
     {
+      "deporte": "NFL",
+      "partido": "DEN @ NYJ",
+      "equipo": "NYJ",
+      "jugador": "RB B.Allen",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB B.Allen OVER 49.5 Yds Tierra",
+      "probabilidad": 60.8,
+      "racha_l5": "🟢🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "RB B.Allen Más de 49.5 Yds Tierra"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "CHI @ MIA",
+      "equipo": "CHI",
+      "jugador": "WR R.Odunze",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR R.Odunze OVER 3.5 Recepciones",
+      "probabilidad": 60.5,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "WR R.Odunze Más de 3.5 Recepciones"
+    },
+    {
       "deporte": "NBA",
       "partido": "Houston Rockets @ Chicago Bulls",
       "equipo": "Houston Rockets",
@@ -1807,6 +2515,70 @@
       "ratio_l10": "4/6",
       "badge_floor": "",
       "pick_amigable": "Fred VanVleet Más de 17.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "TB @ BAL",
+      "equipo": "TB",
+      "jugador": "RB B.Irving",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB B.Irving OVER 85.5 Yds Tierra",
+      "probabilidad": 60.3,
+      "racha_l5": "🟢🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "RB B.Irving Más de 85.5 Yds Tierra"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "BUF @ GB",
+      "equipo": "BUF",
+      "jugador": "QB J.Allen",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB J.Allen UNDER 209.5 Yds Pase",
+      "probabilidad": 60.3,
+      "racha_l5": "🔴🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "2/8",
+      "badge_floor": "",
+      "pick_amigable": "QB J.Allen Menos de 209.5 Yds Pase"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "ATL @ CLE",
+      "equipo": "CLE",
+      "jugador": "WR H.Fannin",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR H.Fannin OVER 4.5 Recepciones",
+      "probabilidad": 59.6,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "WR H.Fannin Más de 4.5 Recepciones"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "LAC @ LV",
+      "equipo": "LV",
+      "jugador": "WR T.Tucker",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR T.Tucker OVER 36.5 Yds Rec",
+      "probabilidad": 59.6,
+      "racha_l5": "🔴🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "WR T.Tucker Más de 36.5 Yds Rec"
     },
     {
       "deporte": "NBA",
@@ -1857,6 +2629,54 @@
       "pick_amigable": "Buddy Hield Más de 2.5 Triples (3PM)"
     },
     {
+      "deporte": "NFL",
+      "partido": "ATL @ CLE",
+      "equipo": "ATL",
+      "jugador": "RB B.Robinson",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB B.Robinson UNDER 83.5 Yds Tierra",
+      "probabilidad": 58.5,
+      "racha_l5": "🔴🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "2/4",
+      "badge_floor": "",
+      "pick_amigable": "RB B.Robinson Menos de 83.5 Yds Tierra"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "CHI @ MIA",
+      "equipo": "CHI",
+      "jugador": "QB C.Williams",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB C.Williams OVER 1.5 Pases TD",
+      "probabilidad": 57.8,
+      "racha_l5": "🔴🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB C.Williams Más de 1.5 Pases TD"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "NYG @ SEA",
+      "equipo": "NYG",
+      "jugador": "QB J.McCarthy",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB J.McCarthy OVER 213.5 Yds Pase",
+      "probabilidad": 57.8,
+      "racha_l5": "🔴🟢🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/7",
+      "badge_floor": "🛡️ SÓLIDO 5/7",
+      "pick_amigable": "QB J.McCarthy Más de 213.5 Yds Pase"
+    },
+    {
       "deporte": "NBA",
       "partido": "Boston Celtics @ Brooklyn Nets",
       "equipo": "Brooklyn Nets",
@@ -1889,6 +2709,22 @@
       "proyeccion": 0.82
     },
     {
+      "deporte": "NFL",
+      "partido": "CHI @ MIA",
+      "equipo": "MIA",
+      "jugador": "RB O.Gordon",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB O.Gordon OVER 55.5 Yds Tierra",
+      "probabilidad": 55.4,
+      "racha_l5": "🔴🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "RB O.Gordon Más de 55.5 Yds Tierra"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Lyon vs Marseille",
       "equipo": "Marseille",
@@ -1903,6 +2739,22 @@
       "badge_floor": "🔥 G+A",
       "pick_amigable": "Amine Gouiri Anota o Asiste",
       "proyeccion": 0.91
+    },
+    {
+      "deporte": "NFL",
+      "partido": "ATL @ CLE",
+      "equipo": "ATL",
+      "jugador": "WR D.London",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR D.London OVER 5.5 Recepciones",
+      "probabilidad": 51.0,
+      "racha_l5": "🔴🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "WR D.London Más de 5.5 Recepciones"
     },
     {
       "deporte": "SOCCER",
@@ -2167,6 +3019,10 @@
       "texto": "**1. [Oklahoma City Thunder]** `Shai Gilgeous-Alexander OVER 38.5 Pts+Reb+Ast (PRA)` (`🔒 TRUE FLOOR`) ➡️ **Prob: `78.0%`** (`@1.87` | Proy: `42.3` | 🟢🟢🟢🟢🔴)\n**2. [New Orleans Pelicans]** `Zion Williamson OVER 24.5 Puntos` (`🔒 TRUE FLOOR`) ➡️ **Prob: `77.7%`** (`@1.87` | Proy: `28.1` | 🟢🟢🔴🟢🟢)\n\n> 💰 **Cuota Real Combinada:** `3.50x` | **Prob. Conjunta Calibrada:** `60.6%` | **Stake:** `5.0%`"
     },
     {
+      "deporte": "NFL",
+      "texto": "**1. [DET]** `QB J.Goff OVER 254.5 Yds Pase` (`🔒 TRUE FLOOR`) ➡️ **Prob: `88.5%`** (`@1.87` | Proy: `322.5` | 🔴🟢🟢🟢🟢)\n**2. [TEN]** `WR C.Tate OVER 4.5 Recepciones` (`🔒 TRUE FLOOR`) ➡️ **Prob: `74.8%`** (`@1.87` | Proy: `6.3` | 🟢🟢🔴🟢🟢)\n**3. [GB]** `QB J.Love OVER 254.5 Yds Pase` (`🔒 TRUE FLOOR`) ➡️ **Prob: `73.9%`** (`@1.87` | Proy: `285.3` | 🟢🟢🔴🔴🟢)\n\n> 💰 **Cuota Real Combinada:** `6.54x` | **Prob. Conjunta Calibrada:** `48.9%` | **Stake:** `5.0%`"
+    },
+    {
       "deporte": "SOCCER",
       "texto": "**1. [Rennes vs Monaco]** `Esteban Lepaul OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `86.5%`** (`@1.22` | Proy: `2.12`)\n**2. [Werder Bremen vs Bayer Leverkusen]** `Niclas Füllkrug OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `86.5%`** (`@1.22` | Proy: `2.02`)\n**3. [1899 Hoffenheim vs Bayern München]** `Michael Olise OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `86.4%`** (`@1.22` | Proy: `1.99`)\n**4. [Lazio vs AS Roma]** `Donyell Malen OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `85.3%`** (`@1.22` | Proy: `1.92`)\n\n> 💰 **Cuota Combinada:** `2.22x` | **Prob. Conjunta:** `55.1%` | **Stake:** `2.7%`"
     }
@@ -2206,6 +3062,76 @@
       "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
       "valor": "**1. [Houston Rockets @ Chicago Bulls]** `Gana Houston Rockets + Alperen Sengun OVER 37.5 Pts+Reb+Ast (PRA) (Houston Rockets) + Jalen Smith OVER 1.5 Triples (3PM) (Chicago Bulls)`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.1%` | **Stake Sugerido:** `4.7%`\n**2. [Toronto Raptors @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 38.5 Pts+Reb+Ast (PRA) (Oklahoma City Thunder) + Scottie Barnes OVER 24.5 Puntos (Toronto Raptors)`\n   └ 🎯 **Prob. SGP Correlacionada:** `39.6%` | **Stake Sugerido:** `3.2%`\n**3. [New Orleans Pelicans @ Sacramento Kings]** `MENOS DE (Under) 231.0 + Zion Williamson OVER 24.5 Puntos + Zach LaVine OVER 23.5 Pts+Reb+Ast (PRA)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.4%` | **Stake Sugerido:** `2.6%`",
       "deporte": "NBA"
+    },
+    {
+      "titulo": "🏈 #1 KC @ CIN — 🚀 Guion de Tiroteo Aéreo (Shootout en Cadena)",
+      "valor": "📖 **Cadena Causal:** Proyección de alto octanaje (`51.9` pts IA vs línea `49.5` [🦓 Ref Over (Craig Wrolstad)]) $\\rightarrow$ Ambas secundarias ceden terreno y obligan a **CIN** y **KC** a responder golpe por golpe por aire durante los 4 cuartos.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🔥 **Suceso 1 (Ritmo):** `MÁS DE (Over) 49.5 Pts` (`50.9%`)\n  • 🎯 **Suceso 2 (Ataque `CIN`):** `QB J.Burrow UNDER 285.5 Yds Pase` (Proy: `265.2` | `62.3%`)\n  • 🎯 **Suceso 3 (Respuesta `KC`):** `QB P.Mahomes OVER 252.5 Yds Pase` (Proy: `295.5` | `80.3%`)\n  • 🏆 **Suceso 4 (Cierre):** `CIN +2.5` (`59.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`29.3%`** | Cuota Est: `5.50x` | Stake: `1.7%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "🏈 #2 ATL @ CLE — 🧱 Guion de Cerrojo y Trincheras (Reloj Lento)",
+      "valor": "📖 **Cadena Causal:** Duelo físico cerrado (`37.2` pts proyectados | Viento `10 mph` [🦓 Ref Under (John Hussey)]) $\\rightarrow$ Series ofensivas largas que consumen el reloj, trincheras dominando la línea de golpeo y límite de jugadas explosivas.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MENOS DE (Under) 37.5 Pts` (`55.6%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `ATL +3.0` (`59.5%`)\n  • 🏃 **Suceso 3 (Desgaste `ATL`):** `RB B.Robinson UNDER 83.5 Yds Tierra` (Proy: `76.8` | `58.5%`)\n  • 🔒 **Suceso 4 (Límite):** `RB B.Robinson UNDER 83.5 Yds Tierra` (Proy: `76.8` | `58.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`22.3%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "🏈 #3 TEN @ DET — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **DET** toma el control del marcador (`60.7%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB DET** (`DvP Tierra #21`) $\\rightarrow$ **TEN** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB C.Ward** [🦓 Ref Under (Shawn Smith)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana DET (ML)` (`60.7%`)\n  • 🏃 **Suceso 2 (Reloj `DET`):** `RB DET OVER 49.5 Yds Tierra` (Proy: `58.0` | `62.5%`)\n  • 🎯 **Suceso 3 (Aire `DET`):** `QB J.Goff OVER 254.5 Yds Pase` (Proy: `322.5` | `88.5%`)\n  • 📡 **Suceso 4 (Persecución `TEN`):** `QB C.Ward OVER 212.5 Yds Pase` (Proy: `294.6` | `88.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`38.6%`** | Cuota Est: `5.50x` | Stake: `3.1%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "🏈 #4 CHI @ MIA — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **CHI** toma el control del marcador (`67.5%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB D.Swift** (`DvP Tierra #16`) $\\rightarrow$ **MIA** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR C.Douglas** [🦓 Ref Over (Clete Blakeman)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana CHI (ML)` (`67.5%`)\n  • 🏃 **Suceso 2 (Reloj `CHI`):** `RB D.Swift OVER 45.5 Yds Tierra` (Proy: `57.2` | `75.8%`)\n  • 🎯 **Suceso 3 (Aire `CHI`):** `WR R.Odunze OVER 3.5 Recepciones` (Proy: `4.2` | `60.5%`)\n  • 📡 **Suceso 4 (Persecución `MIA`):** `WR C.Douglas OVER 49.5 Yds Rec` (Proy: `54.8` | `61.3%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`36.1%`** | Cuota Est: `5.50x` | Stake: `2.7%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "🏈 #5 DEN @ NYJ — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **NYJ** toma el control del marcador (`56.1%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB B.Allen** (`DvP Tierra #20`) $\\rightarrow$ **DEN** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB B.Nix**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana NYJ (ML)` (`56.1%`)\n  • 🏃 **Suceso 2 (Reloj `NYJ`):** `RB B.Allen OVER 49.5 Yds Tierra` (Proy: `56.7` | `60.8%`)\n  • 🎯 **Suceso 3 (Aire `NYJ`):** `QB G.Smith OVER 178.5 Yds Pase` (Proy: `196.0` | `65.2%`)\n  • 📡 **Suceso 4 (Persecución `DEN`):** `QB B.Nix OVER 191.5 Yds Pase` (Proy: `200.6` | `58.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`22.8%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "🏈 #6 IND @ PHI — 🧱 Guion de Cerrojo y Trincheras (Reloj Lento)",
+      "valor": "📖 **Cadena Causal:** Duelo físico cerrado (`39.3` pts proyectados | Viento `10 mph` [🦓 Ref Under (Brad Rogers)]) $\\rightarrow$ Series ofensivas largas que consumen el reloj, trincheras dominando la línea de golpeo y límite de jugadas explosivas.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MENOS DE (Under) 41.5 Pts` (`59.3%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `IND +3.0` (`52.5%`)\n  • 🏃 **Suceso 3 (Desgaste `PHI`):** `RB S.Barkley OVER 44.5 Yds Tierra` (Proy: `55.4` | `67.0%`)\n  • 🔒 **Suceso 4 (Límite):** `WR T.Warren OVER 29.5 Yds Rec` (Proy: `37.0` | `65.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`23.3%`** | Cuota Est: `5.50x` | Stake: `0.9%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "🏈 #7 HOU @ WAS — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **HOU** toma el control del marcador (`54.1%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB D.Montgomery** (`DvP Tierra #10`) $\\rightarrow$ **WAS** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR S.Diggs** [🦓 Ref Under (Alex Kemp)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana HOU (ML)` (`54.1%`)\n  • 🏃 **Suceso 2 (Reloj `HOU`):** `RB D.Montgomery OVER 34.5 Yds Tierra` (Proy: `36.6` | `53.6%`)\n  • 🎯 **Suceso 3 (Aire `HOU`):** `QB C.Stroud OVER 230.5 Yds Pase` (Proy: `285.0` | `84.2%`)\n  • 📡 **Suceso 4 (Persecución `WAS`):** `WR S.Diggs OVER 46.5 Yds Rec` (Proy: `64.0` | `84.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.1%`** | Cuota Est: `5.50x` | Stake: `1.6%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "🏈 #8 NO @ CAR — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **CAR** toma el control del marcador (`66.5%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB C.Hubbard** (`DvP Tierra #25`) $\\rightarrow$ **NO** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR C.Olave** [🦓 Ref Under (Land Clark)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana CAR (ML)` (`66.5%`)\n  • 🏃 **Suceso 2 (Reloj `CAR`):** `RB C.Hubbard OVER 93.5 Yds Tierra` (Proy: `111.4` | `71.8%`)\n  • 🎯 **Suceso 3 (Aire `CAR`):** `QB B.Young OVER 233.5 Yds Pase` (Proy: `273.3` | `83.4%`)\n  • 📡 **Suceso 4 (Persecución `NO`):** `WR C.Olave OVER 4.5 Recepciones` (Proy: `6.0` | `71.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`39.1%`** | Cuota Est: `5.50x` | Stake: `3.2%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "🏈 #9 TB @ BAL — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **BAL** toma el control del marcador (`59.8%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB D.Henry** (`DvP Tierra #4`) $\\rightarrow$ **TB** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR E.Egbuka** [🦓 Ref Over (Scott Novak)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana BAL (ML)` (`59.8%`)\n  • 🏃 **Suceso 2 (Reloj `BAL`):** `RB D.Henry UNDER 64.5 Yds Tierra` (Proy: `58.9` | `59.9%`)\n  • 🎯 **Suceso 3 (Aire `BAL`):** `QB J.Brissett OVER 260.5 Yds Pase` (Proy: `284.7` | `73.9%`)\n  • 📡 **Suceso 4 (Persecución `TB`):** `WR E.Egbuka OVER 3.5 Recepciones` (Proy: `4.6` | `67.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`27.6%`** | Cuota Est: `5.50x` | Stake: `1.5%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "🏈 #10 LAC @ LV — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **LV** toma el control del marcador (`60.9%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB A.Jeanty** (`DvP Tierra #19`) $\\rightarrow$ **LAC** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB J.Herbert**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana LV (ML)` (`60.9%`)\n  • 🏃 **Suceso 2 (Reloj `LV`):** `RB A.Jeanty OVER 36.5 Yds Tierra` (Proy: `42.3` | `62.0%`)\n  • 🎯 **Suceso 3 (Aire `LV`):** `WR A.Jeanty OVER 43.5 Yds Rec` (Proy: `50.2` | `62.1%`)\n  • 📡 **Suceso 4 (Persecución `LAC`):** `QB J.Herbert OVER 168.5 Yds Pase` (Proy: `198.1` | `76.8%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`33.3%`** | Cuota Est: `5.50x` | Stake: `2.3%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "🏈 #11 LA @ SF — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **SF** toma el control del marcador (`62.9%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB C.McCaffrey** (`DvP Tierra #5`) $\\rightarrow$ **LA** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB M.Stafford**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana SF (ML)` (`62.9%`)\n  • 🏃 **Suceso 2 (Reloj `SF`):** `RB C.McCaffrey UNDER 61.5 Yds Tierra` (Proy: `56.0` | `63.0%`)\n  • 🎯 **Suceso 3 (Aire `SF`):** `QB B.Purdy OVER 255.5 Yds Pase` (Proy: `267.5` | `60.1%`)\n  • 📡 **Suceso 4 (Persecución `LA`):** `QB M.Stafford OVER 186.5 Yds Pase` (Proy: `208.5` | `65.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`29.8%`** | Cuota Est: `5.50x` | Stake: `1.8%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "🏈 #12 NYG @ SEA — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **SEA** toma el control del marcador (`59.2%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB Z.Charbonnet** (`DvP Tierra #22`) $\\rightarrow$ **NYG** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB J.McCarthy**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana SEA (ML)` (`59.2%`)\n  • 🏃 **Suceso 2 (Reloj `SEA`):** `RB Z.Charbonnet OVER 71.5 Yds Tierra` (Proy: `89.5` | `78.0%`)\n  • 🎯 **Suceso 3 (Aire `SEA`):** `QB S.Darnold UNDER 196.5 Yds Pase` (Proy: `180.1` | `62.1%`)\n  • 📡 **Suceso 4 (Persecución `NYG`):** `QB J.McCarthy OVER 213.5 Yds Pase` (Proy: `222.4` | `57.8%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`30.7%`** | Cuota Est: `5.50x` | Stake: `2.0%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "🏈 #13 BUF @ GB — 🚀 Guion de Tiroteo Aéreo (Shootout en Cadena)",
+      "valor": "📖 **Cadena Causal:** Proyección de alto octanaje (`48.5` pts IA vs línea `51.5`) $\\rightarrow$ Ambas secundarias ceden terreno y obligan a **BUF** y **GB** a responder golpe por golpe por aire durante los 4 cuartos.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🔥 **Suceso 1 (Ritmo):** `MENOS DE (Under) 51.5 Pts` (`59.8%`)\n  • 🎯 **Suceso 2 (Ataque `BUF`):** `QB J.Allen UNDER 209.5 Yds Pase` (Proy: `196.4` | `60.3%`)\n  • 🎯 **Suceso 3 (Respuesta `GB`):** `QB J.Love OVER 254.5 Yds Pase` (Proy: `285.3` | `73.9%`)\n  • 🏆 **Suceso 4 (Cierre):** `GB +2.5` (`51.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`30.7%`** | Cuota Est: `5.50x` | Stake: `1.9%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [NO @ CAR]** `Gana CAR + RB C.Hubbard OVER 93.5 Yds Tierra (CAR) + WR C.Olave OVER 4.5 Recepciones (NO)`\n   └ 🎯 **Prob. SGP Correlacionada:** `39.1%` | **Stake Sugerido:** `3.2%`\n**2. [TEN @ DET]** `Gana DET + RB DET OVER 49.5 Yds Tierra (DET) + QB C.Ward OVER 212.5 Yds Pase (TEN)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.6%` | **Stake Sugerido:** `3.1%`\n**3. [CHI @ MIA]** `Gana CHI + RB D.Swift OVER 45.5 Yds Tierra (CHI) + WR C.Douglas OVER 49.5 Yds Rec (MIA)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.1%` | **Stake Sugerido:** `2.7%`",
+      "deporte": "NFL"
     },
     {
       "titulo": "⚽ #1 Lazio vs AS Roma — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
@@ -3085,6 +4011,1646 @@
       "commence_utc": "2026-12-13T20:00:00Z"
     },
     {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "BUF @ GB",
+      "pick_principal": "Ganador: BUF",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "bf788d467f11",
+      "equipo_a": "BUF",
+      "equipo_b": "GB",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (51.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`59.8%` | Cuota: `1.91`) *(Ap: `46.0`)*\n> **Proyección V11.0:** `48.5` pts (`BUF: 24.9` - `GB: 23.6`)\n> 📈 **Hit Rate Over 51.5 (L5):** `20%` (`BUF:` 🔴🔴🔴🔴🔴 | `GB:` 🔴🟢🔴🔴🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 51.5 pts",
+        "prob": 59.8
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "BUF",
+        "prob": 54.0
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "GB +2.5",
+        "prob": 51.5
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "BUF @ GB",
+          "equipo": "GB",
+          "jugador": "QB J.Love",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Love OVER 254.5 Yds Pase",
+          "probabilidad": 73.9,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🔒 TRUE FLOOR 6/8",
+          "pick_amigable": "QB J.Love Más de 254.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "BUF @ GB",
+          "equipo": "BUF",
+          "jugador": "RB J.Cook",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB J.Cook OVER 92.5 Yds Tierra",
+          "probabilidad": 81.1,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB J.Cook Más de 92.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "BUF @ GB",
+          "equipo": "GB",
+          "jugador": "WR M.Golden",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR M.Golden OVER 4.5 Recepciones",
+          "probabilidad": 64.5,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/8",
+          "badge_floor": "🛡️ SÓLIDO 7/8",
+          "pick_amigable": "WR M.Golden Más de 4.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "BUF @ GB",
+          "equipo": "BUF",
+          "jugador": "QB J.Allen",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Allen UNDER 209.5 Yds Pase",
+          "probabilidad": 60.3,
+          "racha_l5": "🔴🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/8",
+          "badge_floor": "",
+          "pick_amigable": "QB J.Allen Menos de 209.5 Yds Pase",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #13 BUF @ GB — 🚀 Guion de Tiroteo Aéreo (Shootout en Cadena)",
+          "valor": "📖 **Cadena Causal:** Proyección de alto octanaje (`48.5` pts IA vs línea `51.5`) $\\rightarrow$ Ambas secundarias ceden terreno y obligan a **BUF** y **GB** a responder golpe por golpe por aire durante los 4 cuartos.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🔥 **Suceso 1 (Ritmo):** `MENOS DE (Under) 51.5 Pts` (`59.8%`)\n  • 🎯 **Suceso 2 (Ataque `BUF`):** `QB J.Allen UNDER 209.5 Yds Pase` (Proy: `196.4` | `60.3%`)\n  • 🎯 **Suceso 3 (Respuesta `GB`):** `QB J.Love OVER 254.5 Yds Pase` (Proy: `285.3` | `73.9%`)\n  • 🏆 **Suceso 4 (Cierre):** `GB +2.5` (`51.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`30.7%`** | Cuota Est: `5.50x` | Stake: `1.9%`*",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap GB: +2.5 pts",
+        "linea_2": "Altas / Bajas: 46.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "7:20 PM CST",
+      "fecha_hora": "13 Dic • 7:20 PM CST",
+      "commence_utc": "2026-12-14T01:20:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "NYG @ SEA",
+      "pick_principal": "Ganador: SEA",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "98365d7e169b",
+      "equipo_a": "NYG",
+      "equipo_b": "SEA",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (39.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MÁS DE (Over)` (`55.0%` | Cuota: `1.91`) *(Ap: `41.0`)*\n> **Proyección V11.0:** `43.8` pts (`NYG: 20.1` - `SEA: 23.7`)\n> 📈 **Hit Rate Over 39.5 (L5):** `60%` (`NYG:` 🔴🟢🟢🟢🟢 | `SEA:` 🟢🔴🔴🔴🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "NYG +8.5",
+        "prob": 63.3
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "SEA",
+        "prob": 59.2
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 39.5 pts",
+        "prob": 55.0
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ SEA",
+          "equipo": "SEA",
+          "jugador": "RB Z.Charbonnet",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB Z.Charbonnet OVER 71.5 Yds Tierra",
+          "probabilidad": 78.0,
+          "racha_l5": "🔴🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/5",
+          "badge_floor": "",
+          "pick_amigable": "RB Z.Charbonnet Más de 71.5 Yds Tierra",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ SEA",
+          "equipo": "NYG",
+          "jugador": "RB C.Skattebo",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB C.Skattebo UNDER 67.5 Yds Tierra",
+          "probabilidad": 71.0,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "RB C.Skattebo Menos de 67.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ SEA",
+          "equipo": "SEA",
+          "jugador": "WR J.Smith-Njigba",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR J.Smith-Njigba UNDER 6.5 Recepciones",
+          "probabilidad": 62.5,
+          "racha_l5": "🟢🔴🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "WR J.Smith-Njigba Menos de 6.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ SEA",
+          "equipo": "NYG",
+          "jugador": "QB J.McCarthy",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.McCarthy OVER 213.5 Yds Pase",
+          "probabilidad": 57.8,
+          "racha_l5": "🔴🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "🛡️ SÓLIDO 5/7",
+          "pick_amigable": "QB J.McCarthy Más de 213.5 Yds Pase",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #12 NYG @ SEA — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **SEA** toma el control del marcador (`59.2%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB Z.Charbonnet** (`DvP Tierra #22`) $\\rightarrow$ **NYG** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB J.McCarthy**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana SEA (ML)` (`59.2%`)\n  • 🏃 **Suceso 2 (Reloj `SEA`):** `RB Z.Charbonnet OVER 71.5 Yds Tierra` (Proy: `89.5` | `78.0%`)\n  • 🎯 **Suceso 3 (Aire `SEA`):** `QB S.Darnold UNDER 196.5 Yds Pase` (Proy: `180.1` | `62.1%`)\n  • 📡 **Suceso 4 (Persecución `NYG`):** `QB J.McCarthy OVER 213.5 Yds Pase` (Proy: `222.4` | `57.8%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`30.7%`** | Cuota Est: `5.50x` | Stake: `2.0%`*",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap SEA: -7.0 pts",
+        "linea_2": "Altas / Bajas: 41.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "3:25 PM CST",
+      "fecha_hora": "13 Dic • 3:25 PM CST",
+      "commence_utc": "2026-12-13T21:25:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "LA @ SF",
+      "pick_principal": "Ganador: SF",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "b7ed40335b5f",
+      "equipo_a": "LA",
+      "equipo_b": "SF",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (46.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MÁS DE (Over)` (`54.4%` | Cuota: `1.91`) *(Ap: `47.0`)*\n> **Proyección V11.0:** `51.0` pts (`LA: 22.7` - `SF: 28.3`)\n> 📈 **Hit Rate Over 46.5 (L5):** `30%` (`LA:` 🔴🔴🔴🔴🔴 | `SF:` 🟢🟢🔴🔴🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "SF",
+        "prob": 62.9
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 46.5 pts",
+        "prob": 54.4
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "SF -5.5",
+        "prob": 51.0
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "LA @ SF",
+          "equipo": "SF",
+          "jugador": "WR C.McCaffrey",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR C.McCaffrey UNDER 4.5 Recepciones",
+          "probabilidad": 67.2,
+          "racha_l5": "🟢🟢🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/8",
+          "badge_floor": "",
+          "pick_amigable": "WR C.McCaffrey Menos de 4.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "LA @ SF",
+          "equipo": "LA",
+          "jugador": "QB M.Stafford",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB M.Stafford OVER 186.5 Yds Pase",
+          "probabilidad": 65.4,
+          "racha_l5": "🔴🟢🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB M.Stafford Más de 186.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "LA @ SF",
+          "equipo": "LA",
+          "jugador": "RB B.Corum",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB B.Corum UNDER 93.5 Yds Tierra",
+          "probabilidad": 63.0,
+          "racha_l5": "🟢🟢🔴🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB B.Corum Menos de 93.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "LA @ SF",
+          "equipo": "SF",
+          "jugador": "RB C.McCaffrey",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB C.McCaffrey UNDER 61.5 Yds Tierra",
+          "probabilidad": 63.0,
+          "racha_l5": "🔴🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "RB C.McCaffrey Menos de 61.5 Yds Tierra",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #11 LA @ SF — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **SF** toma el control del marcador (`62.9%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB C.McCaffrey** (`DvP Tierra #5`) $\\rightarrow$ **LA** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB M.Stafford**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana SF (ML)` (`62.9%`)\n  • 🏃 **Suceso 2 (Reloj `SF`):** `RB C.McCaffrey UNDER 61.5 Yds Tierra` (Proy: `56.0` | `63.0%`)\n  • 🎯 **Suceso 3 (Aire `SF`):** `QB B.Purdy OVER 255.5 Yds Pase` (Proy: `267.5` | `60.1%`)\n  • 📡 **Suceso 4 (Persecución `LA`):** `QB M.Stafford OVER 186.5 Yds Pase` (Proy: `208.5` | `65.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`29.8%`** | Cuota Est: `5.50x` | Stake: `1.8%`*",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap SF: -3.5 pts",
+        "linea_2": "Altas / Bajas: 47.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "3:25 PM CST",
+      "fecha_hora": "13 Dic • 3:25 PM CST",
+      "commence_utc": "2026-12-13T21:25:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "LAC @ LV",
+      "pick_principal": "Ganador: LV",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "3f939eb31338",
+      "equipo_a": "LAC",
+      "equipo_b": "LV",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (43.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`62.9%` | Cuota: `1.91`) *(Ap: `43.0`)*\n> **Proyección V11.0:** `39.6` pts (`LAC: 17.7` - `LV: 21.9`)\n> 📈 **Hit Rate Over 43.5 (L5):** `60%` (`LAC:` 🟢🔴🟢🟢🔴 | `LV:` 🟢🟢🔴🟢🔴)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 43.5 pts",
+        "prob": 62.9
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "LV",
+        "prob": 60.9
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "LV -3.0",
+        "prob": 53.1
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "LAC @ LV",
+          "equipo": "LAC",
+          "jugador": "QB J.Herbert",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Herbert OVER 168.5 Yds Pase",
+          "probabilidad": 76.8,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB J.Herbert Más de 168.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "LAC @ LV",
+          "equipo": "LAC",
+          "jugador": "RB O.Hampton",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB O.Hampton OVER 66.5 Yds Tierra",
+          "probabilidad": 75.3,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "RB O.Hampton Más de 66.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "LAC @ LV",
+          "equipo": "LV",
+          "jugador": "WR A.Jeanty",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR A.Jeanty OVER 43.5 Yds Rec",
+          "probabilidad": 62.1,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "WR A.Jeanty Más de 43.5 Yds Rec",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "LAC @ LV",
+          "equipo": "LV",
+          "jugador": "WR T.Tucker",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR T.Tucker OVER 36.5 Yds Rec",
+          "probabilidad": 59.6,
+          "racha_l5": "🔴🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR T.Tucker Más de 36.5 Yds Rec",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #10 LAC @ LV — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **LV** toma el control del marcador (`60.9%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB A.Jeanty** (`DvP Tierra #19`) $\\rightarrow$ **LAC** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB J.Herbert**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana LV (ML)` (`60.9%`)\n  • 🏃 **Suceso 2 (Reloj `LV`):** `RB A.Jeanty OVER 36.5 Yds Tierra` (Proy: `42.3` | `62.0%`)\n  • 🎯 **Suceso 3 (Aire `LV`):** `WR A.Jeanty OVER 43.5 Yds Rec` (Proy: `50.2` | `62.1%`)\n  • 📡 **Suceso 4 (Persecución `LAC`):** `QB J.Herbert OVER 168.5 Yds Pase` (Proy: `198.1` | `76.8%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`33.3%`** | Cuota Est: `5.50x` | Stake: `2.3%`*",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap LV: -3.5 pts",
+        "linea_2": "Altas / Bajas: 43.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "3:05 PM CST",
+      "fecha_hora": "13 Dic • 3:05 PM CST",
+      "commence_utc": "2026-12-13T21:05:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "TB @ BAL",
+      "pick_principal": "Ganador: BAL",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "650a2fc56b7d",
+      "equipo_a": "TB",
+      "equipo_b": "BAL",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (43.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`53.1%` | Cuota: `1.91`) *(Ap: `44.0`)*\n> **Proyección V11.0:** `44.3` pts (`TB: 20.2` - `BAL: 24.1`)\n> 📈 **Hit Rate Over 43.5 (L5):** `60%` (`TB:` 🔴🟢🟢🟢🔴 | `BAL:` 🟢🔴🔴🟢🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "BAL",
+        "prob": 59.8
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "BAL -2.5",
+        "prob": 53.8
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 43.5 pts",
+        "prob": 53.1
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "TB @ BAL",
+          "equipo": "BAL",
+          "jugador": "QB J.Brissett",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Brissett OVER 260.5 Yds Pase",
+          "probabilidad": 73.9,
+          "racha_l5": "🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/3",
+          "badge_floor": "",
+          "pick_amigable": "QB J.Brissett Más de 260.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "TB @ BAL",
+          "equipo": "TB",
+          "jugador": "WR E.Egbuka",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR E.Egbuka OVER 3.5 Recepciones",
+          "probabilidad": 67.0,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR E.Egbuka Más de 3.5 Recepciones",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "TB @ BAL",
+          "equipo": "BAL",
+          "jugador": "WR Z.Flowers",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR Z.Flowers OVER 4.5 Recepciones",
+          "probabilidad": 62.5,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "WR Z.Flowers Más de 4.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "TB @ BAL",
+          "equipo": "TB",
+          "jugador": "RB B.Irving",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB B.Irving OVER 85.5 Yds Tierra",
+          "probabilidad": 60.3,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB B.Irving Más de 85.5 Yds Tierra",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #9 TB @ BAL — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **BAL** toma el control del marcador (`59.8%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB D.Henry** (`DvP Tierra #4`) $\\rightarrow$ **TB** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR E.Egbuka** [🦓 Ref Over (Scott Novak)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana BAL (ML)` (`59.8%`)\n  • 🏃 **Suceso 2 (Reloj `BAL`):** `RB D.Henry UNDER 64.5 Yds Tierra` (Proy: `58.9` | `59.9%`)\n  • 🎯 **Suceso 3 (Aire `BAL`):** `QB J.Brissett OVER 260.5 Yds Pase` (Proy: `284.7` | `73.9%`)\n  • 📡 **Suceso 4 (Persecución `TB`):** `WR E.Egbuka OVER 3.5 Recepciones` (Proy: `4.6` | `67.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`27.6%`** | Cuota Est: `5.50x` | Stake: `1.5%`*",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap BAL: -2.5 pts",
+        "linea_2": "Altas / Bajas: 44.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "13 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-13T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "NO @ CAR",
+      "pick_principal": "Ganador: CAR",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "09845e291f1f",
+      "equipo_a": "NO",
+      "equipo_b": "CAR",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (45.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`63.8%` | Cuota: `1.91`) *(Ap: `45.0`)*\n> **Proyección V11.0:** `40.3` pts (`NO: 17.0` - `CAR: 23.3`)\n> 📈 **Hit Rate Over 45.5 (L5):** `50%` (`NO:` 🔴🔴🔴🔴🟢 | `CAR:` 🟢🔴🟢🟢🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "CAR",
+        "prob": 66.5
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 45.5 pts",
+        "prob": 63.8
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "CAR -5.5",
+        "prob": 52.5
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "NO @ CAR",
+          "equipo": "CAR",
+          "jugador": "QB B.Young",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB B.Young OVER 233.5 Yds Pase",
+          "probabilidad": 83.4,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB B.Young Más de 233.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NO @ CAR",
+          "equipo": "NO",
+          "jugador": "WR C.Olave",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR C.Olave OVER 4.5 Recepciones",
+          "probabilidad": 71.2,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/8",
+          "badge_floor": "",
+          "pick_amigable": "WR C.Olave Más de 4.5 Recepciones",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NO @ CAR",
+          "equipo": "NO",
+          "jugador": "RB T.Etienne",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB T.Etienne OVER 53.5 Yds Tierra",
+          "probabilidad": 68.2,
+          "racha_l5": "🟢🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/7",
+          "badge_floor": "",
+          "pick_amigable": "RB T.Etienne Más de 53.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NO @ CAR",
+          "equipo": "CAR",
+          "jugador": "WR T.McMillan",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR T.McMillan OVER 4.5 Recepciones",
+          "probabilidad": 65.3,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR T.McMillan Más de 4.5 Recepciones",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #8 NO @ CAR — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **CAR** toma el control del marcador (`66.5%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB C.Hubbard** (`DvP Tierra #25`) $\\rightarrow$ **NO** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR C.Olave** [🦓 Ref Under (Land Clark)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana CAR (ML)` (`66.5%`)\n  • 🏃 **Suceso 2 (Reloj `CAR`):** `RB C.Hubbard OVER 93.5 Yds Tierra` (Proy: `111.4` | `71.8%`)\n  • 🎯 **Suceso 3 (Aire `CAR`):** `QB B.Young OVER 233.5 Yds Pase` (Proy: `273.3` | `83.4%`)\n  • 📡 **Suceso 4 (Persecución `NO`):** `WR C.Olave OVER 4.5 Recepciones` (Proy: `6.0` | `71.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`39.1%`** | Cuota Est: `5.50x` | Stake: `3.2%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [NO @ CAR]** `Gana CAR + RB C.Hubbard OVER 93.5 Yds Tierra (CAR) + WR C.Olave OVER 4.5 Recepciones (NO)`\n   └ 🎯 **Prob. SGP Correlacionada:** `39.1%` | **Stake Sugerido:** `3.2%`\n**2. [TEN @ DET]** `Gana DET + RB DET OVER 49.5 Yds Tierra (DET) + QB C.Ward OVER 212.5 Yds Pase (TEN)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.6%` | **Stake Sugerido:** `3.1%`\n**3. [CHI @ MIA]** `Gana CHI + RB D.Swift OVER 45.5 Yds Tierra (CHI) + WR C.Douglas OVER 49.5 Yds Rec (MIA)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.1%` | **Stake Sugerido:** `2.7%`",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap CAR: -6.5 pts",
+        "linea_2": "Altas / Bajas: 45.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "13 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-13T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "HOU @ WAS",
+      "pick_principal": "Ganador: HOU",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "ad0631a75e14",
+      "equipo_a": "HOU",
+      "equipo_b": "WAS",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (45.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`57.7%` | Cuota: `1.91`) *(Ap: `45.5`)*\n> **Proyección V11.0:** `43.2` pts (`HOU: 22.5` - `WAS: 20.6`)\n> 📈 **Hit Rate Over 45.5 (L5):** `40%` (`HOU:` 🟢🟢🔴🟢🔴 | `WAS:` 🔴🔴🔴🔴🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 45.5 pts",
+        "prob": 57.7
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "HOU",
+        "prob": 54.1
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "WAS +3.0",
+        "prob": 53.6
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ WAS",
+          "equipo": "WAS",
+          "jugador": "WR S.Diggs",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR S.Diggs OVER 46.5 Yds Rec",
+          "probabilidad": 84.4,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "WR S.Diggs Más de 46.5 Yds Rec",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ WAS",
+          "equipo": "HOU",
+          "jugador": "QB C.Stroud",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB C.Stroud OVER 230.5 Yds Pase",
+          "probabilidad": 84.2,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB C.Stroud Más de 230.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ WAS",
+          "equipo": "HOU",
+          "jugador": "WR N.Collins",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR N.Collins OVER 59.5 Yds Rec",
+          "probabilidad": 72.4,
+          "racha_l5": "🔴🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "WR N.Collins Más de 59.5 Yds Rec",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ WAS",
+          "equipo": "WAS",
+          "jugador": "QB J.Daniels",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Daniels OVER 168.5 Yds Pase",
+          "probabilidad": 70.2,
+          "racha_l5": "🟢🟢🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "QB J.Daniels Más de 168.5 Yds Pase",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #7 HOU @ WAS — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **HOU** toma el control del marcador (`54.1%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB D.Montgomery** (`DvP Tierra #10`) $\\rightarrow$ **WAS** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR S.Diggs** [🦓 Ref Under (Alex Kemp)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana HOU (ML)` (`54.1%`)\n  • 🏃 **Suceso 2 (Reloj `HOU`):** `RB D.Montgomery OVER 34.5 Yds Tierra` (Proy: `36.6` | `53.6%`)\n  • 🎯 **Suceso 3 (Aire `HOU`):** `QB C.Stroud OVER 230.5 Yds Pase` (Proy: `285.0` | `84.2%`)\n  • 📡 **Suceso 4 (Persecución `WAS`):** `WR S.Diggs OVER 46.5 Yds Rec` (Proy: `64.0` | `84.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.1%`** | Cuota Est: `5.50x` | Stake: `1.6%`*",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap WAS: +2.5 pts",
+        "linea_2": "Altas / Bajas: 45.5 pts",
+        "casino": "LowVig.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "13 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-13T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "IND @ PHI",
+      "pick_principal": "Ganador: PHI",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "0744334db42c",
+      "equipo_a": "IND",
+      "equipo_b": "PHI",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (41.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`59.3%` | Cuota: `1.91`) *(Ap: `42.5`)*\n> **Proyección V11.0:** `39.3` pts (`IND: 18.4` - `PHI: 20.9`)\n> 📈 **Hit Rate Over 41.5 (L5):** `60%` (`IND:` 🟢🟢🟢🔴🟢 | `PHI:` 🔴🔴🔴🟢🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 41.5 pts",
+        "prob": 59.3
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "PHI",
+        "prob": 55.6
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "IND +3.0",
+        "prob": 52.5
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "IND @ PHI",
+          "equipo": "PHI",
+          "jugador": "WR D.Smith",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR D.Smith OVER 5.5 Recepciones",
+          "probabilidad": 68.6,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/7",
+          "badge_floor": "",
+          "pick_amigable": "WR D.Smith Más de 5.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "IND @ PHI",
+          "equipo": "IND",
+          "jugador": "RB J.Taylor",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB J.Taylor OVER 64.5 Yds Tierra",
+          "probabilidad": 68.2,
+          "racha_l5": "🔴🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/8",
+          "badge_floor": "",
+          "pick_amigable": "RB J.Taylor Más de 64.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "IND @ PHI",
+          "equipo": "PHI",
+          "jugador": "RB S.Barkley",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB S.Barkley OVER 44.5 Yds Tierra",
+          "probabilidad": 67.0,
+          "racha_l5": "🔴🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/8",
+          "badge_floor": "",
+          "pick_amigable": "RB S.Barkley Más de 44.5 Yds Tierra",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "IND @ PHI",
+          "equipo": "IND",
+          "jugador": "WR T.Warren",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR T.Warren OVER 29.5 Yds Rec",
+          "probabilidad": 65.1,
+          "racha_l5": "🔴🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR T.Warren Más de 29.5 Yds Rec",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #6 IND @ PHI — 🧱 Guion de Cerrojo y Trincheras (Reloj Lento)",
+          "valor": "📖 **Cadena Causal:** Duelo físico cerrado (`39.3` pts proyectados | Viento `10 mph` [🦓 Ref Under (Brad Rogers)]) $\\rightarrow$ Series ofensivas largas que consumen el reloj, trincheras dominando la línea de golpeo y límite de jugadas explosivas.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MENOS DE (Under) 41.5 Pts` (`59.3%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `IND +3.0` (`52.5%`)\n  • 🏃 **Suceso 3 (Desgaste `PHI`):** `RB S.Barkley OVER 44.5 Yds Tierra` (Proy: `55.4` | `67.0%`)\n  • 🔒 **Suceso 4 (Límite):** `WR T.Warren OVER 29.5 Yds Rec` (Proy: `37.0` | `65.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`23.3%`** | Cuota Est: `5.50x` | Stake: `0.9%`*",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap PHI: -3.0 pts",
+        "linea_2": "Altas / Bajas: 42.5 pts",
+        "casino": "LowVig.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "13 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-13T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "DEN @ NYJ",
+      "pick_principal": "Ganador: NYJ",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "4e7c420a32fe",
+      "equipo_a": "DEN",
+      "equipo_b": "NYJ",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (43.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`51.9%` | Cuota: `1.91`) *(Ap: `42.0`)*\n> **Proyección V11.0:** `44.5` pts (`DEN: 21.2` - `NYJ: 23.3`)\n> 📈 **Hit Rate Over 43.5 (L5):** `70%` (`DEN:` 🟢🟢🟢🔴🟢 | `NYJ:` 🟢🟢🔴🟢🔴)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "NYJ +3.0",
+        "prob": 63.3
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "NYJ",
+        "prob": 56.1
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 43.5 pts",
+        "prob": 51.9
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "DEN @ NYJ",
+          "equipo": "DEN",
+          "jugador": "RB J.Coleman",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB J.Coleman OVER 59.5 Yds Tierra",
+          "probabilidad": 70.7,
+          "racha_l5": "🔴🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/7",
+          "badge_floor": "",
+          "pick_amigable": "RB J.Coleman Más de 59.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "DEN @ NYJ",
+          "equipo": "NYJ",
+          "jugador": "QB G.Smith",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB G.Smith OVER 178.5 Yds Pase",
+          "probabilidad": 65.2,
+          "racha_l5": "🟢🔴🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB G.Smith Más de 178.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "DEN @ NYJ",
+          "equipo": "DEN",
+          "jugador": "QB B.Nix",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB B.Nix UNDER 1.5 Pases TD",
+          "probabilidad": 62.0,
+          "racha_l5": "🔴🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB B.Nix Menos de 1.5 Pases TD",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "DEN @ NYJ",
+          "equipo": "NYJ",
+          "jugador": "RB B.Allen",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB B.Allen OVER 49.5 Yds Tierra",
+          "probabilidad": 60.8,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "RB B.Allen Más de 49.5 Yds Tierra",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #5 DEN @ NYJ — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **NYJ** toma el control del marcador (`56.1%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB B.Allen** (`DvP Tierra #20`) $\\rightarrow$ **DEN** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB B.Nix**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana NYJ (ML)` (`56.1%`)\n  • 🏃 **Suceso 2 (Reloj `NYJ`):** `RB B.Allen OVER 49.5 Yds Tierra` (Proy: `56.7` | `60.8%`)\n  • 🎯 **Suceso 3 (Aire `NYJ`):** `QB G.Smith OVER 178.5 Yds Pase` (Proy: `196.0` | `65.2%`)\n  • 📡 **Suceso 4 (Persecución `DEN`):** `QB B.Nix OVER 191.5 Yds Pase` (Proy: `200.6` | `58.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`22.8%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap NYJ: +3.0 pts",
+        "linea_2": "Altas / Bajas: 42.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "13 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-13T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "CHI @ MIA",
+      "pick_principal": "Ganador: CHI",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "63a02a78afa9",
+      "equipo_a": "CHI",
+      "equipo_b": "MIA",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (39.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`51.7%` | Cuota: `1.91`) *(Ap: `44.0`)*\n> **Proyección V11.0:** `40.4` pts (`CHI: 23.8` - `MIA: 16.6`)\n> 📈 **Hit Rate Over 39.5 (L5):** `50%` (`CHI:` 🟢🟢🔴🟢🔴 | `MIA:` 🔴🟢🔴🔴🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "MIA +16.5",
+        "prob": 73.9
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "CHI",
+        "prob": 67.5
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 39.5 pts",
+        "prob": 51.7
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "CHI @ MIA",
+          "equipo": "MIA",
+          "jugador": "WR C.Douglas",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR C.Douglas OVER 49.5 Yds Rec",
+          "probabilidad": 61.3,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/8",
+          "badge_floor": "",
+          "pick_amigable": "WR C.Douglas Más de 49.5 Yds Rec",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "CHI @ MIA",
+          "equipo": "CHI",
+          "jugador": "WR R.Odunze",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR R.Odunze OVER 3.5 Recepciones",
+          "probabilidad": 60.5,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "WR R.Odunze Más de 3.5 Recepciones",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "CHI @ MIA",
+          "equipo": "CHI",
+          "jugador": "QB C.Williams",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB C.Williams OVER 1.5 Pases TD",
+          "probabilidad": 57.8,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB C.Williams Más de 1.5 Pases TD",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "CHI @ MIA",
+          "equipo": "MIA",
+          "jugador": "RB O.Gordon",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB O.Gordon OVER 55.5 Yds Tierra",
+          "probabilidad": 55.4,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "RB O.Gordon Más de 55.5 Yds Tierra",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #4 CHI @ MIA — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **CHI** toma el control del marcador (`67.5%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB D.Swift** (`DvP Tierra #16`) $\\rightarrow$ **MIA** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR C.Douglas** [🦓 Ref Over (Clete Blakeman)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana CHI (ML)` (`67.5%`)\n  • 🏃 **Suceso 2 (Reloj `CHI`):** `RB D.Swift OVER 45.5 Yds Tierra` (Proy: `57.2` | `75.8%`)\n  • 🎯 **Suceso 3 (Aire `CHI`):** `WR R.Odunze OVER 3.5 Recepciones` (Proy: `4.2` | `60.5%`)\n  • 📡 **Suceso 4 (Persecución `MIA`):** `WR C.Douglas OVER 49.5 Yds Rec` (Proy: `54.8` | `61.3%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`36.1%`** | Cuota Est: `5.50x` | Stake: `2.7%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [NO @ CAR]** `Gana CAR + RB C.Hubbard OVER 93.5 Yds Tierra (CAR) + WR C.Olave OVER 4.5 Recepciones (NO)`\n   └ 🎯 **Prob. SGP Correlacionada:** `39.1%` | **Stake Sugerido:** `3.2%`\n**2. [TEN @ DET]** `Gana DET + RB DET OVER 49.5 Yds Tierra (DET) + QB C.Ward OVER 212.5 Yds Pase (TEN)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.6%` | **Stake Sugerido:** `3.1%`\n**3. [CHI @ MIA]** `Gana CHI + RB D.Swift OVER 45.5 Yds Tierra (CHI) + WR C.Douglas OVER 49.5 Yds Rec (MIA)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.1%` | **Stake Sugerido:** `2.7%`",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap MIA: +16.0 pts",
+        "linea_2": "Altas / Bajas: 44.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "13 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-13T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "TEN @ DET",
+      "pick_principal": "Ganador: DET",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "50299276ba7c",
+      "equipo_a": "TEN",
+      "equipo_b": "DET",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (53.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`64.9%` | Cuota: `1.91`) *(Ap: `55.0`)*\n> **Proyección V11.0:** `47.6` pts (`TEN: 21.5` - `DET: 26.0`)\n> 📈 **Hit Rate Over 53.5 (L5):** `50%` (`TEN:` 🟢🟢🟢🟢🔴 | `DET:` 🔴🔴🔴🟢🔴)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 53.5 pts",
+        "prob": 64.9
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "TEN +9.5",
+        "prob": 62.3
+      },
+      "pick_3": {
+        "etiqueta": "Ganador",
+        "texto": "DET",
+        "prob": 60.7
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "TEN @ DET",
+          "equipo": "DET",
+          "jugador": "QB J.Goff",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Goff OVER 254.5 Yds Pase",
+          "probabilidad": 88.5,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🔒 TRUE FLOOR 6/8",
+          "pick_amigable": "QB J.Goff Más de 254.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "TEN @ DET",
+          "equipo": "TEN",
+          "jugador": "WR C.Tate",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR C.Tate OVER 4.5 Recepciones",
+          "probabilidad": 74.8,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🔒 TRUE FLOOR 6/8",
+          "pick_amigable": "WR C.Tate Más de 4.5 Recepciones",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "TEN @ DET",
+          "equipo": "TEN",
+          "jugador": "QB C.Ward",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB C.Ward OVER 212.5 Yds Pase",
+          "probabilidad": 88.5,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB C.Ward Más de 212.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "TEN @ DET",
+          "equipo": "DET",
+          "jugador": "WR A.St. Brown",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR A.St. Brown OVER 5.5 Recepciones",
+          "probabilidad": 66.5,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "WR A.St. Brown Más de 5.5 Recepciones",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #3 TEN @ DET — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **DET** toma el control del marcador (`60.7%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB DET** (`DvP Tierra #21`) $\\rightarrow$ **TEN** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB C.Ward** [🦓 Ref Under (Shawn Smith)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana DET (ML)` (`60.7%`)\n  • 🏃 **Suceso 2 (Reloj `DET`):** `RB DET OVER 49.5 Yds Tierra` (Proy: `58.0` | `62.5%`)\n  • 🎯 **Suceso 3 (Aire `DET`):** `QB J.Goff OVER 254.5 Yds Pase` (Proy: `322.5` | `88.5%`)\n  • 📡 **Suceso 4 (Persecución `TEN`):** `QB C.Ward OVER 212.5 Yds Pase` (Proy: `294.6` | `88.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`38.6%`** | Cuota Est: `5.50x` | Stake: `3.1%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [NO @ CAR]** `Gana CAR + RB C.Hubbard OVER 93.5 Yds Tierra (CAR) + WR C.Olave OVER 4.5 Recepciones (NO)`\n   └ 🎯 **Prob. SGP Correlacionada:** `39.1%` | **Stake Sugerido:** `3.2%`\n**2. [TEN @ DET]** `Gana DET + RB DET OVER 49.5 Yds Tierra (DET) + QB C.Ward OVER 212.5 Yds Pase (TEN)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.6%` | **Stake Sugerido:** `3.1%`\n**3. [CHI @ MIA]** `Gana CHI + RB D.Swift OVER 45.5 Yds Tierra (CHI) + WR C.Douglas OVER 49.5 Yds Rec (MIA)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.1%` | **Stake Sugerido:** `2.7%`",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap DET: -12.5 pts",
+        "linea_2": "Altas / Bajas: 55.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "13 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-13T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "ATL @ CLE",
+      "pick_principal": "Ganador: ATL",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "a174a906893d",
+      "equipo_a": "ATL",
+      "equipo_b": "CLE",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (37.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`55.6%` | Cuota: `1.91`) *(Ap: `40.5`)*\n> **Proyección V11.0:** `37.2` pts (`ATL: 18.8` - `CLE: 18.4`)\n> 📈 **Hit Rate Over 37.5 (L5):** `50%` (`ATL:` 🔴🟢🟢🟢🔴 | `CLE:` 🔴🟢🟢🔴🔴)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "ATL +3.0",
+        "prob": 59.5
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 37.5 pts",
+        "prob": 55.6
+      },
+      "pick_3": {
+        "etiqueta": "Ganador",
+        "texto": "ATL",
+        "prob": 50.8
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "ATL @ CLE",
+          "equipo": "CLE",
+          "jugador": "RB S.Sanders",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB S.Sanders OVER 45.5 Yds Tierra",
+          "probabilidad": 73.9,
+          "racha_l5": "",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "1/2",
+          "badge_floor": "",
+          "pick_amigable": "RB S.Sanders Más de 45.5 Yds Tierra",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "ATL @ CLE",
+          "equipo": "CLE",
+          "jugador": "WR H.Fannin",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR H.Fannin OVER 4.5 Recepciones",
+          "probabilidad": 59.6,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR H.Fannin Más de 4.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "ATL @ CLE",
+          "equipo": "ATL",
+          "jugador": "RB B.Robinson",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB B.Robinson UNDER 83.5 Yds Tierra",
+          "probabilidad": 58.5,
+          "racha_l5": "🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/4",
+          "badge_floor": "",
+          "pick_amigable": "RB B.Robinson Menos de 83.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "ATL @ CLE",
+          "equipo": "ATL",
+          "jugador": "WR D.London",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR D.London OVER 5.5 Recepciones",
+          "probabilidad": 51.0,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR D.London Más de 5.5 Recepciones",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #2 ATL @ CLE — 🧱 Guion de Cerrojo y Trincheras (Reloj Lento)",
+          "valor": "📖 **Cadena Causal:** Duelo físico cerrado (`37.2` pts proyectados | Viento `10 mph` [🦓 Ref Under (John Hussey)]) $\\rightarrow$ Series ofensivas largas que consumen el reloj, trincheras dominando la línea de golpeo y límite de jugadas explosivas.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MENOS DE (Under) 37.5 Pts` (`55.6%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `ATL +3.0` (`59.5%`)\n  • 🏃 **Suceso 3 (Desgaste `ATL`):** `RB B.Robinson UNDER 83.5 Yds Tierra` (Proy: `76.8` | `58.5%`)\n  • 🔒 **Suceso 4 (Límite):** `RB B.Robinson UNDER 83.5 Yds Tierra` (Proy: `76.8` | `58.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`22.3%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap CLE: -1.5 pts",
+        "linea_2": "Altas / Bajas: 40.5 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "13 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-13T18:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-13",
+      "duelo": "KC @ CIN",
+      "pick_principal": "Ganador: CIN",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "df6a9e981b99",
+      "equipo_a": "KC",
+      "equipo_b": "CIN",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (49.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MÁS DE (Over)` (`50.9%` | Cuota: `1.91`) *(Ap: `49.5`)*\n> **Proyección V11.0:** `51.9` pts (`KC: 25.2` - `CIN: 26.8`)\n> 📈 **Hit Rate Over 49.5 (L5):** `20%` (`KC:` 🔴🔴🔴🔴🔴 | `CIN:` 🟢🟢🔴🔴🔴)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "CIN +2.5",
+        "prob": 59.2
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "CIN",
+        "prob": 54.3
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 49.5 pts",
+        "prob": 50.9
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "KC @ CIN",
+          "equipo": "KC",
+          "jugador": "QB P.Mahomes",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB P.Mahomes OVER 252.5 Yds Pase",
+          "probabilidad": 80.3,
+          "racha_l5": "🔴🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB P.Mahomes Más de 252.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "KC @ CIN",
+          "equipo": "CIN",
+          "jugador": "QB J.Burrow",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Burrow UNDER 2.5 Pases TD",
+          "probabilidad": 71.3,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "QB J.Burrow Menos de 2.5 Pases TD",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "KC @ CIN",
+          "equipo": "KC",
+          "jugador": "WR R.Rice",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR R.Rice OVER 46.5 Yds Rec",
+          "probabilidad": 69.8,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/8",
+          "badge_floor": "🛡️ SÓLIDO 7/8",
+          "pick_amigable": "WR R.Rice Más de 46.5 Yds Rec",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "KC @ CIN",
+          "equipo": "CIN",
+          "jugador": "RB S.Perine",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB S.Perine UNDER 33.5 Yds Tierra",
+          "probabilidad": 64.3,
+          "racha_l5": "🔴🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB S.Perine Menos de 33.5 Yds Tierra",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 KC @ CIN — 🚀 Guion de Tiroteo Aéreo (Shootout en Cadena)",
+          "valor": "📖 **Cadena Causal:** Proyección de alto octanaje (`51.9` pts IA vs línea `49.5` [🦓 Ref Over (Craig Wrolstad)]) $\\rightarrow$ Ambas secundarias ceden terreno y obligan a **CIN** y **KC** a responder golpe por golpe por aire durante los 4 cuartos.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🔥 **Suceso 1 (Ritmo):** `MÁS DE (Over) 49.5 Pts` (`50.9%`)\n  • 🎯 **Suceso 2 (Ataque `CIN`):** `QB J.Burrow UNDER 285.5 Yds Pase` (Proy: `265.2` | `62.3%`)\n  • 🎯 **Suceso 3 (Respuesta `KC`):** `QB P.Mahomes OVER 252.5 Yds Pase` (Proy: `295.5` | `80.3%`)\n  • 🏆 **Suceso 4 (Cierre):** `CIN +2.5` (`59.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`29.3%`** | Cuota Est: `5.50x` | Stake: `1.7%`*",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap CIN: +0.0 pts",
+        "linea_2": "Altas / Bajas: 49.5 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "13 Dic",
+      "hora_partido": "12:00 PM CST",
+      "fecha_hora": "13 Dic • 12:00 PM CST",
+      "commence_utc": "2026-12-13T18:00:00Z"
+    },
+    {
       "deporte": "SOCCER",
       "liga": "La Liga",
       "fecha": "2026-12-13",
@@ -3820,8 +6386,83 @@
       "linea_2": "Altas / Bajas: 40.5 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "ATL @ CLE",
+          "equipo": "CLE",
+          "jugador": "RB S.Sanders",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB S.Sanders OVER 45.5 Yds Tierra",
+          "probabilidad": 73.9,
+          "racha_l5": "",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "1/2",
+          "badge_floor": "",
+          "pick_amigable": "RB S.Sanders Más de 45.5 Yds Tierra",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "ATL @ CLE",
+          "equipo": "CLE",
+          "jugador": "WR H.Fannin",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR H.Fannin OVER 4.5 Recepciones",
+          "probabilidad": 59.6,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR H.Fannin Más de 4.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "ATL @ CLE",
+          "equipo": "ATL",
+          "jugador": "RB B.Robinson",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB B.Robinson UNDER 83.5 Yds Tierra",
+          "probabilidad": 58.5,
+          "racha_l5": "🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/4",
+          "badge_floor": "",
+          "pick_amigable": "RB B.Robinson Menos de 83.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "ATL @ CLE",
+          "equipo": "ATL",
+          "jugador": "WR D.London",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR D.London OVER 5.5 Recepciones",
+          "probabilidad": 51.0,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR D.London Más de 5.5 Recepciones",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #2 ATL @ CLE — 🧱 Guion de Cerrojo y Trincheras (Reloj Lento)",
+          "valor": "📖 **Cadena Causal:** Duelo físico cerrado (`37.2` pts proyectados | Viento `10 mph` [🦓 Ref Under (John Hussey)]) $\\rightarrow$ Series ofensivas largas que consumen el reloj, trincheras dominando la línea de golpeo y límite de jugadas explosivas.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MENOS DE (Under) 37.5 Pts` (`55.6%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `ATL +3.0` (`59.5%`)\n  • 🏃 **Suceso 3 (Desgaste `ATL`):** `RB B.Robinson UNDER 83.5 Yds Tierra` (Proy: `76.8` | `58.5%`)\n  • 🔒 **Suceso 4 (Límite):** `RB B.Robinson UNDER 83.5 Yds Tierra` (Proy: `76.8` | `58.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`22.3%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "12:00 PM CST",
@@ -3843,8 +6484,83 @@
       "linea_2": "Altas / Bajas: 44.0 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "TB @ BAL",
+          "equipo": "BAL",
+          "jugador": "QB J.Brissett",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Brissett OVER 260.5 Yds Pase",
+          "probabilidad": 73.9,
+          "racha_l5": "🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/3",
+          "badge_floor": "",
+          "pick_amigable": "QB J.Brissett Más de 260.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "TB @ BAL",
+          "equipo": "TB",
+          "jugador": "WR E.Egbuka",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR E.Egbuka OVER 3.5 Recepciones",
+          "probabilidad": 67.0,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR E.Egbuka Más de 3.5 Recepciones",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "TB @ BAL",
+          "equipo": "BAL",
+          "jugador": "WR Z.Flowers",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR Z.Flowers OVER 4.5 Recepciones",
+          "probabilidad": 62.5,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "WR Z.Flowers Más de 4.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "TB @ BAL",
+          "equipo": "TB",
+          "jugador": "RB B.Irving",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB B.Irving OVER 85.5 Yds Tierra",
+          "probabilidad": 60.3,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB B.Irving Más de 85.5 Yds Tierra",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #9 TB @ BAL — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **BAL** toma el control del marcador (`59.8%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB D.Henry** (`DvP Tierra #4`) $\\rightarrow$ **TB** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR E.Egbuka** [🦓 Ref Over (Scott Novak)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana BAL (ML)` (`59.8%`)\n  • 🏃 **Suceso 2 (Reloj `BAL`):** `RB D.Henry UNDER 64.5 Yds Tierra` (Proy: `58.9` | `59.9%`)\n  • 🎯 **Suceso 3 (Aire `BAL`):** `QB J.Brissett OVER 260.5 Yds Pase` (Proy: `284.7` | `73.9%`)\n  • 📡 **Suceso 4 (Persecución `TB`):** `WR E.Egbuka OVER 3.5 Recepciones` (Proy: `4.6` | `67.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`27.6%`** | Cuota Est: `5.50x` | Stake: `1.5%`*",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "12:00 PM CST",
@@ -3866,8 +6582,88 @@
       "linea_2": "Altas / Bajas: 45.0 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "NO @ CAR",
+          "equipo": "CAR",
+          "jugador": "QB B.Young",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB B.Young OVER 233.5 Yds Pase",
+          "probabilidad": 83.4,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB B.Young Más de 233.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NO @ CAR",
+          "equipo": "NO",
+          "jugador": "WR C.Olave",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR C.Olave OVER 4.5 Recepciones",
+          "probabilidad": 71.2,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/8",
+          "badge_floor": "",
+          "pick_amigable": "WR C.Olave Más de 4.5 Recepciones",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NO @ CAR",
+          "equipo": "NO",
+          "jugador": "RB T.Etienne",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB T.Etienne OVER 53.5 Yds Tierra",
+          "probabilidad": 68.2,
+          "racha_l5": "🟢🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/7",
+          "badge_floor": "",
+          "pick_amigable": "RB T.Etienne Más de 53.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NO @ CAR",
+          "equipo": "CAR",
+          "jugador": "WR T.McMillan",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR T.McMillan OVER 4.5 Recepciones",
+          "probabilidad": 65.3,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR T.McMillan Más de 4.5 Recepciones",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #8 NO @ CAR — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **CAR** toma el control del marcador (`66.5%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB C.Hubbard** (`DvP Tierra #25`) $\\rightarrow$ **NO** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR C.Olave** [🦓 Ref Under (Land Clark)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana CAR (ML)` (`66.5%`)\n  • 🏃 **Suceso 2 (Reloj `CAR`):** `RB C.Hubbard OVER 93.5 Yds Tierra` (Proy: `111.4` | `71.8%`)\n  • 🎯 **Suceso 3 (Aire `CAR`):** `QB B.Young OVER 233.5 Yds Pase` (Proy: `273.3` | `83.4%`)\n  • 📡 **Suceso 4 (Persecución `NO`):** `WR C.Olave OVER 4.5 Recepciones` (Proy: `6.0` | `71.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`39.1%`** | Cuota Est: `5.50x` | Stake: `3.2%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [NO @ CAR]** `Gana CAR + RB C.Hubbard OVER 93.5 Yds Tierra (CAR) + WR C.Olave OVER 4.5 Recepciones (NO)`\n   └ 🎯 **Prob. SGP Correlacionada:** `39.1%` | **Stake Sugerido:** `3.2%`\n**2. [TEN @ DET]** `Gana DET + RB DET OVER 49.5 Yds Tierra (DET) + QB C.Ward OVER 212.5 Yds Pase (TEN)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.6%` | **Stake Sugerido:** `3.1%`\n**3. [CHI @ MIA]** `Gana CHI + RB D.Swift OVER 45.5 Yds Tierra (CHI) + WR C.Douglas OVER 49.5 Yds Rec (MIA)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.1%` | **Stake Sugerido:** `2.7%`",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "12:00 PM CST",
@@ -3889,8 +6685,88 @@
       "linea_2": "Altas / Bajas: 44.0 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "CHI @ MIA",
+          "equipo": "MIA",
+          "jugador": "WR C.Douglas",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR C.Douglas OVER 49.5 Yds Rec",
+          "probabilidad": 61.3,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/8",
+          "badge_floor": "",
+          "pick_amigable": "WR C.Douglas Más de 49.5 Yds Rec",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "CHI @ MIA",
+          "equipo": "CHI",
+          "jugador": "WR R.Odunze",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR R.Odunze OVER 3.5 Recepciones",
+          "probabilidad": 60.5,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "WR R.Odunze Más de 3.5 Recepciones",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "CHI @ MIA",
+          "equipo": "CHI",
+          "jugador": "QB C.Williams",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB C.Williams OVER 1.5 Pases TD",
+          "probabilidad": 57.8,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB C.Williams Más de 1.5 Pases TD",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "CHI @ MIA",
+          "equipo": "MIA",
+          "jugador": "RB O.Gordon",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB O.Gordon OVER 55.5 Yds Tierra",
+          "probabilidad": 55.4,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "RB O.Gordon Más de 55.5 Yds Tierra",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #4 CHI @ MIA — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **CHI** toma el control del marcador (`67.5%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB D.Swift** (`DvP Tierra #16`) $\\rightarrow$ **MIA** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR C.Douglas** [🦓 Ref Over (Clete Blakeman)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana CHI (ML)` (`67.5%`)\n  • 🏃 **Suceso 2 (Reloj `CHI`):** `RB D.Swift OVER 45.5 Yds Tierra` (Proy: `57.2` | `75.8%`)\n  • 🎯 **Suceso 3 (Aire `CHI`):** `WR R.Odunze OVER 3.5 Recepciones` (Proy: `4.2` | `60.5%`)\n  • 📡 **Suceso 4 (Persecución `MIA`):** `WR C.Douglas OVER 49.5 Yds Rec` (Proy: `54.8` | `61.3%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`36.1%`** | Cuota Est: `5.50x` | Stake: `2.7%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [NO @ CAR]** `Gana CAR + RB C.Hubbard OVER 93.5 Yds Tierra (CAR) + WR C.Olave OVER 4.5 Recepciones (NO)`\n   └ 🎯 **Prob. SGP Correlacionada:** `39.1%` | **Stake Sugerido:** `3.2%`\n**2. [TEN @ DET]** `Gana DET + RB DET OVER 49.5 Yds Tierra (DET) + QB C.Ward OVER 212.5 Yds Pase (TEN)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.6%` | **Stake Sugerido:** `3.1%`\n**3. [CHI @ MIA]** `Gana CHI + RB D.Swift OVER 45.5 Yds Tierra (CHI) + WR C.Douglas OVER 49.5 Yds Rec (MIA)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.1%` | **Stake Sugerido:** `2.7%`",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "12:00 PM CST",
@@ -3912,8 +6788,83 @@
       "linea_2": "Altas / Bajas: 49.5 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "KC @ CIN",
+          "equipo": "KC",
+          "jugador": "QB P.Mahomes",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB P.Mahomes OVER 252.5 Yds Pase",
+          "probabilidad": 80.3,
+          "racha_l5": "🔴🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB P.Mahomes Más de 252.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "KC @ CIN",
+          "equipo": "CIN",
+          "jugador": "QB J.Burrow",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Burrow UNDER 2.5 Pases TD",
+          "probabilidad": 71.3,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "QB J.Burrow Menos de 2.5 Pases TD",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "KC @ CIN",
+          "equipo": "KC",
+          "jugador": "WR R.Rice",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR R.Rice OVER 46.5 Yds Rec",
+          "probabilidad": 69.8,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/8",
+          "badge_floor": "🛡️ SÓLIDO 7/8",
+          "pick_amigable": "WR R.Rice Más de 46.5 Yds Rec",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "KC @ CIN",
+          "equipo": "CIN",
+          "jugador": "RB S.Perine",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB S.Perine UNDER 33.5 Yds Tierra",
+          "probabilidad": 64.3,
+          "racha_l5": "🔴🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB S.Perine Menos de 33.5 Yds Tierra",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 KC @ CIN — 🚀 Guion de Tiroteo Aéreo (Shootout en Cadena)",
+          "valor": "📖 **Cadena Causal:** Proyección de alto octanaje (`51.9` pts IA vs línea `49.5` [🦓 Ref Over (Craig Wrolstad)]) $\\rightarrow$ Ambas secundarias ceden terreno y obligan a **CIN** y **KC** a responder golpe por golpe por aire durante los 4 cuartos.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🔥 **Suceso 1 (Ritmo):** `MÁS DE (Over) 49.5 Pts` (`50.9%`)\n  • 🎯 **Suceso 2 (Ataque `CIN`):** `QB J.Burrow UNDER 285.5 Yds Pase` (Proy: `265.2` | `62.3%`)\n  • 🎯 **Suceso 3 (Respuesta `KC`):** `QB P.Mahomes OVER 252.5 Yds Pase` (Proy: `295.5` | `80.3%`)\n  • 🏆 **Suceso 4 (Cierre):** `CIN +2.5` (`59.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`29.3%`** | Cuota Est: `5.50x` | Stake: `1.7%`*",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "12:00 PM CST",
@@ -3935,8 +6886,83 @@
       "linea_2": "Altas / Bajas: 42.0 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "DEN @ NYJ",
+          "equipo": "DEN",
+          "jugador": "RB J.Coleman",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB J.Coleman OVER 59.5 Yds Tierra",
+          "probabilidad": 70.7,
+          "racha_l5": "🔴🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/7",
+          "badge_floor": "",
+          "pick_amigable": "RB J.Coleman Más de 59.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "DEN @ NYJ",
+          "equipo": "NYJ",
+          "jugador": "QB G.Smith",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB G.Smith OVER 178.5 Yds Pase",
+          "probabilidad": 65.2,
+          "racha_l5": "🟢🔴🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB G.Smith Más de 178.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "DEN @ NYJ",
+          "equipo": "DEN",
+          "jugador": "QB B.Nix",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB B.Nix UNDER 1.5 Pases TD",
+          "probabilidad": 62.0,
+          "racha_l5": "🔴🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB B.Nix Menos de 1.5 Pases TD",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "DEN @ NYJ",
+          "equipo": "NYJ",
+          "jugador": "RB B.Allen",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB B.Allen OVER 49.5 Yds Tierra",
+          "probabilidad": 60.8,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "RB B.Allen Más de 49.5 Yds Tierra",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #5 DEN @ NYJ — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **NYJ** toma el control del marcador (`56.1%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB B.Allen** (`DvP Tierra #20`) $\\rightarrow$ **DEN** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB B.Nix**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana NYJ (ML)` (`56.1%`)\n  • 🏃 **Suceso 2 (Reloj `NYJ`):** `RB B.Allen OVER 49.5 Yds Tierra` (Proy: `56.7` | `60.8%`)\n  • 🎯 **Suceso 3 (Aire `NYJ`):** `QB G.Smith OVER 178.5 Yds Pase` (Proy: `196.0` | `65.2%`)\n  • 📡 **Suceso 4 (Persecución `DEN`):** `QB B.Nix OVER 191.5 Yds Pase` (Proy: `200.6` | `58.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`22.8%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "12:00 PM CST",
@@ -3958,8 +6984,88 @@
       "linea_2": "Altas / Bajas: 55.0 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "TEN @ DET",
+          "equipo": "DET",
+          "jugador": "QB J.Goff",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Goff OVER 254.5 Yds Pase",
+          "probabilidad": 88.5,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🔒 TRUE FLOOR 6/8",
+          "pick_amigable": "QB J.Goff Más de 254.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "TEN @ DET",
+          "equipo": "TEN",
+          "jugador": "WR C.Tate",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR C.Tate OVER 4.5 Recepciones",
+          "probabilidad": 74.8,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🔒 TRUE FLOOR 6/8",
+          "pick_amigable": "WR C.Tate Más de 4.5 Recepciones",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "TEN @ DET",
+          "equipo": "TEN",
+          "jugador": "QB C.Ward",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB C.Ward OVER 212.5 Yds Pase",
+          "probabilidad": 88.5,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB C.Ward Más de 212.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "TEN @ DET",
+          "equipo": "DET",
+          "jugador": "WR A.St. Brown",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR A.St. Brown OVER 5.5 Recepciones",
+          "probabilidad": 66.5,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "WR A.St. Brown Más de 5.5 Recepciones",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #3 TEN @ DET — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **DET** toma el control del marcador (`60.7%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB DET** (`DvP Tierra #21`) $\\rightarrow$ **TEN** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB C.Ward** [🦓 Ref Under (Shawn Smith)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana DET (ML)` (`60.7%`)\n  • 🏃 **Suceso 2 (Reloj `DET`):** `RB DET OVER 49.5 Yds Tierra` (Proy: `58.0` | `62.5%`)\n  • 🎯 **Suceso 3 (Aire `DET`):** `QB J.Goff OVER 254.5 Yds Pase` (Proy: `322.5` | `88.5%`)\n  • 📡 **Suceso 4 (Persecución `TEN`):** `QB C.Ward OVER 212.5 Yds Pase` (Proy: `294.6` | `88.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`38.6%`** | Cuota Est: `5.50x` | Stake: `3.1%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [NO @ CAR]** `Gana CAR + RB C.Hubbard OVER 93.5 Yds Tierra (CAR) + WR C.Olave OVER 4.5 Recepciones (NO)`\n   └ 🎯 **Prob. SGP Correlacionada:** `39.1%` | **Stake Sugerido:** `3.2%`\n**2. [TEN @ DET]** `Gana DET + RB DET OVER 49.5 Yds Tierra (DET) + QB C.Ward OVER 212.5 Yds Pase (TEN)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.6%` | **Stake Sugerido:** `3.1%`\n**3. [CHI @ MIA]** `Gana CHI + RB D.Swift OVER 45.5 Yds Tierra (CHI) + WR C.Douglas OVER 49.5 Yds Rec (MIA)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.1%` | **Stake Sugerido:** `2.7%`",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "12:00 PM CST",
@@ -3981,8 +7087,83 @@
       "linea_2": "Altas / Bajas: 45.5 pts",
       "casino": "LowVig.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ WAS",
+          "equipo": "WAS",
+          "jugador": "WR S.Diggs",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR S.Diggs OVER 46.5 Yds Rec",
+          "probabilidad": 84.4,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "WR S.Diggs Más de 46.5 Yds Rec",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ WAS",
+          "equipo": "HOU",
+          "jugador": "QB C.Stroud",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB C.Stroud OVER 230.5 Yds Pase",
+          "probabilidad": 84.2,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB C.Stroud Más de 230.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ WAS",
+          "equipo": "HOU",
+          "jugador": "WR N.Collins",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR N.Collins OVER 59.5 Yds Rec",
+          "probabilidad": 72.4,
+          "racha_l5": "🔴🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "WR N.Collins Más de 59.5 Yds Rec",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ WAS",
+          "equipo": "WAS",
+          "jugador": "QB J.Daniels",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Daniels OVER 168.5 Yds Pase",
+          "probabilidad": 70.2,
+          "racha_l5": "🟢🟢🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "QB J.Daniels Más de 168.5 Yds Pase",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #7 HOU @ WAS — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **HOU** toma el control del marcador (`54.1%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB D.Montgomery** (`DvP Tierra #10`) $\\rightarrow$ **WAS** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR S.Diggs** [🦓 Ref Under (Alex Kemp)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana HOU (ML)` (`54.1%`)\n  • 🏃 **Suceso 2 (Reloj `HOU`):** `RB D.Montgomery OVER 34.5 Yds Tierra` (Proy: `36.6` | `53.6%`)\n  • 🎯 **Suceso 3 (Aire `HOU`):** `QB C.Stroud OVER 230.5 Yds Pase` (Proy: `285.0` | `84.2%`)\n  • 📡 **Suceso 4 (Persecución `WAS`):** `WR S.Diggs OVER 46.5 Yds Rec` (Proy: `64.0` | `84.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.1%`** | Cuota Est: `5.50x` | Stake: `1.6%`*",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "12:00 PM CST",
@@ -4004,8 +7185,83 @@
       "linea_2": "Altas / Bajas: 42.5 pts",
       "casino": "LowVig.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "IND @ PHI",
+          "equipo": "PHI",
+          "jugador": "WR D.Smith",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR D.Smith OVER 5.5 Recepciones",
+          "probabilidad": 68.6,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/7",
+          "badge_floor": "",
+          "pick_amigable": "WR D.Smith Más de 5.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "IND @ PHI",
+          "equipo": "IND",
+          "jugador": "RB J.Taylor",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB J.Taylor OVER 64.5 Yds Tierra",
+          "probabilidad": 68.2,
+          "racha_l5": "🔴🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/8",
+          "badge_floor": "",
+          "pick_amigable": "RB J.Taylor Más de 64.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "IND @ PHI",
+          "equipo": "PHI",
+          "jugador": "RB S.Barkley",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB S.Barkley OVER 44.5 Yds Tierra",
+          "probabilidad": 67.0,
+          "racha_l5": "🔴🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/8",
+          "badge_floor": "",
+          "pick_amigable": "RB S.Barkley Más de 44.5 Yds Tierra",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "IND @ PHI",
+          "equipo": "IND",
+          "jugador": "WR T.Warren",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR T.Warren OVER 29.5 Yds Rec",
+          "probabilidad": 65.1,
+          "racha_l5": "🔴🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR T.Warren Más de 29.5 Yds Rec",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #6 IND @ PHI — 🧱 Guion de Cerrojo y Trincheras (Reloj Lento)",
+          "valor": "📖 **Cadena Causal:** Duelo físico cerrado (`39.3` pts proyectados | Viento `10 mph` [🦓 Ref Under (Brad Rogers)]) $\\rightarrow$ Series ofensivas largas que consumen el reloj, trincheras dominando la línea de golpeo y límite de jugadas explosivas.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MENOS DE (Under) 41.5 Pts` (`59.3%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `IND +3.0` (`52.5%`)\n  • 🏃 **Suceso 3 (Desgaste `PHI`):** `RB S.Barkley OVER 44.5 Yds Tierra` (Proy: `55.4` | `67.0%`)\n  • 🔒 **Suceso 4 (Límite):** `WR T.Warren OVER 29.5 Yds Rec` (Proy: `37.0` | `65.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`23.3%`** | Cuota Est: `5.50x` | Stake: `0.9%`*",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "12:00 PM CST",
@@ -4027,8 +7283,83 @@
       "linea_2": "Altas / Bajas: 43.0 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "LAC @ LV",
+          "equipo": "LAC",
+          "jugador": "QB J.Herbert",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Herbert OVER 168.5 Yds Pase",
+          "probabilidad": 76.8,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB J.Herbert Más de 168.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "LAC @ LV",
+          "equipo": "LAC",
+          "jugador": "RB O.Hampton",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB O.Hampton OVER 66.5 Yds Tierra",
+          "probabilidad": 75.3,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "RB O.Hampton Más de 66.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "LAC @ LV",
+          "equipo": "LV",
+          "jugador": "WR A.Jeanty",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR A.Jeanty OVER 43.5 Yds Rec",
+          "probabilidad": 62.1,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "WR A.Jeanty Más de 43.5 Yds Rec",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "LAC @ LV",
+          "equipo": "LV",
+          "jugador": "WR T.Tucker",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR T.Tucker OVER 36.5 Yds Rec",
+          "probabilidad": 59.6,
+          "racha_l5": "🔴🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR T.Tucker Más de 36.5 Yds Rec",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #10 LAC @ LV — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **LV** toma el control del marcador (`60.9%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB A.Jeanty** (`DvP Tierra #19`) $\\rightarrow$ **LAC** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB J.Herbert**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana LV (ML)` (`60.9%`)\n  • 🏃 **Suceso 2 (Reloj `LV`):** `RB A.Jeanty OVER 36.5 Yds Tierra` (Proy: `42.3` | `62.0%`)\n  • 🎯 **Suceso 3 (Aire `LV`):** `WR A.Jeanty OVER 43.5 Yds Rec` (Proy: `50.2` | `62.1%`)\n  • 📡 **Suceso 4 (Persecución `LAC`):** `QB J.Herbert OVER 168.5 Yds Pase` (Proy: `198.1` | `76.8%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`33.3%`** | Cuota Est: `5.50x` | Stake: `2.3%`*",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "3:05 PM CST",
@@ -4050,8 +7381,83 @@
       "linea_2": "Altas / Bajas: 47.0 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "LA @ SF",
+          "equipo": "SF",
+          "jugador": "WR C.McCaffrey",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR C.McCaffrey UNDER 4.5 Recepciones",
+          "probabilidad": 67.2,
+          "racha_l5": "🟢🟢🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/8",
+          "badge_floor": "",
+          "pick_amigable": "WR C.McCaffrey Menos de 4.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "LA @ SF",
+          "equipo": "LA",
+          "jugador": "QB M.Stafford",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB M.Stafford OVER 186.5 Yds Pase",
+          "probabilidad": 65.4,
+          "racha_l5": "🔴🟢🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB M.Stafford Más de 186.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "LA @ SF",
+          "equipo": "LA",
+          "jugador": "RB B.Corum",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB B.Corum UNDER 93.5 Yds Tierra",
+          "probabilidad": 63.0,
+          "racha_l5": "🟢🟢🔴🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB B.Corum Menos de 93.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "LA @ SF",
+          "equipo": "SF",
+          "jugador": "RB C.McCaffrey",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB C.McCaffrey UNDER 61.5 Yds Tierra",
+          "probabilidad": 63.0,
+          "racha_l5": "🔴🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "RB C.McCaffrey Menos de 61.5 Yds Tierra",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #11 LA @ SF — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **SF** toma el control del marcador (`62.9%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB C.McCaffrey** (`DvP Tierra #5`) $\\rightarrow$ **LA** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB M.Stafford**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana SF (ML)` (`62.9%`)\n  • 🏃 **Suceso 2 (Reloj `SF`):** `RB C.McCaffrey UNDER 61.5 Yds Tierra` (Proy: `56.0` | `63.0%`)\n  • 🎯 **Suceso 3 (Aire `SF`):** `QB B.Purdy OVER 255.5 Yds Pase` (Proy: `267.5` | `60.1%`)\n  • 📡 **Suceso 4 (Persecución `LA`):** `QB M.Stafford OVER 186.5 Yds Pase` (Proy: `208.5` | `65.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`29.8%`** | Cuota Est: `5.50x` | Stake: `1.8%`*",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "3:25 PM CST",
@@ -4073,8 +7479,83 @@
       "linea_2": "Altas / Bajas: 41.0 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ SEA",
+          "equipo": "SEA",
+          "jugador": "RB Z.Charbonnet",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB Z.Charbonnet OVER 71.5 Yds Tierra",
+          "probabilidad": 78.0,
+          "racha_l5": "🔴🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/5",
+          "badge_floor": "",
+          "pick_amigable": "RB Z.Charbonnet Más de 71.5 Yds Tierra",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ SEA",
+          "equipo": "NYG",
+          "jugador": "RB C.Skattebo",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB C.Skattebo UNDER 67.5 Yds Tierra",
+          "probabilidad": 71.0,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "RB C.Skattebo Menos de 67.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ SEA",
+          "equipo": "SEA",
+          "jugador": "WR J.Smith-Njigba",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR J.Smith-Njigba UNDER 6.5 Recepciones",
+          "probabilidad": 62.5,
+          "racha_l5": "🟢🔴🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "WR J.Smith-Njigba Menos de 6.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ SEA",
+          "equipo": "NYG",
+          "jugador": "QB J.McCarthy",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.McCarthy OVER 213.5 Yds Pase",
+          "probabilidad": 57.8,
+          "racha_l5": "🔴🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "🛡️ SÓLIDO 5/7",
+          "pick_amigable": "QB J.McCarthy Más de 213.5 Yds Pase",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #12 NYG @ SEA — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **SEA** toma el control del marcador (`59.2%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB Z.Charbonnet** (`DvP Tierra #22`) $\\rightarrow$ **NYG** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB J.McCarthy**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana SEA (ML)` (`59.2%`)\n  • 🏃 **Suceso 2 (Reloj `SEA`):** `RB Z.Charbonnet OVER 71.5 Yds Tierra` (Proy: `89.5` | `78.0%`)\n  • 🎯 **Suceso 3 (Aire `SEA`):** `QB S.Darnold UNDER 196.5 Yds Pase` (Proy: `180.1` | `62.1%`)\n  • 📡 **Suceso 4 (Persecución `NYG`):** `QB J.McCarthy OVER 213.5 Yds Pase` (Proy: `222.4` | `57.8%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`30.7%`** | Cuota Est: `5.50x` | Stake: `2.0%`*",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "3:25 PM CST",
@@ -4096,8 +7577,83 @@
       "linea_2": "Altas / Bajas: 46.0 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "BUF @ GB",
+          "equipo": "GB",
+          "jugador": "QB J.Love",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Love OVER 254.5 Yds Pase",
+          "probabilidad": 73.9,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🔒 TRUE FLOOR 6/8",
+          "pick_amigable": "QB J.Love Más de 254.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "BUF @ GB",
+          "equipo": "BUF",
+          "jugador": "RB J.Cook",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB J.Cook OVER 92.5 Yds Tierra",
+          "probabilidad": 81.1,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB J.Cook Más de 92.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "BUF @ GB",
+          "equipo": "GB",
+          "jugador": "WR M.Golden",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR M.Golden OVER 4.5 Recepciones",
+          "probabilidad": 64.5,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/8",
+          "badge_floor": "🛡️ SÓLIDO 7/8",
+          "pick_amigable": "WR M.Golden Más de 4.5 Recepciones",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "BUF @ GB",
+          "equipo": "BUF",
+          "jugador": "QB J.Allen",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Allen UNDER 209.5 Yds Pase",
+          "probabilidad": 60.3,
+          "racha_l5": "🔴🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/8",
+          "badge_floor": "",
+          "pick_amigable": "QB J.Allen Menos de 209.5 Yds Pase",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #13 BUF @ GB — 🚀 Guion de Tiroteo Aéreo (Shootout en Cadena)",
+          "valor": "📖 **Cadena Causal:** Proyección de alto octanaje (`48.5` pts IA vs línea `51.5`) $\\rightarrow$ Ambas secundarias ceden terreno y obligan a **BUF** y **GB** a responder golpe por golpe por aire durante los 4 cuartos.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🔥 **Suceso 1 (Ritmo):** `MENOS DE (Under) 51.5 Pts` (`59.8%`)\n  • 🎯 **Suceso 2 (Ataque `BUF`):** `QB J.Allen UNDER 209.5 Yds Pase` (Proy: `196.4` | `60.3%`)\n  • 🎯 **Suceso 3 (Respuesta `GB`):** `QB J.Love OVER 254.5 Yds Pase` (Proy: `285.3` | `73.9%`)\n  • 🏆 **Suceso 4 (Cierre):** `GB +2.5` (`51.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`30.7%`** | Cuota Est: `5.50x` | Stake: `1.9%`*",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "13 Dic",
       "hora_partido": "7:20 PM CST",
