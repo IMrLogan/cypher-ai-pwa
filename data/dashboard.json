@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-14 01:12 CST",
+  "updated_at": "2026-12-14 04:42 CST",
   "fecha_operativa": "2026-12-14",
   "kpis": {
-    "ganados": 632,
+    "ganados": 633,
     "perdidos": 477,
-    "total_auditados": 1109,
+    "total_auditados": 1110,
     "win_rate": 57.0,
-    "unidades_netas": -142.6,
-    "roi_global": -12.9,
+    "unidades_netas": -141.88,
+    "roi_global": -12.8,
     "picks_hoy": 0,
     "aperturas_activas": 21,
-    "props_true_floor_hoy": 0,
+    "props_true_floor_hoy": 1,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
-    "props_true_floor_soccer_hoy": 0,
+    "props_true_floor_soccer_hoy": 1,
     "props_nba_hit_rate": 53.7,
     "props_true_floor_hit_rate": 63.6,
     "props_nfl_hit_rate": 57.1,
     "props_nfl_true_floor_hit_rate": 100.0,
-    "props_soccer_hit_rate": 42.1,
-    "props_soccer_true_floor_hit_rate": 71.0
+    "props_soccer_hit_rate": 43.8,
+    "props_soccer_true_floor_hit_rate": 71.1
   },
   "props_calibracion_nba": {
     "auditados": 244,
@@ -90,28 +90,28 @@
     }
   },
   "props_calibracion_soccer": {
-    "auditados": 197,
-    "ganados": 83,
-    "perdidos": 114,
-    "push": 11,
-    "hit_rate_pct": 42.1,
-    "unidades": -77.59,
-    "roi_pct": -39.4,
+    "auditados": 242,
+    "ganados": 106,
+    "perdidos": 136,
+    "push": 14,
+    "hit_rate_pct": 43.8,
+    "unidades": -85.33,
+    "roi_pct": -35.3,
     "true_floor": {
-      "auditados": 31,
-      "ganados": 22,
-      "perdidos": 9,
-      "hit_rate_pct": 71.0,
-      "unidades": -3.81,
+      "auditados": 38,
+      "ganados": 27,
+      "perdidos": 11,
+      "hit_rate_pct": 71.1,
+      "unidades": -4.67,
       "roi_pct": -12.3
     },
     "mercados": {
       "sot_05": {
         "label": "🎯 Tiros al Arco 0.5+",
-        "ganados": 73,
-        "total": 136,
-        "pct": 53.7,
-        "unidades": -39.5
+        "ganados": 90,
+        "total": 167,
+        "pct": 53.9,
+        "unidades": -47.59
       },
       "sot_15": {
         "label": "🎯 Tiros al Arco 1.5+",
@@ -122,34 +122,34 @@
       },
       "goal_or_assist": {
         "label": "🤝 Anota o Asiste",
-        "ganados": 6,
-        "total": 22,
-        "pct": 27.3,
-        "unidades": -10.17
+        "ganados": 8,
+        "total": 28,
+        "pct": 28.6,
+        "unidades": -11.82
       },
       "anytime_goal": {
         "label": "⚽ Anota Gol",
-        "ganados": 4,
-        "total": 39,
-        "pct": 10.3,
-        "unidades": -27.92
+        "ganados": 8,
+        "total": 47,
+        "pct": 17.0,
+        "unidades": -25.92
       }
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 16,
-        "total": 33,
-        "pct": 48.5
+        "ganados": 19,
+        "total": 41,
+        "pct": 46.3
       },
       "75-79%": {
-        "ganados": 17,
-        "total": 21,
-        "pct": 81.0
+        "ganados": 19,
+        "total": 24,
+        "pct": 79.2
       },
       "80%+": {
-        "ganados": 13,
-        "total": 23,
-        "pct": 56.5
+        "ganados": 16,
+        "total": 26,
+        "pct": 61.5
       }
     }
   },
@@ -245,12 +245,12 @@
       "roi": 25.3
     },
     "SOCCER": {
-      "ganados": 223,
+      "ganados": 224,
       "perdidos": 168,
-      "total": 391,
-      "win_rate": 57.0,
-      "unidades": -99.91,
-      "roi": -25.6
+      "total": 392,
+      "win_rate": 57.1,
+      "unidades": -99.19,
+      "roi": -25.3
     },
     "TENNIS": {
       "ganados": 1,
@@ -271,130 +271,431 @@
   },
   "curva_banca": [
     {
-      "fecha": "2026-11-13",
-      "unidades": -1.85
-    },
-    {
       "fecha": "2026-11-14",
-      "unidades": -55.12
+      "unidades": -53.27
     },
     {
       "fecha": "2026-11-15",
-      "unidades": -79.44
+      "unidades": -77.59
     },
     {
       "fecha": "2026-11-16",
-      "unidades": -79.78
+      "unidades": -77.93
     },
     {
       "fecha": "2026-11-17",
-      "unidades": -89.86
+      "unidades": -88.01
     },
     {
       "fecha": "2026-11-18",
-      "unidades": -96.15
+      "unidades": -94.3
     },
     {
       "fecha": "2026-11-19",
-      "unidades": -97.37
+      "unidades": -95.52
     },
     {
       "fecha": "2026-11-20",
-      "unidades": -97.12
+      "unidades": -95.27
     },
     {
       "fecha": "2026-11-21",
-      "unidades": -101.06
+      "unidades": -99.21
     },
     {
       "fecha": "2026-11-22",
-      "unidades": -103.74
+      "unidades": -101.89
     },
     {
       "fecha": "2026-11-23",
-      "unidades": -106.75
+      "unidades": -104.9
     },
     {
       "fecha": "2026-11-24",
-      "unidades": -109.35
+      "unidades": -107.5
     },
     {
       "fecha": "2026-11-25",
-      "unidades": -106.83
+      "unidades": -104.98
     },
     {
       "fecha": "2026-11-26",
-      "unidades": -106.28
+      "unidades": -104.43
     },
     {
       "fecha": "2026-11-27",
-      "unidades": -103.33
+      "unidades": -101.48
     },
     {
       "fecha": "2026-11-28",
-      "unidades": -101.41
+      "unidades": -99.56
     },
     {
       "fecha": "2026-11-29",
-      "unidades": -101.01
+      "unidades": -99.16
     },
     {
       "fecha": "2026-11-30",
-      "unidades": -99.64
+      "unidades": -97.79
     },
     {
       "fecha": "2026-12-01",
-      "unidades": -104.37
+      "unidades": -102.52
     },
     {
       "fecha": "2026-12-02",
-      "unidades": -107.12
+      "unidades": -105.27
     },
     {
       "fecha": "2026-12-03",
-      "unidades": -107.59
+      "unidades": -105.74
     },
     {
       "fecha": "2026-12-04",
-      "unidades": -106.2
+      "unidades": -104.35
     },
     {
       "fecha": "2026-12-05",
-      "unidades": -106.69
+      "unidades": -104.84
     },
     {
       "fecha": "2026-12-06",
-      "unidades": -106.21
+      "unidades": -104.36
     },
     {
       "fecha": "2026-12-07",
-      "unidades": -107.1
+      "unidades": -105.25
     },
     {
       "fecha": "2026-12-08",
-      "unidades": -116.57
+      "unidades": -114.72
     },
     {
       "fecha": "2026-12-09",
-      "unidades": -115.11
+      "unidades": -113.26
     },
     {
       "fecha": "2026-12-10",
-      "unidades": -113.87
+      "unidades": -112.02
     },
     {
       "fecha": "2026-12-11",
-      "unidades": -120.17
+      "unidades": -118.32
     },
     {
       "fecha": "2026-12-12",
-      "unidades": -125.53
+      "unidades": -123.68
+    },
+    {
+      "fecha": "2026-12-13",
+      "unidades": -122.96
     }
   ],
-  "diamantes": [],
-  "props": [],
-  "props_resumenes": [],
-  "guiones": [],
+  "diamantes": [
+    {
+      "deporte": "SOCCER",
+      "titulo": "🛡️ CYPHER AI SOCCER: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-14)",
+      "descripcion": "El **Filtro Maestro de Francotirador V11.1** bloqueó el Boleto Diamante de hoy: ningún partido combinó **cuota >= `1.55`, `+EV` real, piernas frescas y sin RLM en contra**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay Principal hoy. Revisa los **Player Props (Tiros al Arco / G+A / Gol)** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radar Informativo (Solo Referencia Estadística)",
+          "valor": "• **Mejor Ambos Anotan:** `Atalanta vs Genoa` ➡️ **SÍ** (`55.7%`)\n• **Mejor Línea de Goles:** `Atalanta vs Genoa` ➡️ **Más de 1.5 Goles** (`74.6%`)"
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "deporte": "SOCCER",
+      "partido": "Juventus vs Monza",
+      "equipo": "Monza",
+      "jugador": "Gustavo Varela",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/384482.png",
+      "pick": "Gustavo Varela OVER 0.5 Tiros al Arco",
+      "probabilidad": 77.6,
+      "racha_l5": "12G/1A/20SOT",
+      "es_true_floor": true,
+      "cuota_real": 1.22,
+      "badge_floor": "🔒 TRUE FLOOR",
+      "pick_amigable": "Gustavo Varela Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.5
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Atalanta vs Genoa",
+      "equipo": "Genoa",
+      "jugador": "Genoa",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Genoa OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Genoa Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Hull City vs Tottenham",
+      "equipo": "Hull City",
+      "jugador": "Hull City",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Hull City OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Hull City Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Hull City vs Tottenham",
+      "equipo": "Tottenham",
+      "jugador": "Tottenham",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Tottenham OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Tottenham Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Juventus vs Monza",
+      "equipo": "Juventus",
+      "jugador": "Edon Zhegrova",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/260300.png",
+      "pick": "Edon Zhegrova OVER 0.5 Tiros al Arco",
+      "probabilidad": 83.6,
+      "racha_l5": "2G/3A/10SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.22,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Edon Zhegrova Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.81
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Hull City vs Tottenham",
+      "equipo": "Tottenham",
+      "jugador": "Tottenham",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Tottenham OVER 2.5 Remates a Puerta",
+      "probabilidad": 82.7,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Tottenham Más de 2.5 Remates a Puerta"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Atalanta vs Genoa",
+      "equipo": "Atalanta",
+      "jugador": "Nikola Krstovic",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/258158.png",
+      "pick": "Nikola Krstovic OVER 0.5 Tiros al Arco",
+      "probabilidad": 77.4,
+      "racha_l5": "9G/2A/21SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.22,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Nikola Krstovic Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.49
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Espanyol vs Celta Vigo",
+      "equipo": "Celta Vigo",
+      "jugador": "Pablo Durán",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/138448.png",
+      "pick": "Pablo Durán OVER 0.5 Tiros al Arco",
+      "probabilidad": 68.1,
+      "racha_l5": "3G/0A/14SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.38,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Pablo Durán Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.14
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Espanyol vs Celta Vigo",
+      "equipo": "Espanyol",
+      "jugador": "Roberto Fernández",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/318773.png",
+      "pick": "Roberto Fernández OVER 0.5 Tiros al Arco",
+      "probabilidad": 62.5,
+      "racha_l5": "8G/0A/15SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.5,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Roberto Fernández Más de 0.5 Tiros al Arco",
+      "proyeccion": 0.98
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Espanyol vs Celta Vigo",
+      "equipo": "Celta Vigo",
+      "jugador": "Hugo González",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/324811.png",
+      "pick": "Hugo González OVER 0.5 Tiros al Arco",
+      "probabilidad": 62.4,
+      "racha_l5": "1G/2A/7SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.51,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Hugo González Más de 0.5 Tiros al Arco",
+      "proyeccion": 0.98
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Juventus vs Monza",
+      "equipo": "Juventus",
+      "jugador": "Edon Zhegrova",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/260300.png",
+      "pick": "Edon Zhegrova OVER 1.5 Tiros al Arco",
+      "probabilidad": 54.0,
+      "racha_l5": "2G/3A/10SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.74,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Edon Zhegrova Más de 1.5 Tiros al Arco",
+      "proyeccion": 1.81
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Atalanta vs Genoa",
+      "equipo": "Atalanta",
+      "jugador": "Nikola Krstovic",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/258158.png",
+      "pick": "Nikola Krstovic Anota o Asiste",
+      "probabilidad": 52.4,
+      "racha_l5": "9G/2A/21SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.67,
+      "badge_floor": "🔥 G+A",
+      "pick_amigable": "Nikola Krstovic Anota o Asiste",
+      "proyeccion": 0.7
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Juventus vs Monza",
+      "equipo": "Monza",
+      "jugador": "Gustavo Varela",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/384482.png",
+      "pick": "Gustavo Varela Anota en Cualquier Momento",
+      "probabilidad": 45.5,
+      "racha_l5": "12G/1A/20SOT",
+      "es_true_floor": false,
+      "cuota_real": 3.6,
+      "badge_floor": "⚽ Goleador",
+      "pick_amigable": "Gustavo Varela Anota en Cualquier Momento",
+      "proyeccion": 0.82
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Espanyol vs Celta Vigo",
+      "equipo": "Espanyol",
+      "jugador": "Roberto Fernández",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/318773.png",
+      "pick": "Roberto Fernández Anota en Cualquier Momento",
+      "probabilidad": 38.4,
+      "racha_l5": "8G/0A/15SOT",
+      "es_true_floor": false,
+      "cuota_real": 2.5,
+      "badge_floor": "⚽ Goleador",
+      "pick_amigable": "Roberto Fernández Anota en Cualquier Momento",
+      "proyeccion": 0.49
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Atalanta vs Genoa",
+      "equipo": "Genoa",
+      "jugador": "Milutin Osmajic",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/275444.png",
+      "pick": "Milutin Osmajic Anota en Cualquier Momento",
+      "probabilidad": 33.8,
+      "racha_l5": "6G/1A/11SOT",
+      "es_true_floor": false,
+      "cuota_real": 2.88,
+      "badge_floor": "⚽ Goleador",
+      "pick_amigable": "Milutin Osmajic Anota en Cualquier Momento",
+      "proyeccion": 0.42
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Hull City vs Tottenham",
+      "equipo": "Hull City",
+      "jugador": "Oliver McBurnie",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/193010.png",
+      "pick": "Oliver McBurnie Anota en Cualquier Momento",
+      "probabilidad": 31.6,
+      "racha_l5": "6G/3A/9SOT",
+      "es_true_floor": false,
+      "cuota_real": 3.6,
+      "badge_floor": "⚽ Goleador",
+      "pick_amigable": "Oliver McBurnie Anota en Cualquier Momento",
+      "proyeccion": 0.42
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "SOCCER",
+      "texto": "**1. [Juventus vs Monza]** `Gustavo Varela OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `77.6%`** (`@1.22` | Proy: `1.50`)\n**2. [Juventus vs Monza]** `Edon Zhegrova OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `83.6%`** (`@1.22` | Proy: `1.81`)\n**3. [Atalanta vs Genoa]** `Nikola Krstovic OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `77.4%`** (`@1.22` | Proy: `1.49`)\n**4. [Espanyol vs Celta Vigo]** `Pablo Durán OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `68.1%`** (`@1.38` | Proy: `1.14`)\n\n> 💰 **Cuota Combinada:** `2.51x` | **Prob. Conjunta:** `34.2%` | **Stake:** `1.0%`"
+    }
+  ],
+  "guiones": [
+    {
+      "titulo": "⚽ #1 Atalanta vs Genoa — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Atalanta** monopoliza la posesión y el ritmo (`1.30 xG`) $\\rightarrow$ Genera volumen directo para **Nikola Krstovic** $\\rightarrow$ Rompe el cerrojo mientras **Genoa** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Atalanta o Empate)` (`74.7%`)\n  • 🎯 **Suceso 2 (Punta `Atalanta`):** `Nikola Krstovic OVER 0.5 Tiros al Arco` (`77.4%`)\n  • ⚽ **Suceso 3 (Pegada `Atalanta`):** `Nikola Krstovic Anota o Asiste` (`52.4%`)\n  • 🟨 **Suceso 4 (Desgaste `Genoa`):** `Genoa OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`34.8%`** | Cuota Est: `5.10x` | Stake: `2.3%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #2 Juventus vs Monza — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Juventus** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Edon Zhegrova** $\\rightarrow$ Rompe el cerrojo mientras **Monza** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Juventus` (`58.7%`)\n  • 🎯 **Suceso 2 (Punta `Juventus`):** `Edon Zhegrova OVER 0.5 Tiros al Arco` (`83.6%`)\n  • ⚽ **Suceso 3 (Pegada `Juventus`):** `Edon Zhegrova Anota o Asiste` (`53.2%`)\n  • 🟨 **Suceso 4 (Desgaste `Monza`):** `Monza OVER 2.5 Tarjetas del Equipo` (`69.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`30.0%`** | Cuota Est: `5.10x` | Stake: `1.6%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #3 Hull City vs Tottenham — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Tottenham** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Tottenham** $\\rightarrow$ Rompe el cerrojo mientras **Hull City** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Tottenham o Empate)` (`68.5%`)\n  • 🎯 **Suceso 2 (Punta `Tottenham`):** `Tottenham OVER 2.5 Remates a Puerta` (`82.7%`)\n  • ⚽ **Suceso 3 (Pegada `Tottenham`):** `Tottenham OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Hull City`):** `Hull City UNDER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`55.0%`** | Cuota Est: `5.10x` | Stake: `5.0%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #4 Espanyol vs Celta Vigo — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Espanyol** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Roberto Fernández** $\\rightarrow$ Rompe el cerrojo mientras **Celta Vigo** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Espanyol o Empate)` (`70.6%`)\n  • 🎯 **Suceso 2 (Punta `Espanyol`):** `Roberto Fernández OVER 0.5 Tiros al Arco` (`62.5%`)\n  • ⚽ **Suceso 3 (Pegada `Espanyol`):** `Roberto Fernández Anota en Cualquier Momento` (`38.4%`)\n  • 🟨 **Suceso 4 (Desgaste `Celta Vigo`):** `Celta Vigo OVER 2.5 Tarjetas del Equipo` (`79.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`19.5%`** | Cuota Est: `5.10x` | Stake: `0.8%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+      "valor": "**1. [Hull City vs Tottenham]** `X2 (Tottenham o Empate) + Tottenham OVER 2.5 Remates a Puerta + Tottenham OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Atalanta vs Genoa]** `1X (Atalanta o Empate) + Nikola Krstovic OVER 0.5 Tiros al Arco + Nikola Krstovic Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `34.8%` | **Stake Sugerido:** `2.3%`\n**3. [Juventus vs Monza]** `Gana Juventus + Edon Zhegrova OVER 0.5 Tiros al Arco + Edon Zhegrova Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `30.0%` | **Stake Sugerido:** `1.6%`",
+      "deporte": "SOCCER"
+    }
+  ],
   "picks_hoy": [],
   "aperturas": [
     {
@@ -803,8 +1104,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.76 / 2.24",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-14 01:00:16",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Atalanta vs Genoa",
+          "equipo": "Genoa",
+          "jugador": "Genoa",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Genoa OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Genoa Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Atalanta vs Genoa",
+          "equipo": "Atalanta",
+          "jugador": "Nikola Krstovic",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/258158.png",
+          "pick": "Nikola Krstovic OVER 0.5 Tiros al Arco",
+          "probabilidad": 77.4,
+          "racha_l5": "9G/2A/21SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.22,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Nikola Krstovic Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.49,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Atalanta vs Genoa",
+          "equipo": "Atalanta",
+          "jugador": "Nikola Krstovic",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/258158.png",
+          "pick": "Nikola Krstovic Anota o Asiste",
+          "probabilidad": 52.4,
+          "racha_l5": "9G/2A/21SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.67,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Nikola Krstovic Anota o Asiste",
+          "proyeccion": 0.7,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Atalanta vs Genoa",
+          "equipo": "Genoa",
+          "jugador": "Milutin Osmajic",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/275444.png",
+          "pick": "Milutin Osmajic Anota en Cualquier Momento",
+          "probabilidad": 33.8,
+          "racha_l5": "6G/1A/11SOT",
+          "es_true_floor": false,
+          "cuota_real": 2.88,
+          "badge_floor": "⚽ Goleador",
+          "pick_amigable": "Milutin Osmajic Anota en Cualquier Momento",
+          "proyeccion": 0.42,
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #1 Atalanta vs Genoa — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Atalanta** monopoliza la posesión y el ritmo (`1.30 xG`) $\\rightarrow$ Genera volumen directo para **Nikola Krstovic** $\\rightarrow$ Rompe el cerrojo mientras **Genoa** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Atalanta o Empate)` (`74.7%`)\n  • 🎯 **Suceso 2 (Punta `Atalanta`):** `Nikola Krstovic OVER 0.5 Tiros al Arco` (`77.4%`)\n  • ⚽ **Suceso 3 (Pegada `Atalanta`):** `Nikola Krstovic Anota o Asiste` (`52.4%`)\n  • 🟨 **Suceso 4 (Desgaste `Genoa`):** `Genoa OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`34.8%`** | Cuota Est: `5.10x` | Stake: `2.3%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Hull City vs Tottenham]** `X2 (Tottenham o Empate) + Tottenham OVER 2.5 Remates a Puerta + Tottenham OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Atalanta vs Genoa]** `1X (Atalanta o Empate) + Nikola Krstovic OVER 0.5 Tiros al Arco + Nikola Krstovic Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `34.8%` | **Stake Sugerido:** `2.3%`\n**3. [Juventus vs Monza]** `Gana Juventus + Edon Zhegrova OVER 0.5 Tiros al Arco + Edon Zhegrova Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `30.0%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "14 Dic",
       "hora_partido": "11:30 AM CST",
@@ -826,8 +1207,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.76 / 2.23",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-14 01:00:23",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Juventus vs Monza",
+          "equipo": "Monza",
+          "jugador": "Gustavo Varela",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/384482.png",
+          "pick": "Gustavo Varela OVER 0.5 Tiros al Arco",
+          "probabilidad": 77.6,
+          "racha_l5": "12G/1A/20SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Gustavo Varela Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.5,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Juventus vs Monza",
+          "equipo": "Juventus",
+          "jugador": "Edon Zhegrova",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/260300.png",
+          "pick": "Edon Zhegrova OVER 0.5 Tiros al Arco",
+          "probabilidad": 83.6,
+          "racha_l5": "2G/3A/10SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.22,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Edon Zhegrova Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.81,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Juventus vs Monza",
+          "equipo": "Juventus",
+          "jugador": "Edon Zhegrova",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/260300.png",
+          "pick": "Edon Zhegrova OVER 1.5 Tiros al Arco",
+          "probabilidad": 54.0,
+          "racha_l5": "2G/3A/10SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.74,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Edon Zhegrova Más de 1.5 Tiros al Arco",
+          "proyeccion": 1.81,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Juventus vs Monza",
+          "equipo": "Monza",
+          "jugador": "Gustavo Varela",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/384482.png",
+          "pick": "Gustavo Varela Anota en Cualquier Momento",
+          "probabilidad": 45.5,
+          "racha_l5": "12G/1A/20SOT",
+          "es_true_floor": false,
+          "cuota_real": 3.6,
+          "badge_floor": "⚽ Goleador",
+          "pick_amigable": "Gustavo Varela Anota en Cualquier Momento",
+          "proyeccion": 0.82,
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #2 Juventus vs Monza — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Juventus** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Edon Zhegrova** $\\rightarrow$ Rompe el cerrojo mientras **Monza** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Juventus` (`58.7%`)\n  • 🎯 **Suceso 2 (Punta `Juventus`):** `Edon Zhegrova OVER 0.5 Tiros al Arco` (`83.6%`)\n  • ⚽ **Suceso 3 (Pegada `Juventus`):** `Edon Zhegrova Anota o Asiste` (`53.2%`)\n  • 🟨 **Suceso 4 (Desgaste `Monza`):** `Monza OVER 2.5 Tarjetas del Equipo` (`69.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`30.0%`** | Cuota Est: `5.10x` | Stake: `1.6%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Hull City vs Tottenham]** `X2 (Tottenham o Empate) + Tottenham OVER 2.5 Remates a Puerta + Tottenham OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Atalanta vs Genoa]** `1X (Atalanta o Empate) + Nikola Krstovic OVER 0.5 Tiros al Arco + Nikola Krstovic Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `34.8%` | **Stake Sugerido:** `2.3%`\n**3. [Juventus vs Monza]** `Gana Juventus + Edon Zhegrova OVER 0.5 Tiros al Arco + Edon Zhegrova Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `30.0%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "14 Dic",
       "hora_partido": "1:45 PM CST",
@@ -849,8 +1310,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.98 / 1.96",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-14 01:00:29",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Hull City vs Tottenham",
+          "equipo": "Hull City",
+          "jugador": "Hull City",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Hull City OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Hull City Más de 0.5 Goles (Anota Gol)",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Hull City vs Tottenham",
+          "equipo": "Tottenham",
+          "jugador": "Tottenham",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Tottenham OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Tottenham Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Hull City vs Tottenham",
+          "equipo": "Tottenham",
+          "jugador": "Tottenham",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Tottenham OVER 2.5 Remates a Puerta",
+          "probabilidad": 82.7,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Tottenham Más de 2.5 Remates a Puerta",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Hull City vs Tottenham",
+          "equipo": "Hull City",
+          "jugador": "Oliver McBurnie",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/193010.png",
+          "pick": "Oliver McBurnie Anota en Cualquier Momento",
+          "probabilidad": 31.6,
+          "racha_l5": "6G/3A/9SOT",
+          "es_true_floor": false,
+          "cuota_real": 3.6,
+          "badge_floor": "⚽ Goleador",
+          "pick_amigable": "Oliver McBurnie Anota en Cualquier Momento",
+          "proyeccion": 0.42,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #3 Hull City vs Tottenham — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Tottenham** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Tottenham** $\\rightarrow$ Rompe el cerrojo mientras **Hull City** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Tottenham o Empate)` (`68.5%`)\n  • 🎯 **Suceso 2 (Punta `Tottenham`):** `Tottenham OVER 2.5 Remates a Puerta` (`82.7%`)\n  • ⚽ **Suceso 3 (Pegada `Tottenham`):** `Tottenham OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Hull City`):** `Hull City UNDER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`55.0%`** | Cuota Est: `5.10x` | Stake: `5.0%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Hull City vs Tottenham]** `X2 (Tottenham o Empate) + Tottenham OVER 2.5 Remates a Puerta + Tottenham OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Atalanta vs Genoa]** `1X (Atalanta o Empate) + Nikola Krstovic OVER 0.5 Tiros al Arco + Nikola Krstovic Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `34.8%` | **Stake Sugerido:** `2.3%`\n**3. [Juventus vs Monza]** `Gana Juventus + Edon Zhegrova OVER 0.5 Tiros al Arco + Edon Zhegrova Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `30.0%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "14 Dic",
       "hora_partido": "2:00 PM CST",
@@ -872,8 +1413,83 @@
       "linea_2": "Altas / Bajas 2.5 goles: 2.21 / 1.81",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-14 01:00:35",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Espanyol vs Celta Vigo",
+          "equipo": "Celta Vigo",
+          "jugador": "Pablo Durán",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/138448.png",
+          "pick": "Pablo Durán OVER 0.5 Tiros al Arco",
+          "probabilidad": 68.1,
+          "racha_l5": "3G/0A/14SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.38,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Pablo Durán Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.14,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Espanyol vs Celta Vigo",
+          "equipo": "Espanyol",
+          "jugador": "Roberto Fernández",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/318773.png",
+          "pick": "Roberto Fernández OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.5,
+          "racha_l5": "8G/0A/15SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.5,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Roberto Fernández Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.98,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Espanyol vs Celta Vigo",
+          "equipo": "Celta Vigo",
+          "jugador": "Hugo González",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/324811.png",
+          "pick": "Hugo González OVER 0.5 Tiros al Arco",
+          "probabilidad": 62.4,
+          "racha_l5": "1G/2A/7SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.51,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Hugo González Más de 0.5 Tiros al Arco",
+          "proyeccion": 0.98,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Espanyol vs Celta Vigo",
+          "equipo": "Espanyol",
+          "jugador": "Roberto Fernández",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/318773.png",
+          "pick": "Roberto Fernández Anota en Cualquier Momento",
+          "probabilidad": 38.4,
+          "racha_l5": "8G/0A/15SOT",
+          "es_true_floor": false,
+          "cuota_real": 2.5,
+          "badge_floor": "⚽ Goleador",
+          "pick_amigable": "Roberto Fernández Anota en Cualquier Momento",
+          "proyeccion": 0.49,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #4 Espanyol vs Celta Vigo — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Espanyol** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Roberto Fernández** $\\rightarrow$ Rompe el cerrojo mientras **Celta Vigo** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Espanyol o Empate)` (`70.6%`)\n  • 🎯 **Suceso 2 (Punta `Espanyol`):** `Roberto Fernández OVER 0.5 Tiros al Arco` (`62.5%`)\n  • ⚽ **Suceso 3 (Pegada `Espanyol`):** `Roberto Fernández Anota en Cualquier Momento` (`38.4%`)\n  • 🟨 **Suceso 4 (Desgaste `Celta Vigo`):** `Celta Vigo OVER 2.5 Tarjetas del Equipo` (`79.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`19.5%`** | Cuota Est: `5.10x` | Stake: `0.8%`*",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "14 Dic",
       "hora_partido": "2:00 PM CST",
@@ -882,6 +1498,16 @@
     }
   ],
   "historial": [
+    {
+      "deporte": "SOCCER",
+      "liga": "La Liga",
+      "fecha": "2026-12-13",
+      "duelo": "Deportivo La Coruna vs Athletic Club",
+      "pick_principal": "🛡️ 1X (Local o Empate)",
+      "cuota": 1.72,
+      "estado": "Ganado",
+      "ganancia": 0.72
+    },
     {
       "deporte": "NBA",
       "liga": "NBA",
@@ -1671,16 +2297,6 @@
       "cuota": 1.91,
       "estado": "Perdido",
       "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-10",
-      "duelo": "Houston Rockets @ Los Angeles Clippers",
-      "pick_principal": "Ganador: Houston Rockets",
-      "cuota": 1.28,
-      "estado": "Ganado",
-      "ganancia": 0.28
     }
   ]
 }
