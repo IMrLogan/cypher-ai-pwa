@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-14 10:42 CST",
+  "updated_at": "2026-12-14 15:42 CST",
   "fecha_operativa": "2026-12-14",
   "kpis": {
-    "ganados": 633,
-    "perdidos": 477,
-    "total_auditados": 1110,
-    "win_rate": 57.0,
-    "unidades_netas": -141.88,
-    "roi_global": -12.8,
-    "picks_hoy": 0,
+    "ganados": 637,
+    "perdidos": 483,
+    "total_auditados": 1120,
+    "win_rate": 56.9,
+    "unidades_netas": -144.24,
+    "roi_global": -12.9,
+    "picks_hoy": 10,
     "aperturas_activas": 48,
     "props_true_floor_hoy": 1,
     "props_true_floor_nba_hoy": 0,
@@ -213,12 +213,12 @@
       "roi": -3.0
     },
     "NCAAB": {
-      "ganados": 54,
-      "perdidos": 73,
-      "total": 127,
-      "win_rate": 42.5,
-      "unidades": -27.98,
-      "roi": -22.0
+      "ganados": 58,
+      "perdidos": 79,
+      "total": 137,
+      "win_rate": 42.3,
+      "unidades": -30.34,
+      "roi": -22.1
     },
     "NFL": {
       "ganados": 90,
@@ -388,10 +388,26 @@
     },
     {
       "fecha": "2026-12-13",
-      "unidades": -122.96
+      "unidades": -125.32
     }
   ],
   "diamantes": [
+    {
+      "deporte": "NCAAB",
+      "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NCAAB — 2026-12-14",
+      "descripcion": "Selección Tempo-Free de máxima ventaja matemática (2 jugada(s) élite).",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 Bala de Plata #1: Stetson Hatters @ Cincinnati Bearcats (NCAA D1)",
+          "valor": "**Mercado:** Hándicap (Spread)\n`Stetson Hatters +29.5` ➡️ **Prob:** `91.6%` | **Cuota:** `1.91` | **Edge:** `+39.2%`"
+        },
+        {
+          "titulo": "💎 Bala de Plata #2: Northern Colorado Bears @ Stanford Cardinal (NCAA D1)",
+          "valor": "**Mercado:** Hándicap (Spread)\n`Northern Colorado Bears +21.5` ➡️ **Prob:** `88.5%` | **Cuota:** `1.91` | **Edge:** `+36.1%`"
+        }
+      ]
+    },
     {
       "deporte": "SOCCER",
       "titulo": "🛡️ CYPHER AI SOCCER: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-14)",
@@ -671,6 +687,11 @@
   ],
   "guiones": [
     {
+      "titulo": "🎬 Guion Dominio NCAAB: Stetson Hatters @ Cincinnati Bearcats",
+      "valor": "1️⃣ **Hándicap:** `Cincinnati Bearcats -29.5` (`91.6%`)\n2️⃣ **Totales:** `Menos de 146.5 pts` (`56.3%`)\n📊 *Proyección Tempo-Free:* `Stetson Hatters 66.8 - 77.5 Cincinnati Bearcats`",
+      "deporte": "NCAAB"
+    },
+    {
       "titulo": "⚽ #1 Atalanta vs Genoa — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
       "valor": "📖 **Cadena Causal:** **Atalanta** monopoliza la posesión y el ritmo (`1.30 xG`) $\\rightarrow$ Genera volumen directo para **Nikola Krstovic** $\\rightarrow$ Rompe el cerrojo mientras **Genoa** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Atalanta o Empate)` (`74.7%`)\n  • 🎯 **Suceso 2 (Punta `Atalanta`):** `Nikola Krstovic OVER 0.5 Tiros al Arco` (`77.4%`)\n  • ⚽ **Suceso 3 (Pegada `Atalanta`):** `Nikola Krstovic Anota o Asiste` (`52.4%`)\n  • 🟨 **Suceso 4 (Desgaste `Genoa`):** `Genoa OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`34.8%`** | Cuota Est: `5.10x` | Stake: `2.3%`*",
       "deporte": "SOCCER"
@@ -696,7 +717,474 @@
       "deporte": "SOCCER"
     }
   ],
-  "picks_hoy": [],
+  "picks_hoy": [
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-14",
+      "duelo": "Northern Colorado Bears @ Stanford Cardinal",
+      "pick_principal": "Hándicap (Spread): Northern Colorado Bears +21.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "e967953ef141",
+      "equipo_a": "Northern Colorado Bears",
+      "equipo_b": "Stanford Cardinal",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Más de 141.5 pts` ➡️ **Prob:** `66.5%` | **Cuota:** `1.91` (`+14.1% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Northern Colorado Bears 71.7` - `76.9 Stanford Cardinal`\n• **Línea Mercado:** `Stanford Cardinal -21.5` | **Total:** `141.5`\n• **Promedios Temporada:** `Northern Colorado Bears 79.0 PF / 73.5 PA` vs `Stanford Cardinal 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Northern Colorado Bears +21.5",
+        "prob": 88.5
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -21.5 pts",
+        "linea_2": "Totales: 140.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-14 08:15:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "9:00 PM CST",
+      "fecha_hora": "14 Dic • 9:00 PM CST",
+      "commence_utc": "2026-12-15T03:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-14",
+      "duelo": "Arizona State Sun Devils @ Oregon State Beavers",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 155.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "9b1caade1571",
+      "equipo_a": "Arizona State Sun Devils",
+      "equipo_b": "Oregon State Beavers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Más de 131.5 pts` ➡️ **Prob:** `61.5%` | **Cuota:** `1.91` (`+9.1% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Northwestern State Demons 65.3` - `70.8 UT Martin Skyhawks`\n• **Línea Mercado:** `UT Martin Skyhawks -9.5` | **Total:** `131.5`\n• **Promedios Temporada:** `Northwestern State Demons 70.0 PF / 69.0 PA` vs `UT Martin Skyhawks 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Menos de 155.5 pts",
+        "prob": 70.6
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -9.5 pts",
+        "linea_2": "Totales: 130.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-14 08:15:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "14 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-14",
+      "duelo": "California Baptist Lancers @ UC Davis Aggies",
+      "pick_principal": "Hándicap (Spread): California Baptist Lancers +2.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "239caa3070bc",
+      "equipo_a": "California Baptist Lancers",
+      "equipo_b": "UC Davis Aggies",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/302.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Más de 142.5 pts` ➡️ **Prob:** `55.8%` | **Cuota:** `1.91` (`+3.4% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `California Baptist Lancers 73.4` - `71.7 UC Davis Aggies`\n• **Línea Mercado:** `UC Davis Aggies -2.5` | **Total:** `142.5`\n• **Promedios Temporada:** `California Baptist Lancers 78.0 PF / 69.5 PA` vs `UC Davis Aggies 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "California Baptist Lancers +2.5",
+        "prob": 63.3
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -2.5 pts",
+        "linea_2": "Totales: 142.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-14 08:15:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "8:00 PM CST",
+      "fecha_hora": "14 Dic • 8:00 PM CST",
+      "commence_utc": "2026-12-15T02:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-14",
+      "duelo": "Santa Clara Broncos @ McNeese Cowboys",
+      "pick_principal": "Hándicap (Spread): McNeese Cowboys +4.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "d7d89813fffd",
+      "equipo_a": "Santa Clara Broncos",
+      "equipo_b": "McNeese Cowboys",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 152.5 pts` ➡️ **Prob:** `61.9%` | **Cuota:** `1.91` (`+9.6% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Santa Clara Broncos 71.4` - `76.2 McNeese Cowboys`\n• **Línea Mercado:** `McNeese Cowboys +4.5` | **Total:** `152.5`\n• **Promedios Temporada:** `Santa Clara Broncos 73.5 PF / 71.5 PA` vs `McNeese Cowboys 81.0 PF / 68.0 PA`\n• 🏟️ **Sede Neutral** (0.0 pts ventaja de localía)\n• ⚠️ `McNeese Cow"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "McNeese Cowboys +4.5",
+        "prob": 75.0
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: +4.5 pts",
+        "linea_2": "Totales: 153.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-14 08:15:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "8:00 PM CST",
+      "fecha_hora": "14 Dic • 8:00 PM CST",
+      "commence_utc": "2026-12-15T02:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-14",
+      "duelo": "Denver Pioneers @ Utah Tech Trailblazers",
+      "pick_principal": "Totales (Altas/Bajas): Más de 146.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "3f24917d38d0",
+      "equipo_a": "Denver Pioneers",
+      "equipo_b": "Utah Tech Trailblazers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Más de 146.5 pts` ➡️ **Prob:** `67.2%` | **Cuota:** `1.91` (`+14.9% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Denver Pioneers 73.8` - `80.5 Utah Tech Trailblazers`\n• **Línea Mercado:** `Utah Tech Trailblazers -1.5` | **Total:** `146.5`\n• **Promedios Temporada:** `Denver Pioneers 73.5 PF / 71.5 PA` vs `Utah Tech Trailblazers 83.0 PF / 75.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Más de 146.5 pts",
+        "prob": 67.2
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -1.5 pts",
+        "linea_2": "Totales: 145.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-14 08:15:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "8:00 PM CST",
+      "fecha_hora": "14 Dic • 8:00 PM CST",
+      "commence_utc": "2026-12-15T02:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-14",
+      "duelo": "Winthrop Eagles @ Wyoming Cowboys",
+      "pick_principal": "Hándicap (Spread): Winthrop Eagles +21.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "c8004a9f2a6d",
+      "equipo_a": "Winthrop Eagles",
+      "equipo_b": "Wyoming Cowboys",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 162.5 pts` ➡️ **Prob:** `80.4%` | **Cuota:** `1.91` (`+28.0% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Winthrop Eagles 70.3` - `78.0 Wyoming Cowboys`\n• **Línea Mercado:** `Wyoming Cowboys -21.5` | **Total:** `162.5`\n• **Promedios Temporada:** `Winthrop Eagles 73.5 PF / 71.5 PA` vs `Wyoming Cowboys 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Winthrop Eagles +21.5",
+        "prob": 83.9
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -22.5 pts",
+        "linea_2": "Totales: 161.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-14 08:15:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "7:30 PM CST",
+      "fecha_hora": "14 Dic • 7:30 PM CST",
+      "commence_utc": "2026-12-15T01:30:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-14",
+      "duelo": "Charleston Cougars @ Belmont Bruins",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 151.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "840b11c3a2e6",
+      "equipo_a": "Charleston Cougars",
+      "equipo_b": "Belmont Bruins",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/232.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 151.5 pts` ➡️ **Prob:** `67.2%` | **Cuota:** `1.91` (`+14.9% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Charleston Cougars 71.2` - `73.2 Belmont Bruins`\n• **Línea Mercado:** `Belmont Bruins +1.5` | **Total:** `151.5`\n• **Promedios Temporada:** `Charleston Cougars 73.5 PF / 71.5 PA` vs `Belmont Bruins 73.5 PF / 71.5 PA`\n• 📊 Movimiento Total: `154.5` → `151.5` (Under)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Menos de 151.5 pts",
+        "prob": 67.2
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: +1.5 pts",
+        "linea_2": "Totales: 154.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-14 08:15:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "6:30 PM CST",
+      "fecha_hora": "14 Dic • 6:30 PM CST",
+      "commence_utc": "2026-12-15T00:30:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-14",
+      "duelo": "Stetson Hatters @ Cincinnati Bearcats",
+      "pick_principal": "Hándicap (Spread): Stetson Hatters +29.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "090fc969c970",
+      "equipo_a": "Stetson Hatters",
+      "equipo_b": "Cincinnati Bearcats",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+      "contexto": [
+        {
+          "titulo": "🥉 Opción #3 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 146.5 pts` ➡️ **Prob:** `56.3%` | **Cuota:** `1.91` (`+3.9% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Stetson Hatters 66.8` - `77.5 Cincinnati Bearcats`\n• **Línea Mercado:** `Cincinnati Bearcats -29.5` | **Total:** `146.5`\n• **Promedios Temporada:** `Stetson Hatters 73.5 PF / 71.5 PA` vs `Cincinnati Bearcats 73.5 PF / 71.5 PA`\n• 🔥 RLM / Spread Steam hacia `Stetson Hatters` (-31.5 → -29.5)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Stetson Hatters +29.5",
+        "prob": 91.6
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Stetson Hatters @ Cincinnati Bearcats",
+          "valor": "1️⃣ **Hándicap:** `Cincinnati Bearcats -29.5` (`91.6%`)\n2️⃣ **Totales:** `Menos de 146.5 pts` (`56.3%`)\n📊 *Proyección Tempo-Free:* `Stetson Hatters 66.8 - 77.5 Cincinnati Bearcats`",
+          "deporte": "NCAAB"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -31.5 pts",
+        "linea_2": "Totales: 147.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-14 08:15:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "14 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-14",
+      "duelo": "Northwestern State Demons @ UT Martin Skyhawks",
+      "pick_principal": "Hándicap (Spread): Northwestern State Demons +9.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "e6e6551560ec",
+      "equipo_a": "Northwestern State Demons",
+      "equipo_b": "UT Martin Skyhawks",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Más de 131.5 pts` ➡️ **Prob:** `61.5%` | **Cuota:** `1.91` (`+9.1% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Northwestern State Demons 65.3` - `70.8 UT Martin Skyhawks`\n• **Línea Mercado:** `UT Martin Skyhawks -9.5` | **Total:** `131.5`\n• **Promedios Temporada:** `Northwestern State Demons 70.0 PF / 69.0 PA` vs `UT Martin Skyhawks 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Northwestern State Demons +9.5",
+        "prob": 61.7
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -9.5 pts",
+        "linea_2": "Totales: 130.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-14 08:15:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "14 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-14",
+      "duelo": "Towson Tigers @ Howard Bison",
+      "pick_principal": "Totales (Altas/Bajas): Más de 136.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "f629e7a21c83",
+      "equipo_a": "Towson Tigers",
+      "equipo_b": "Howard Bison",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/119.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Más de 136.5 pts` ➡️ **Prob:** `61.9%` | **Cuota:** `1.91` (`+9.5% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Towson Tigers 69.9` - `71.9 Howard Bison`\n• **Línea Mercado:** `Howard Bison +1.5` | **Total:** `136.5`\n• **Promedios Temporada:** `Towson Tigers 73.5 PF / 71.5 PA` vs `Howard Bison 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Más de 136.5 pts",
+        "prob": 61.9
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: +1.5 pts",
+        "linea_2": "Totales: 137.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-14 08:15:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "14 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-15T00:00:00Z"
+    }
+  ],
   "aperturas": [
     {
       "id": "2d5ad87deaa7",
@@ -1949,7 +2437,13 @@
       "casino": "Draft Kings",
       "captura": "2026-12-14 08:15:03",
       "props_partido": [],
-      "guiones_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Stetson Hatters @ Cincinnati Bearcats",
+          "valor": "1️⃣ **Hándicap:** `Cincinnati Bearcats -29.5` (`91.6%`)\n2️⃣ **Totales:** `Menos de 146.5 pts` (`56.3%`)\n📊 *Proyección Tempo-Free:* `Stetson Hatters 66.8 - 77.5 Cincinnati Bearcats`",
+          "deporte": "NCAAB"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "14 Dic",
       "hora_partido": "6:00 PM CST",
@@ -2128,6 +2622,106 @@
       "cuota": 1.72,
       "estado": "Ganado",
       "ganancia": 0.72
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-13",
+      "duelo": "LSU Tigers @ Houston Cougars",
+      "pick_principal": "Moneyline (Ganador): Houston Cougars ML",
+      "cuota": 1.82,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-13",
+      "duelo": "North Carolina Central Eagles @ Iowa State Cyclones",
+      "pick_principal": "Hándicap (Spread): North Carolina Central Eagles +39.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-13",
+      "duelo": "Western Illinois Leathernecks @ Iowa Hawkeyes",
+      "pick_principal": "Hándicap (Spread): Western Illinois Leathernecks +31.5",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-13",
+      "duelo": "Le Moyne Dolphins @ Fairfield Stags",
+      "pick_principal": "Hándicap (Spread): Le Moyne Dolphins +6.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-13",
+      "duelo": "Pepperdine Waves @ Sacramento State Hornets",
+      "pick_principal": "Hándicap (Spread): Pepperdine Waves -3.5",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-13",
+      "duelo": "Central Connecticut Blue Devils @ Loyola Maryland Greyhounds",
+      "pick_principal": "Totales (Altas/Bajas): Más de 131.5 pts",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-13",
+      "duelo": "North Dakota State Bison @ Illinois State Redbirds",
+      "pick_principal": "Hándicap (Spread): North Dakota State Bison +13.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-13",
+      "duelo": "UT Arlington Mavericks @ Arkansas Razorbacks",
+      "pick_principal": "Hándicap (Spread): UT Arlington Mavericks +24.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-13",
+      "duelo": "Texas State Bobcats @ North Texas Mean Green",
+      "pick_principal": "Totales (Altas/Bajas): Más de 135.5 pts",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "Big Ten",
+      "fecha": "2026-12-13",
+      "duelo": "UCLA Bruins @ Washington Huskies",
+      "pick_principal": "Totales (Altas/Bajas): Más de 145.5 pts",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
     },
     {
       "deporte": "NBA",
@@ -2815,106 +3409,6 @@
       "fecha": "2026-12-11",
       "duelo": "Prairie View A&M Panthers @ San Diego Toreros",
       "pick_principal": "Hándicap (Spread): Prairie View A&M Panthers +18.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-11",
-      "duelo": "Lamar Cardinals @ Oregon State Beavers",
-      "pick_principal": "Hándicap (Spread): Lamar Cardinals +15.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-11",
-      "duelo": "Wichita State Shockers @ Kansas State Wildcats",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 154.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-11",
-      "duelo": "Grand Canyon Lopes @ Memphis Tigers",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 160.5 pts",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-11",
-      "duelo": "Wyoming Cowboys @ Colorado State Rams",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 149.5 pts",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-11",
-      "duelo": "North Carolina Central Eagles @ Drake Bulldogs",
-      "pick_principal": "Hándicap (Spread): North Carolina Central Eagles +17.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-11",
-      "duelo": "Army Black Knights @ Columbia Lions",
-      "pick_principal": "Hándicap (Spread): Army Black Knights +10.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-11",
-      "duelo": "UNC Greensboro Spartans @ NC State Wolfpack",
-      "pick_principal": "Hándicap (Spread): UNC Greensboro Spartans +23.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-11",
-      "duelo": "South Carolina State Bulldogs @ Northern Kentucky Norse",
-      "pick_principal": "Moneyline (Ganador): Northern Kentucky Norse ML",
-      "cuota": 1.29,
-      "estado": "Ganado",
-      "ganancia": 0.29
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "OVC",
-      "fecha": "2026-12-11",
-      "duelo": "Tennessee State Tigers @ Western Illinois Leathernecks",
-      "pick_principal": "Hándicap (Spread): Western Illinois Leathernecks +11.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-11",
-      "duelo": "Tennessee Volunteers @ Purdue Boilermakers",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 136.5 pts",
       "cuota": 1.91,
       "estado": "Perdido",
       "ganancia": -1.0
