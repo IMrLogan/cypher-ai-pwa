@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-14 15:42 CST",
+  "updated_at": "2026-12-14 16:42 CST",
   "fecha_operativa": "2026-12-14",
   "kpis": {
-    "ganados": 637,
+    "ganados": 638,
     "perdidos": 483,
-    "total_auditados": 1120,
+    "total_auditados": 1121,
     "win_rate": 56.9,
-    "unidades_netas": -144.24,
-    "roi_global": -12.9,
-    "picks_hoy": 10,
+    "unidades_netas": -143.69,
+    "roi_global": -12.8,
+    "picks_hoy": 14,
     "aperturas_activas": 48,
     "props_true_floor_hoy": 1,
     "props_true_floor_nba_hoy": 0,
@@ -229,12 +229,12 @@
       "roi": -1.8
     },
     "NHL": {
-      "ganados": 24,
+      "ganados": 25,
       "perdidos": 11,
-      "total": 35,
-      "win_rate": 68.6,
-      "unidades": 2.4,
-      "roi": 6.9
+      "total": 36,
+      "win_rate": 69.4,
+      "unidades": 2.95,
+      "roi": 8.2
     },
     "UFC": {
       "ganados": 8,
@@ -388,7 +388,7 @@
     },
     {
       "fecha": "2026-12-13",
-      "unidades": -125.32
+      "unidades": -124.77
     }
   ],
   "diamantes": [
@@ -405,6 +405,22 @@
         {
           "titulo": "💎 Bala de Plata #2: Northern Colorado Bears @ Stanford Cardinal (NCAA D1)",
           "valor": "**Mercado:** Hándicap (Spread)\n`Northern Colorado Bears +21.5` ➡️ **Prob:** `88.5%` | **Cuota:** `1.91` | **Edge:** `+36.1%`"
+        }
+      ]
+    },
+    {
+      "deporte": "NHL",
+      "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NHL — 2026-12-14",
+      "descripcion": "Selección de máxima ventaja matemática en mercados **Draftea** (2 jugada(s) élite).",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 Bala de Plata #1: Utah Mammoth @ Colorado Avalanche",
+          "valor": "**Mercado Draftea:** Handicap\n`Colorado Avalanche +1.5` ➡️ **Prob:** `78.4%` | **Cuota:** `1.62` | **Edge:** `+19.2%`"
+        },
+        {
+          "titulo": "💎 Bala de Plata #2: Vancouver Canucks @ San Jose Sharks",
+          "valor": "**Mercado Draftea:** Handicap\n`San Jose Sharks +1.5` ➡️ **Prob:** `76.8%` | **Cuota:** `1.62` | **Edge:** `+17.6%`"
         }
       ]
     },
@@ -692,6 +708,11 @@
       "deporte": "NCAAB"
     },
     {
+      "titulo": "🎬 Guion Lluvia de Goles Draftea: UTA @ COL",
+      "valor": "1️⃣ **Goles Totales:** `Más de 6.5` (`58.3%`)\n2️⃣ **Ambos Anotan (60m Sin TE):** `Sí` (`93.4%`)\n3️⃣ **Total de Goles (Colorado Avalanche):** `Más de 3.5` (`56.6%`)\n📊 *Proyección 60m:* `UTA 3.07 - 3.86 COL`",
+      "deporte": "NHL"
+    },
+    {
       "titulo": "⚽ #1 Atalanta vs Genoa — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
       "valor": "📖 **Cadena Causal:** **Atalanta** monopoliza la posesión y el ritmo (`1.30 xG`) $\\rightarrow$ Genera volumen directo para **Nikola Krstovic** $\\rightarrow$ Rompe el cerrojo mientras **Genoa** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Atalanta o Empate)` (`74.7%`)\n  • 🎯 **Suceso 2 (Punta `Atalanta`):** `Nikola Krstovic OVER 0.5 Tiros al Arco` (`77.4%`)\n  • ⚽ **Suceso 3 (Pegada `Atalanta`):** `Nikola Krstovic Anota o Asiste` (`52.4%`)\n  • 🟨 **Suceso 4 (Desgaste `Genoa`):** `Genoa OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`34.8%`** | Cuota Est: `5.10x` | Stake: `2.3%`*",
       "deporte": "SOCCER"
@@ -718,6 +739,174 @@
     }
   ],
   "picks_hoy": [
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-14",
+      "duelo": "Vancouver Canucks @ San Jose Sharks",
+      "pick_principal": "Handicap: San Jose Sharks +1.5",
+      "cuota": 1.62,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "7c9052f68839",
+      "equipo_a": "Vancouver Canucks",
+      "equipo_b": "San Jose Sharks",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `VAN 2.74` - `3.25 SJS` (Total Vegas: `6.5`)\n• **Prob. 60m:** `SJS 49.6%` | `Empate (TE) 16.9%` | `VAN 33.5%`\n• **Ambos Anotan (60m):** `Sí 90.0%` | **Racha L10:** `VAN 1G (W1)` vs `SJS 4G (W1)`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Handicap",
+        "texto": "San Jose Sharks +1.5",
+        "prob": 76.8
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 1.91 vs 1.91",
+        "linea_2": "Goles Totales: 6.5 goles",
+        "casino": "ESPN Consenso (Respaldo)",
+        "captura": "2026-12-14 08:30:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "9:00 PM CST",
+      "fecha_hora": "14 Dic • 9:00 PM CST",
+      "commence_utc": "2026-12-15T03:00:00Z"
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-14",
+      "duelo": "Utah Mammoth @ Colorado Avalanche",
+      "pick_principal": "Handicap: Colorado Avalanche +1.5",
+      "cuota": 1.62,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "bc3a81306d1a",
+      "equipo_a": "Utah Mammoth",
+      "equipo_b": "Colorado Avalanche",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `UTA 3.07` - `3.86 COL` (Total Vegas: `6.5`)\n• **Prob. 60m:** `COL 53.8%` | `Empate (TE) 15.3%` | `UTA 30.9%`\n• **Ambos Anotan (60m):** `Sí 93.4%` | **Racha L10:** `UTA 6G (W2)` vs `COL 8G (L2)`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Handicap",
+        "texto": "Colorado Avalanche +1.5",
+        "prob": 78.4
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 1.91 vs 1.91",
+        "linea_2": "Goles Totales: 6.5 goles",
+        "casino": "ESPN Consenso (Respaldo)",
+        "captura": "2026-12-14 08:30:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "8:00 PM CST",
+      "fecha_hora": "14 Dic • 8:00 PM CST",
+      "commence_utc": "2026-12-15T02:00:00Z"
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-14",
+      "duelo": "Edmonton Oilers @ Montréal Canadiens",
+      "pick_principal": "ML (Inc. TE): Edmonton Oilers ML",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "93828b6b2e47",
+      "equipo_a": "Edmonton Oilers",
+      "equipo_b": "Montréal Canadiens",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `EDM 3.46` - `2.60 MTL` (Total Vegas: `6.5`)\n• **Prob. 60m:** `MTL 28.7%` | `Empate (TE) 16.2%` | `EDM 55.1%`\n• **Ambos Anotan (60m):** `Sí 89.8%` | **Racha L10:** `EDM 7G (W7)` vs `MTL 2G (W1)`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "ML (Inc. TE)",
+        "texto": "Edmonton Oilers ML",
+        "prob": 63.3
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 1.91 vs 1.91",
+        "linea_2": "Goles Totales: 6.5 goles",
+        "casino": "ESPN Consenso (Respaldo)",
+        "captura": "2026-12-14 08:30:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "6:30 PM CST",
+      "fecha_hora": "14 Dic • 6:30 PM CST",
+      "commence_utc": "2026-12-15T00:30:00Z"
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-14",
+      "duelo": "Florida Panthers @ Philadelphia Flyers",
+      "pick_principal": "Handicap: Philadelphia Flyers +1.5",
+      "cuota": 1.62,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "b13be7f86b33",
+      "equipo_a": "Florida Panthers",
+      "equipo_b": "Philadelphia Flyers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `FLA 3.05` - `2.77 PHI` (Total Vegas: `5.5`)\n• **Prob. 60m:** `PHI 36.9%` | `Empate (TE) 17.4%` | `FLA 45.7%`\n• **Ambos Anotan (60m):** `Sí 89.4%` | **Racha L10:** `FLA 8G (W3)` vs `PHI 4G (W1)`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Handicap",
+        "texto": "Philadelphia Flyers +1.5",
+        "prob": 66.5
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 1.91 vs 1.91",
+        "linea_2": "Goles Totales: 5.5 goles",
+        "casino": "ESPN Consenso (Respaldo)",
+        "captura": "2026-12-14 08:30:03"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "14 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-15T00:00:00Z"
+    },
     {
       "deporte": "NCAAB",
       "liga": "NCAA D1",
@@ -2624,6 +2813,16 @@
       "ganancia": 0.72
     },
     {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-13",
+      "duelo": "Anaheim Ducks @ Toronto Maple Leafs",
+      "pick_principal": "Total de Goles (Anaheim Ducks): Anaheim Ducks Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Ganado",
+      "ganancia": 0.55
+    },
+    {
       "deporte": "NCAAB",
       "liga": "NCAA D1",
       "fecha": "2026-12-13",
@@ -3402,16 +3601,6 @@
       "cuota": 1.12,
       "estado": "Ganado",
       "ganancia": 0.12
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-11",
-      "duelo": "Prairie View A&M Panthers @ San Diego Toreros",
-      "pick_principal": "Hándicap (Spread): Prairie View A&M Panthers +18.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
     }
   ]
 }
