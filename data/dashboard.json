@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-15 16:42 CST",
+  "updated_at": "2026-12-15 17:12 CST",
   "fecha_operativa": "2026-12-15",
   "kpis": {
-    "ganados": 645,
-    "perdidos": 484,
-    "total_auditados": 1129,
-    "win_rate": 57.1,
-    "unidades_netas": -138.29,
-    "roi_global": -12.2,
-    "picks_hoy": 39,
+    "ganados": 652,
+    "perdidos": 486,
+    "total_auditados": 1138,
+    "win_rate": 57.3,
+    "unidades_netas": -133.19,
+    "roi_global": -11.7,
+    "picks_hoy": 41,
     "aperturas_activas": 65,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
     "props_true_floor_soccer_hoy": 0,
-    "props_nba_hit_rate": 52.8,
-    "props_true_floor_hit_rate": 53.8,
+    "props_nba_hit_rate": 51.8,
+    "props_true_floor_hit_rate": 43.8,
     "props_nfl_hit_rate": 58.4,
     "props_nfl_true_floor_hit_rate": 100.0,
     "props_soccer_hit_rate": 44.4,
     "props_soccer_true_floor_hit_rate": 71.8
   },
   "props_calibracion_nba": {
-    "auditados": 267,
-    "ganados": 141,
-    "perdidos": 126,
+    "auditados": 311,
+    "ganados": 161,
+    "perdidos": 150,
     "push": 0,
-    "hit_rate_pct": 52.8,
-    "unidades": -6.25,
-    "roi_pct": -2.3,
+    "hit_rate_pct": 51.8,
+    "unidades": -12.85,
+    "roi_pct": -4.1,
     "true_floor": {
-      "auditados": 13,
+      "auditados": 16,
       "ganados": 7,
-      "perdidos": 6,
-      "hit_rate_pct": 53.8,
-      "unidades": -1.41,
-      "roi_pct": -10.8
+      "perdidos": 9,
+      "hit_rate_pct": 43.8,
+      "unidades": -4.41,
+      "roi_pct": -27.5
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 27,
-        "total": 48,
-        "pct": 56.2
+        "ganados": 30,
+        "total": 54,
+        "pct": 55.6
       },
       "75-79%": {
-        "ganados": 28,
-        "total": 59,
-        "pct": 47.5
+        "ganados": 29,
+        "total": 62,
+        "pct": 46.8
       },
       "80%+": {
-        "ganados": 19,
-        "total": 28,
-        "pct": 67.9
+        "ganados": 22,
+        "total": 36,
+        "pct": 61.1
       }
     }
   },
@@ -205,12 +205,12 @@
   ],
   "resumen_deportes": {
     "NBA": {
-      "ganados": 183,
-      "perdidos": 92,
-      "total": 275,
-      "win_rate": 66.5,
-      "unidades": -4.82,
-      "roi": -1.8
+      "ganados": 190,
+      "perdidos": 94,
+      "total": 284,
+      "win_rate": 66.9,
+      "unidades": 0.28,
+      "roi": 0.1
     },
     "NCAAB": {
       "ganados": 64,
@@ -388,10 +388,22 @@
     },
     {
       "fecha": "2026-12-14",
-      "unidades": -68.01
+      "unidades": -63.73
     }
   ],
   "diamantes": [
+    {
+      "deporte": "NBA",
+      "titulo": "🛡️ CYPHER AI: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-15)",
+      "descripcion": "El **Filtro Maestro de Francotirador V14.0** analizó toda la cartelera y bloqueó el Boleto Diamante de hoy debido a **incertidumbre médica (GTD), desgaste de gira larga, riesgo de regresión 3PT, terna arbitral adversa o dinero Sharp en contra (RLM)**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay de Equipos hoy. Revisa los **True Floor Props** y los **Guiones de Control de Reloj** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radares Informativos (Solo Referencia Estadística)",
+          "valor": "• **Hándicap con mayor cobertura:** `San Antonio Spurs @ Cleveland Cavaliers` ➡️ **San Antonio Spurs -5.5** (`55.4%`)\n• **Total con mayor proyección:** `Denver Nuggets @ Portland Trail Blazers` ➡️ **MENOS DE (Under) 235.5** (`61.2%`)"
+        }
+      ]
+    },
     {
       "deporte": "NCAAB",
       "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NCAAB — 2026-12-15",
@@ -471,6 +483,102 @@
       "pick_amigable": "Chile U20 Más de 2.5 Remates a Puerta"
     },
     {
+      "deporte": "NBA",
+      "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+      "equipo": "San Antonio Spurs",
+      "jugador": "Victor Wembanyama",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png",
+      "pick": "Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 80.8,
+      "racha_l5": "🟢🟢🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Victor Wembanyama Más de 47.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+      "equipo": "San Antonio Spurs",
+      "jugador": "Devin Vassell",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4395630.png",
+      "pick": "Devin Vassell OVER 1.5 Triples (3PM)",
+      "probabilidad": 73.2,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/9",
+      "badge_floor": "🛡️ SÓLIDO 7/9",
+      "pick_amigable": "Devin Vassell Más de 1.5 Triples (3PM)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+      "equipo": "Cleveland Cavaliers",
+      "jugador": "Donovan Mitchell",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png",
+      "pick": "Donovan Mitchell UNDER 27.5 Puntos",
+      "probabilidad": 69.5,
+      "racha_l5": "🟢🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/7",
+      "badge_floor": "",
+      "pick_amigable": "Donovan Mitchell Menos de 27.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Denver Nuggets @ Portland Trail Blazers",
+      "equipo": "Denver Nuggets",
+      "jugador": "Cameron Johnson",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png",
+      "pick": "Cameron Johnson UNDER 2.5 Triples (3PM)",
+      "probabilidad": 69.4,
+      "racha_l5": "🟢🔴🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "Cameron Johnson Menos de 2.5 Triples (3PM)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Denver Nuggets @ Portland Trail Blazers",
+      "equipo": "Portland Trail Blazers",
+      "jugador": "Deni Avdija",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png",
+      "pick": "Deni Avdija OVER 21.5 Puntos",
+      "probabilidad": 68.7,
+      "racha_l5": "🔴🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Deni Avdija Más de 21.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Denver Nuggets @ Portland Trail Blazers",
+      "equipo": "Portland Trail Blazers",
+      "jugador": "Donovan Clingan",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5105565.png",
+      "pick": "Donovan Clingan OVER 9.5 Rebotes",
+      "probabilidad": 63.6,
+      "racha_l5": "🟢🟢🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Donovan Clingan Más de 9.5 Rebotes"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Uruguay U20 vs Chile U20",
       "equipo": "Uruguay U20",
@@ -485,6 +593,38 @@
       "badge_floor": "🎯 Tiros al Arco",
       "pick_amigable": "Darwin Núñez Más de 0.5 Tiros al Arco",
       "proyeccion": 1.01
+    },
+    {
+      "deporte": "NBA",
+      "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+      "equipo": "Cleveland Cavaliers",
+      "jugador": "James Harden",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3992.png",
+      "pick": "James Harden UNDER 28.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 62.1,
+      "racha_l5": "🔴🔴🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "2/6",
+      "badge_floor": "",
+      "pick_amigable": "James Harden Menos de 28.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Denver Nuggets @ Portland Trail Blazers",
+      "equipo": "Denver Nuggets",
+      "jugador": "Christian Braun",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431767.png",
+      "pick": "Christian Braun OVER 16.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 58.0,
+      "racha_l5": "🟢🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/7",
+      "badge_floor": "",
+      "pick_amigable": "Christian Braun Más de 16.5 Pts+Reb+Ast (PRA)"
     },
     {
       "deporte": "SOCCER",
@@ -505,11 +645,30 @@
   ],
   "props_resumenes": [
     {
+      "deporte": "NBA",
+      "texto": "**1. [San Antonio Spurs]** `Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `80.8%`** (`@1.87` | Proy: `53.3` | 🟢🟢🟢🔴🟢)\n**2. [San Antonio Spurs]** `Devin Vassell OVER 1.5 Triples (3PM)` (`🛡️ SÓLIDO`) ➡️ **Prob: `73.2%`** (`@1.87` | Proy: `2.6` | 🟢🔴🟢🟢🟢)\n**3. [Cleveland Cavaliers]** `Donovan Mitchell UNDER 27.5 Puntos` (`🛡️ SÓLIDO`) ➡️ **Prob: `69.5%`** (`@1.87` | Proy: `25.0` | 🟢🟢🔴🟢🔴)\n**4. [Denver Nuggets]** `Cameron Johnson UNDER 2.5 Triples (3PM)` (`🛡️ SÓLIDO`) ➡️ **Prob: `69.4%`** (`@1.87` | Proy: `1.9` | 🟢🔴🟢🔴🟢)\n\n> 💰 **Cuota Real Combinada:** `12.23x` | **Prob. Conjunta Calibrada:** `28.5%` | **Stake:** `3.3%`"
+    },
+    {
       "deporte": "SOCCER",
       "texto": "**1. [Uruguay U20 vs Chile U20]** `Darwin Núñez OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `63.6%`** (`@1.48` | Proy: `1.01`)\n**2. [Uruguay U20 vs Chile U20]** `Maxi Araújo Anota o Asiste` (`🎯 TOP PROP`) ➡️ **Prob: `55.1%`** (`@1.71` | Proy: `0.80`)\n\n> 💰 **Cuota Combinada:** `2.53x` | **Prob. Conjunta:** `35.0%` | **Stake:** `1.0%`"
     }
   ],
   "guiones": [
+    {
+      "titulo": "🏀 #1 San Antonio Spurs @ Cleveland Cavaliers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **San Antonio Spurs** toma el mando del partido (`70.9%` Prob Calibrada vs `🟢 DvP #40 Defensa Vulnerable (118.1 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Victor Wembanyama** y el soporte en tableros/creación de **Stephon Castle** $\\rightarrow$ **Cleveland Cavaliers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Jarrett Allen**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana San Antonio Spurs (ML)` (`70.9%`)\n  • 🔥 **Suceso 2 (Eje `San Antonio Spurs`):** `Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA)` (Proy: `53.3` | `80.8%`)\n  • 🤝 **Suceso 3 (Sinergia `San Antonio Spurs`):** `Stephon Castle OVER 28.5 Pts+Reb+Ast (PRA)` (Proy: `32.0` | `72.3%`)\n  • 📡 **Suceso 4 (Persecución `Cleveland Cavaliers`):** `Jarrett Allen OVER 19.5 Pts+Reb+Ast (PRA)` (Proy: `20.4` | `54.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`35.7%`** | Cuota Est: `5.50x` | Stake: `2.6%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #2 Denver Nuggets @ Portland Trail Blazers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Denver Nuggets** toma el mando del partido (`60.0%` Prob Calibrada vs `🟡 DvP #15 Defensa Media (112.3 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Cameron Johnson** y el soporte en tableros/creación de **Nikola Jokic** $\\rightarrow$ **Portland Trail Blazers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Deni Avdija**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Denver Nuggets (ML)` (`60.0%`)\n  • 🔥 **Suceso 2 (Eje `Denver Nuggets`):** `Cameron Johnson OVER 10.5 Puntos` (Proy: `11.5` | `58.6%`)\n  • 🤝 **Suceso 3 (Sinergia `Denver Nuggets`):** `Nikola Jokic OVER 37.5 Pts+Reb+Ast (PRA)` (Proy: `40.0` | `65.0%`)\n  • 📡 **Suceso 4 (Persecución `Portland Trail Blazers`):** `Deni Avdija OVER 21.5 Puntos` (Proy: `24.2` | `68.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`27.5%`** | Cuota Est: `5.50x` | Stake: `1.4%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [San Antonio Spurs @ Cleveland Cavaliers]** `Gana San Antonio Spurs + Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA) (San Antonio Spurs) + Jarrett Allen OVER 19.5 Pts+Reb+Ast (PRA) (Cleveland Cavaliers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.7%` | **Stake Sugerido:** `2.6%`\n**2. [Denver Nuggets @ Portland Trail Blazers]** `Gana Denver Nuggets + Cameron Johnson OVER 10.5 Puntos (Denver Nuggets) + Deni Avdija OVER 21.5 Puntos (Portland Trail Blazers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `27.5%` | **Stake Sugerido:** `1.4%`",
+      "deporte": "NBA"
+    },
     {
       "titulo": "🎬 Guion Dominio NCAAB: Campbell Fighting Camels @ Duke Blue Devils",
       "valor": "1️⃣ **Hándicap:** `Duke Blue Devils -31.5` (`93.5%`)\n2️⃣ **Totales:** `Menos de 149.5 pts` (`58.3%`)\n📊 *Proyección Tempo-Free:* `Campbell Fighting Camels 67.4 - 78.3 Duke Blue Devils`",
@@ -572,6 +731,266 @@
     }
   ],
   "picks_hoy": [
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-15",
+      "duelo": "Denver Nuggets @ Portland Trail Blazers",
+      "pick_principal": "Ganador: Denver Nuggets",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "e1ef3f0baf30",
+      "equipo_a": "Denver Nuggets",
+      "equipo_b": "Portland Trail Blazers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Portland Trail Blazers:** `🟡 DvP #15 Defensa Media (112.3 PA)` | eFG `48.5%` • 3PAr `49%` • Pintura `42p` (`🎯 Lluvia 3PT Abierta`)\n> **Denver Nuggets:** `🟢 DvP #42 Defensa Vulnerable (119.2 PA)` | eFG `56.2%` • 3PAr `41%` • Pintura `51p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 235.5 pts",
+        "prob": 61.2
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "Denver Nuggets",
+        "prob": 60.0
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "Denver Nuggets -2.5",
+        "prob": 52.4
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Denver Nuggets @ Portland Trail Blazers",
+          "equipo": "Denver Nuggets",
+          "jugador": "Cameron Johnson",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png",
+          "pick": "Cameron Johnson UNDER 2.5 Triples (3PM)",
+          "probabilidad": 69.4,
+          "racha_l5": "🟢🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Cameron Johnson Menos de 2.5 Triples (3PM)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Denver Nuggets @ Portland Trail Blazers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Deni Avdija",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png",
+          "pick": "Deni Avdija OVER 21.5 Puntos",
+          "probabilidad": 68.7,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Deni Avdija Más de 21.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Denver Nuggets @ Portland Trail Blazers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Donovan Clingan",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5105565.png",
+          "pick": "Donovan Clingan OVER 9.5 Rebotes",
+          "probabilidad": 63.6,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Donovan Clingan Más de 9.5 Rebotes",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Denver Nuggets @ Portland Trail Blazers",
+          "equipo": "Denver Nuggets",
+          "jugador": "Christian Braun",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431767.png",
+          "pick": "Christian Braun OVER 16.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 58.0,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Christian Braun Más de 16.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #2 Denver Nuggets @ Portland Trail Blazers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Denver Nuggets** toma el mando del partido (`60.0%` Prob Calibrada vs `🟡 DvP #15 Defensa Media (112.3 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Cameron Johnson** y el soporte en tableros/creación de **Nikola Jokic** $\\rightarrow$ **Portland Trail Blazers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Deni Avdija**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Denver Nuggets (ML)` (`60.0%`)\n  • 🔥 **Suceso 2 (Eje `Denver Nuggets`):** `Cameron Johnson OVER 10.5 Puntos` (Proy: `11.5` | `58.6%`)\n  • 🤝 **Suceso 3 (Sinergia `Denver Nuggets`):** `Nikola Jokic OVER 37.5 Pts+Reb+Ast (PRA)` (Proy: `40.0` | `65.0%`)\n  • 📡 **Suceso 4 (Persecución `Portland Trail Blazers`):** `Deni Avdija OVER 21.5 Puntos` (Proy: `24.2` | `68.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`27.5%`** | Cuota Est: `5.50x` | Stake: `1.4%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [San Antonio Spurs @ Cleveland Cavaliers]** `Gana San Antonio Spurs + Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA) (San Antonio Spurs) + Jarrett Allen OVER 19.5 Pts+Reb+Ast (PRA) (Cleveland Cavaliers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.7%` | **Stake Sugerido:** `2.6%`\n**2. [Denver Nuggets @ Portland Trail Blazers]** `Gana Denver Nuggets + Cameron Johnson OVER 10.5 Puntos (Denver Nuggets) + Deni Avdija OVER 21.5 Puntos (Portland Trail Blazers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `27.5%` | **Stake Sugerido:** `1.4%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Portland Trail Blazers: +1.5 pts",
+        "linea_2": "Altas / Bajas: 232.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-15 08:00:04"
+      },
+      "fecha_corta": "15 Dic",
+      "hora_partido": "10:00 PM CST",
+      "fecha_hora": "15 Dic • 10:00 PM CST",
+      "commence_utc": "2026-12-16T04:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-15",
+      "duelo": "San Antonio Spurs @ Cleveland Cavaliers",
+      "pick_principal": "Ganador: San Antonio Spurs",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "fa7aecc92fde",
+      "equipo_a": "San Antonio Spurs",
+      "equipo_b": "Cleveland Cavaliers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Cleveland Cavaliers:** `🟢 DvP #40 Defensa Vulnerable (118.1 PA)` | eFG `50.0%` • 3PAr `43%` • Pintura `49p` (`⚖️ Zonas Balanceadas`)\n> **San Antonio Spurs:** `🔴 DvP #2 Muro Defensivo (105.3 PA)` | eFG `53.5%` • 3PAr `42%` • Pintura `45p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "San Antonio Spurs",
+        "prob": 70.9
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 223.5 pts",
+        "prob": 56.3
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "San Antonio Spurs -5.5",
+        "prob": 55.4
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+          "equipo": "San Antonio Spurs",
+          "jugador": "Victor Wembanyama",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png",
+          "pick": "Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 80.8,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Victor Wembanyama Más de 47.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+          "equipo": "San Antonio Spurs",
+          "jugador": "Devin Vassell",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4395630.png",
+          "pick": "Devin Vassell OVER 1.5 Triples (3PM)",
+          "probabilidad": 73.2,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/9",
+          "badge_floor": "🛡️ SÓLIDO 7/9",
+          "pick_amigable": "Devin Vassell Más de 1.5 Triples (3PM)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+          "equipo": "Cleveland Cavaliers",
+          "jugador": "Donovan Mitchell",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png",
+          "pick": "Donovan Mitchell UNDER 27.5 Puntos",
+          "probabilidad": 69.5,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/7",
+          "badge_floor": "",
+          "pick_amigable": "Donovan Mitchell Menos de 27.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+          "equipo": "Cleveland Cavaliers",
+          "jugador": "James Harden",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3992.png",
+          "pick": "James Harden UNDER 28.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 62.1,
+          "racha_l5": "🔴🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/6",
+          "badge_floor": "",
+          "pick_amigable": "James Harden Menos de 28.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #1 San Antonio Spurs @ Cleveland Cavaliers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **San Antonio Spurs** toma el mando del partido (`70.9%` Prob Calibrada vs `🟢 DvP #40 Defensa Vulnerable (118.1 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Victor Wembanyama** y el soporte en tableros/creación de **Stephon Castle** $\\rightarrow$ **Cleveland Cavaliers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Jarrett Allen**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana San Antonio Spurs (ML)` (`70.9%`)\n  • 🔥 **Suceso 2 (Eje `San Antonio Spurs`):** `Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA)` (Proy: `53.3` | `80.8%`)\n  • 🤝 **Suceso 3 (Sinergia `San Antonio Spurs`):** `Stephon Castle OVER 28.5 Pts+Reb+Ast (PRA)` (Proy: `32.0` | `72.3%`)\n  • 📡 **Suceso 4 (Persecución `Cleveland Cavaliers`):** `Jarrett Allen OVER 19.5 Pts+Reb+Ast (PRA)` (Proy: `20.4` | `54.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`35.7%`** | Cuota Est: `5.50x` | Stake: `2.6%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [San Antonio Spurs @ Cleveland Cavaliers]** `Gana San Antonio Spurs + Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA) (San Antonio Spurs) + Jarrett Allen OVER 19.5 Pts+Reb+Ast (PRA) (Cleveland Cavaliers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.7%` | **Stake Sugerido:** `2.6%`\n**2. [Denver Nuggets @ Portland Trail Blazers]** `Gana Denver Nuggets + Cameron Johnson OVER 10.5 Puntos (Denver Nuggets) + Deni Avdija OVER 21.5 Puntos (Portland Trail Blazers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `27.5%` | **Stake Sugerido:** `1.4%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Cleveland Cavaliers: +4.5 pts",
+        "linea_2": "Altas / Bajas: 224.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-15 08:00:04"
+      },
+      "fecha_corta": "15 Dic",
+      "hora_partido": "7:00 PM CST",
+      "fecha_hora": "15 Dic • 7:00 PM CST",
+      "commence_utc": "2026-12-16T01:00:00Z"
+    },
     {
       "deporte": "NHL",
       "liga": "NHL",
@@ -2385,8 +2804,88 @@
       "linea_2": "Altas / Bajas: 224.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-15 08:00:04",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+          "equipo": "San Antonio Spurs",
+          "jugador": "Victor Wembanyama",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png",
+          "pick": "Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 80.8,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Victor Wembanyama Más de 47.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+          "equipo": "San Antonio Spurs",
+          "jugador": "Devin Vassell",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4395630.png",
+          "pick": "Devin Vassell OVER 1.5 Triples (3PM)",
+          "probabilidad": 73.2,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/9",
+          "badge_floor": "🛡️ SÓLIDO 7/9",
+          "pick_amigable": "Devin Vassell Más de 1.5 Triples (3PM)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+          "equipo": "Cleveland Cavaliers",
+          "jugador": "Donovan Mitchell",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png",
+          "pick": "Donovan Mitchell UNDER 27.5 Puntos",
+          "probabilidad": 69.5,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/7",
+          "badge_floor": "",
+          "pick_amigable": "Donovan Mitchell Menos de 27.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+          "equipo": "Cleveland Cavaliers",
+          "jugador": "James Harden",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3992.png",
+          "pick": "James Harden UNDER 28.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 62.1,
+          "racha_l5": "🔴🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/6",
+          "badge_floor": "",
+          "pick_amigable": "James Harden Menos de 28.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #1 San Antonio Spurs @ Cleveland Cavaliers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **San Antonio Spurs** toma el mando del partido (`70.9%` Prob Calibrada vs `🟢 DvP #40 Defensa Vulnerable (118.1 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Victor Wembanyama** y el soporte en tableros/creación de **Stephon Castle** $\\rightarrow$ **Cleveland Cavaliers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Jarrett Allen**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana San Antonio Spurs (ML)` (`70.9%`)\n  • 🔥 **Suceso 2 (Eje `San Antonio Spurs`):** `Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA)` (Proy: `53.3` | `80.8%`)\n  • 🤝 **Suceso 3 (Sinergia `San Antonio Spurs`):** `Stephon Castle OVER 28.5 Pts+Reb+Ast (PRA)` (Proy: `32.0` | `72.3%`)\n  • 📡 **Suceso 4 (Persecución `Cleveland Cavaliers`):** `Jarrett Allen OVER 19.5 Pts+Reb+Ast (PRA)` (Proy: `20.4` | `54.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`35.7%`** | Cuota Est: `5.50x` | Stake: `2.6%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [San Antonio Spurs @ Cleveland Cavaliers]** `Gana San Antonio Spurs + Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA) (San Antonio Spurs) + Jarrett Allen OVER 19.5 Pts+Reb+Ast (PRA) (Cleveland Cavaliers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.7%` | **Stake Sugerido:** `2.6%`\n**2. [Denver Nuggets @ Portland Trail Blazers]** `Gana Denver Nuggets + Cameron Johnson OVER 10.5 Puntos (Denver Nuggets) + Deni Avdija OVER 21.5 Puntos (Portland Trail Blazers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `27.5%` | **Stake Sugerido:** `1.4%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "15 Dic",
       "hora_partido": "7:00 PM CST",
@@ -2408,8 +2907,88 @@
       "linea_2": "Altas / Bajas: 232.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-15 08:00:04",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Denver Nuggets @ Portland Trail Blazers",
+          "equipo": "Denver Nuggets",
+          "jugador": "Cameron Johnson",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png",
+          "pick": "Cameron Johnson UNDER 2.5 Triples (3PM)",
+          "probabilidad": 69.4,
+          "racha_l5": "🟢🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Cameron Johnson Menos de 2.5 Triples (3PM)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Denver Nuggets @ Portland Trail Blazers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Deni Avdija",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png",
+          "pick": "Deni Avdija OVER 21.5 Puntos",
+          "probabilidad": 68.7,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Deni Avdija Más de 21.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Denver Nuggets @ Portland Trail Blazers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Donovan Clingan",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5105565.png",
+          "pick": "Donovan Clingan OVER 9.5 Rebotes",
+          "probabilidad": 63.6,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Donovan Clingan Más de 9.5 Rebotes",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Denver Nuggets @ Portland Trail Blazers",
+          "equipo": "Denver Nuggets",
+          "jugador": "Christian Braun",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431767.png",
+          "pick": "Christian Braun OVER 16.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 58.0,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Christian Braun Más de 16.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #2 Denver Nuggets @ Portland Trail Blazers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Denver Nuggets** toma el mando del partido (`60.0%` Prob Calibrada vs `🟡 DvP #15 Defensa Media (112.3 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Cameron Johnson** y el soporte en tableros/creación de **Nikola Jokic** $\\rightarrow$ **Portland Trail Blazers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Deni Avdija**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Denver Nuggets (ML)` (`60.0%`)\n  • 🔥 **Suceso 2 (Eje `Denver Nuggets`):** `Cameron Johnson OVER 10.5 Puntos` (Proy: `11.5` | `58.6%`)\n  • 🤝 **Suceso 3 (Sinergia `Denver Nuggets`):** `Nikola Jokic OVER 37.5 Pts+Reb+Ast (PRA)` (Proy: `40.0` | `65.0%`)\n  • 📡 **Suceso 4 (Persecución `Portland Trail Blazers`):** `Deni Avdija OVER 21.5 Puntos` (Proy: `24.2` | `68.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`27.5%`** | Cuota Est: `5.50x` | Stake: `1.4%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [San Antonio Spurs @ Cleveland Cavaliers]** `Gana San Antonio Spurs + Victor Wembanyama OVER 47.5 Pts+Reb+Ast (PRA) (San Antonio Spurs) + Jarrett Allen OVER 19.5 Pts+Reb+Ast (PRA) (Cleveland Cavaliers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.7%` | **Stake Sugerido:** `2.6%`\n**2. [Denver Nuggets @ Portland Trail Blazers]** `Gana Denver Nuggets + Cameron Johnson OVER 10.5 Puntos (Denver Nuggets) + Deni Avdija OVER 21.5 Puntos (Portland Trail Blazers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `27.5%` | **Stake Sugerido:** `1.4%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "15 Dic",
       "hora_partido": "10:00 PM CST",
@@ -3994,6 +4573,116 @@
   ],
   "historial": [
     {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-14",
+      "duelo": "New Orleans Pelicans @ Los Angeles Lakers",
+      "pick_principal": "Ganador: Los Angeles Lakers",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-14",
+      "duelo": "Minnesota Timberwolves @ Utah Jazz",
+      "pick_principal": "Ganador: Utah Jazz",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-14",
+      "duelo": "Atlanta Hawks @ Phoenix Suns",
+      "pick_principal": "Ganador: Phoenix Suns",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-14",
+      "duelo": "New York Knicks @ Houston Rockets",
+      "pick_principal": "Ganador: Houston Rockets",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-14",
+      "duelo": "Golden State Warriors @ Memphis Grizzlies",
+      "pick_principal": "Ganador: Memphis Grizzlies",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-14",
+      "duelo": "Milwaukee Bucks @ Dallas Mavericks",
+      "pick_principal": "Ganador: Dallas Mavericks",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-14",
+      "duelo": "Miami Heat @ Chicago Bulls",
+      "pick_principal": "Ganador: Miami Heat",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-14",
+      "duelo": "Washington Wizards @ Boston Celtics",
+      "pick_principal": "Ganador: Boston Celtics",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-14",
+      "duelo": "Philadelphia 76ers @ Orlando Magic",
+      "pick_principal": "Ganador: Orlando Magic",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-14",
+      "duelo": "Brooklyn Nets @ Detroit Pistons",
+      "pick_principal": "Ganador: Detroit Pistons",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-14",
+      "duelo": "Toronto Raptors @ Charlotte Hornets",
+      "pick_principal": "Ganador: Charlotte Hornets",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
       "deporte": "NHL",
       "liga": "NHL",
       "fecha": "2026-12-14",
@@ -4682,116 +5371,6 @@
       "cuota": 1.91,
       "estado": "Ganado",
       "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-12",
-      "duelo": "Clemson Tigers @ TCU Horned Frogs",
-      "pick_principal": "Hándicap (Spread): Clemson Tigers +9.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-12",
-      "duelo": "Seton Hall Pirates @ Rutgers Scarlet Knights",
-      "pick_principal": "Totales (Altas/Bajas): Más de 139.5 pts",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-12",
-      "duelo": "Kansas City Roos @ Southeast Missouri State Redhawks",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 147.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-12",
-      "duelo": "San Francisco Dons @ Fresno State Bulldogs",
-      "pick_principal": "Moneyline (Ganador): Fresno State Bulldogs ML",
-      "cuota": 1.63,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "MAC",
-      "fecha": "2026-12-12",
-      "duelo": "Massachusetts Minutemen @ Kent State Golden Flashes",
-      "pick_principal": "Hándicap (Spread): Kent State Golden Flashes -5.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Big Ten",
-      "fecha": "2026-12-12",
-      "duelo": "Northwestern Wildcats @ Michigan Wolverines",
-      "pick_principal": "Hándicap (Spread): Northwestern Wildcats +17.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-12",
-      "duelo": "Winthrop Eagles @ Utah State Aggies",
-      "pick_principal": "Hándicap (Spread): Winthrop Eagles +31.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-12",
-      "duelo": "Kansas Jayhawks @ UConn Huskies",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 148.5 pts",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-12",
-      "duelo": "Missouri Tigers @ Nebraska Cornhuskers",
-      "pick_principal": "Totales (Altas/Bajas): Más de 149.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-12",
-      "duelo": "Miami Hurricanes @ Texas Longhorns",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 153.5 pts",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-12",
-      "duelo": "Cal State Fullerton Titans @ BYU Cougars",
-      "pick_principal": "Hándicap (Spread): Cal State Fullerton Titans +22.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
     }
   ]
 }
