@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 01:12 CST",
+  "updated_at": "2026-12-15 04:42 CST",
   "fecha_operativa": "2026-12-15",
   "kpis": {
     "ganados": 637,
@@ -9,7 +9,7 @@
     "unidades_netas": -139.99,
     "roi_global": -12.5,
     "picks_hoy": 0,
-    "aperturas_activas": 16,
+    "aperturas_activas": 17,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
@@ -18,8 +18,8 @@
     "props_true_floor_hit_rate": 53.8,
     "props_nfl_hit_rate": 58.4,
     "props_nfl_true_floor_hit_rate": 100.0,
-    "props_soccer_hit_rate": 43.8,
-    "props_soccer_true_floor_hit_rate": 71.1
+    "props_soccer_hit_rate": 44.4,
+    "props_soccer_true_floor_hit_rate": 71.8
   },
   "props_calibracion_nba": {
     "auditados": 267,
@@ -90,28 +90,28 @@
     }
   },
   "props_calibracion_soccer": {
-    "auditados": 242,
-    "ganados": 106,
-    "perdidos": 136,
-    "push": 14,
-    "hit_rate_pct": 43.8,
-    "unidades": -85.33,
-    "roi_pct": -35.3,
+    "auditados": 252,
+    "ganados": 112,
+    "perdidos": 140,
+    "push": 16,
+    "hit_rate_pct": 44.4,
+    "unidades": -84.74,
+    "roi_pct": -33.6,
     "true_floor": {
-      "auditados": 38,
-      "ganados": 27,
+      "auditados": 39,
+      "ganados": 28,
       "perdidos": 11,
-      "hit_rate_pct": 71.1,
-      "unidades": -4.67,
-      "roi_pct": -12.3
+      "hit_rate_pct": 71.8,
+      "unidades": -4.45,
+      "roi_pct": -11.4
     },
     "mercados": {
       "sot_05": {
         "label": "🎯 Tiros al Arco 0.5+",
-        "ganados": 90,
-        "total": 167,
-        "pct": 53.9,
-        "unidades": -47.59
+        "ganados": 94,
+        "total": 172,
+        "pct": 54.7,
+        "unidades": -47.27
       },
       "sot_15": {
         "label": "🎯 Tiros al Arco 1.5+",
@@ -122,17 +122,17 @@
       },
       "goal_or_assist": {
         "label": "🤝 Anota o Asiste",
-        "ganados": 8,
-        "total": 28,
-        "pct": 28.6,
-        "unidades": -11.82
+        "ganados": 9,
+        "total": 29,
+        "pct": 31.0,
+        "unidades": -11.15
       },
       "anytime_goal": {
         "label": "⚽ Anota Gol",
-        "ganados": 8,
-        "total": 47,
-        "pct": 17.0,
-        "unidades": -25.92
+        "ganados": 9,
+        "total": 51,
+        "pct": 17.6,
+        "unidades": -26.32
       }
     },
     "cubetas": {
@@ -142,9 +142,9 @@
         "pct": 46.3
       },
       "75-79%": {
-        "ganados": 19,
-        "total": 24,
-        "pct": 79.2
+        "ganados": 21,
+        "total": 26,
+        "pct": 80.8
       },
       "80%+": {
         "ganados": 16,
@@ -391,10 +391,104 @@
       "unidades": -122.98
     }
   ],
-  "diamantes": [],
-  "props": [],
-  "props_resumenes": [],
-  "guiones": [],
+  "diamantes": [
+    {
+      "deporte": "SOCCER",
+      "titulo": "🛡️ CYPHER AI SOCCER: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-15)",
+      "descripcion": "El **Filtro Maestro de Francotirador V11.1** bloqueó el Boleto Diamante de hoy: ningún partido combinó **cuota >= `1.55`, `+EV` real, piernas frescas y sin RLM en contra**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay Principal hoy. Revisa los **Player Props (Tiros al Arco / G+A / Gol)** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radar Informativo (Solo Referencia Estadística)",
+          "valor": "• **Mejor Ambos Anotan:** `Uruguay U20 vs Chile U20` ➡️ **SÍ** (`54.8%`)\n• **Mejor Línea de Goles:** `Uruguay U20 vs Chile U20` ➡️ **Más de 1.5 Goles** (`71.8%`)"
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "deporte": "SOCCER",
+      "partido": "Uruguay U20 vs Chile U20",
+      "equipo": "Chile U20",
+      "jugador": "Chile U20",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Chile U20 OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Chile U20 Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Uruguay U20 vs Chile U20",
+      "equipo": "Chile U20",
+      "jugador": "Chile U20",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Chile U20 OVER 2.5 Remates a Puerta",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Chile U20 Más de 2.5 Remates a Puerta"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Uruguay U20 vs Chile U20",
+      "equipo": "Uruguay U20",
+      "jugador": "Darwin Núñez",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/271788.png",
+      "pick": "Darwin Núñez OVER 0.5 Tiros al Arco",
+      "probabilidad": 63.6,
+      "racha_l5": "3G/2A/7SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.48,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Darwin Núñez Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.01
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Uruguay U20 vs Chile U20",
+      "equipo": "Uruguay U20",
+      "jugador": "Maxi Araújo",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/287025.png",
+      "pick": "Maxi Araújo Anota o Asiste",
+      "probabilidad": 55.1,
+      "racha_l5": "4G/1A/4SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.71,
+      "badge_floor": "🔥 G+A",
+      "pick_amigable": "Maxi Araújo Anota o Asiste",
+      "proyeccion": 0.8
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "SOCCER",
+      "texto": "**1. [Uruguay U20 vs Chile U20]** `Darwin Núñez OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `63.6%`** (`@1.48` | Proy: `1.01`)\n**2. [Uruguay U20 vs Chile U20]** `Maxi Araújo Anota o Asiste` (`🎯 TOP PROP`) ➡️ **Prob: `55.1%`** (`@1.71` | Proy: `0.80`)\n\n> 💰 **Cuota Combinada:** `2.53x` | **Prob. Conjunta:** `35.0%` | **Stake:** `1.0%`"
+    }
+  ],
+  "guiones": [
+    {
+      "titulo": "⚽ #1 Uruguay U20 vs Chile U20 — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Uruguay U20** monopoliza la posesión y el ritmo (`1.41 xG`) $\\rightarrow$ Genera volumen directo para **Darwin Núñez** $\\rightarrow$ Rompe el cerrojo mientras **Chile U20** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Uruguay U20 o Empate)` (`71.4%`)\n  • 🎯 **Suceso 2 (Punta `Uruguay U20`):** `Darwin Núñez OVER 0.5 Tiros al Arco` (`63.6%`)\n  • ⚽ **Suceso 3 (Pegada `Uruguay U20`):** `Maxi Araújo Anota o Asiste` (`55.1%`)\n  • 🟨 **Suceso 4 (Desgaste `Chile U20`):** `Chile U20 OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.8%`** | Cuota Est: `5.10x` | Stake: `1.4%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+      "valor": "**1. [Uruguay U20 vs Chile U20]** `1X (Uruguay U20 o Empate) + Darwin Núñez OVER 0.5 Tiros al Arco + Maxi Araújo Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.8%` | **Stake Sugerido:** `1.4%`",
+      "deporte": "SOCCER"
+    }
+  ],
   "picks_hoy": [],
   "aperturas": [
     {
@@ -764,6 +858,109 @@
       "hora_partido": "7:15 PM CST",
       "fecha_hora": "21 Dic • 7:15 PM CST",
       "commence_utc": "2026-12-22T01:15:00Z"
+    },
+    {
+      "id": "28471fb3023c",
+      "deporte": "SOCCER",
+      "liga": "Friendlies",
+      "fecha": "2026-12-15",
+      "duelo": "Uruguay U20 vs Chile U20",
+      "equipo_a": "Uruguay U20",
+      "equipo_b": "Chile U20",
+      "separador": "vs",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
+      "linea_1": "Ganador (Local / Empate / Visita): 1.00 / 1.00 / 1.00",
+      "linea_2": "Altas / Bajas 2.5 goles: 1.00 / 1.00",
+      "casino": "Pinnacle / Consenso",
+      "captura": "2026-12-15 04:30:50",
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Uruguay U20 vs Chile U20",
+          "equipo": "Chile U20",
+          "jugador": "Chile U20",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Chile U20 OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Chile U20 Más de 0.5 Goles (Anota Gol)",
+          "lado": "ALL"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Uruguay U20 vs Chile U20",
+          "equipo": "Chile U20",
+          "jugador": "Chile U20",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Chile U20 OVER 2.5 Remates a Puerta",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Chile U20 Más de 2.5 Remates a Puerta",
+          "lado": "ALL"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Uruguay U20 vs Chile U20",
+          "equipo": "Uruguay U20",
+          "jugador": "Darwin Núñez",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/271788.png",
+          "pick": "Darwin Núñez OVER 0.5 Tiros al Arco",
+          "probabilidad": 63.6,
+          "racha_l5": "3G/2A/7SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.48,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Darwin Núñez Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.01,
+          "lado": "ALL"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Uruguay U20 vs Chile U20",
+          "equipo": "Uruguay U20",
+          "jugador": "Maxi Araújo",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/287025.png",
+          "pick": "Maxi Araújo Anota o Asiste",
+          "probabilidad": 55.1,
+          "racha_l5": "4G/1A/4SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.71,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Maxi Araújo Anota o Asiste",
+          "proyeccion": 0.8,
+          "lado": "ALL"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #1 Uruguay U20 vs Chile U20 — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Uruguay U20** monopoliza la posesión y el ritmo (`1.41 xG`) $\\rightarrow$ Genera volumen directo para **Darwin Núñez** $\\rightarrow$ Rompe el cerrojo mientras **Chile U20** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Uruguay U20 o Empate)` (`71.4%`)\n  • 🎯 **Suceso 2 (Punta `Uruguay U20`):** `Darwin Núñez OVER 0.5 Tiros al Arco` (`63.6%`)\n  • ⚽ **Suceso 3 (Pegada `Uruguay U20`):** `Maxi Araújo Anota o Asiste` (`55.1%`)\n  • 🟨 **Suceso 4 (Desgaste `Chile U20`):** `Chile U20 OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.8%`** | Cuota Est: `5.10x` | Stake: `1.4%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Uruguay U20 vs Chile U20]** `1X (Uruguay U20 o Empate) + Darwin Núñez OVER 0.5 Tiros al Arco + Maxi Araújo Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.8%` | **Stake Sugerido:** `1.4%`",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": null,
+      "fecha_corta": "15 Dic",
+      "hora_partido": "",
+      "fecha_hora": "15 Dic",
+      "commence_utc": ""
     }
   ],
   "historial": [
