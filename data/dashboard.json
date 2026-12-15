@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 17:12 CST",
+  "updated_at": "2026-12-14 18:12 CST",
   "fecha_operativa": "2026-12-14",
   "kpis": {
     "ganados": 637,
@@ -8,15 +8,15 @@
     "win_rate": 57.1,
     "unidades_netas": -139.99,
     "roi_global": -12.5,
-    "picks_hoy": 25,
+    "picks_hoy": 26,
     "aperturas_activas": 48,
-    "props_true_floor_hoy": 4,
+    "props_true_floor_hoy": 5,
     "props_true_floor_nba_hoy": 3,
-    "props_true_floor_nfl_hoy": 0,
+    "props_true_floor_nfl_hoy": 1,
     "props_true_floor_soccer_hoy": 1,
     "props_nba_hit_rate": 52.8,
     "props_true_floor_hit_rate": 53.8,
-    "props_nfl_hit_rate": 57.1,
+    "props_nfl_hit_rate": 58.4,
     "props_nfl_true_floor_hit_rate": 100.0,
     "props_soccer_hit_rate": 43.8,
     "props_soccer_true_floor_hit_rate": 71.1
@@ -56,36 +56,36 @@
     }
   },
   "props_calibracion_nfl": {
-    "auditados": 98,
-    "ganados": 56,
-    "perdidos": 42,
+    "auditados": 149,
+    "ganados": 87,
+    "perdidos": 62,
     "push": 0,
-    "hit_rate_pct": 57.1,
-    "unidades": 7.76,
-    "roi_pct": 7.9,
+    "hit_rate_pct": 58.4,
+    "unidades": 14.73,
+    "roi_pct": 9.9,
     "true_floor": {
-      "auditados": 3,
-      "ganados": 3,
+      "auditados": 6,
+      "ganados": 6,
       "perdidos": 0,
       "hit_rate_pct": 100.0,
-      "unidades": 2.61,
+      "unidades": 5.22,
       "roi_pct": 87.0
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 6,
-        "total": 12,
-        "pct": 50.0
+        "ganados": 13,
+        "total": 22,
+        "pct": 59.1
       },
       "75-79%": {
-        "ganados": 6,
-        "total": 7,
-        "pct": 85.7
+        "ganados": 7,
+        "total": 10,
+        "pct": 70.0
       },
       "80%+": {
-        "ganados": 3,
-        "total": 8,
-        "pct": 37.5
+        "ganados": 9,
+        "total": 15,
+        "pct": 60.0
       }
     }
   },
@@ -429,6 +429,26 @@
       ]
     },
     {
+      "deporte": "NFL",
+      "titulo": "💎 NFL CYPHER AI: FILTRO MAESTRO 'PICKS DIAMANTE' (2026-12-14)",
+      "descripcion": "Selección institucional de **Francotirador V11.0 (Cero Relleno)**. Solo aparecen partidos que superaron **EPA Filtrado 60/40 SOS, Clima en Vivo, Árbitro, Regresos, Candado GTD y Escudo RLM Semanal**.",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 BALA DE PLATA ÚNICA: APUESTA DIRECTA BLINDADA (1 SELECCIÓN)",
+          "valor": "**1. PIT @ JAX** — `💎💎 DIAMANTE ÉLITE (Grado A)`\n> 🎯 **Pick Diamante:** `Gana JAX (ML)` (`61.4%` Prob Calibrada | Cuota: `1.91`)\n> 🛡️ **Auditoría 3 Compuertas:** Correlated MC `61.4%` | Titulares 100% Sanos\n> ⭐ **Prop Ancla del Juego:** `JAX: QB T.Lawrence OVER 232.5 Yds Pase (Proy: 268.2 | Prob: 76.5%)`"
+        },
+        {
+          "titulo": "💰 Matemática del Boleto Diamante",
+          "valor": "> **Cuota Total:** `1.91x`\n> **Probabilidad Conjunta Real:** `61.4%`\n> **Stake Institucional Sugerido:** `3.4%` del Bankroll *(Se recomienda jugar también cada Bala de Plata en derecho)*"
+        },
+        {
+          "titulo": "📌 Radares Especiales de la Jornada (Líderes por Mercado)",
+          "valor": "• **Hándicap Más Sólido:** `PIT @ JAX` ➡️ **PIT +5.5** (`52.5%`)\n• **Total Más Sólido (O/U):** `PIT @ JAX` ➡️ **MÁS DE (Over) 37.5** (`55.8%`)"
+        }
+      ]
+    },
+    {
       "deporte": "NHL",
       "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NHL — 2026-12-14",
       "descripcion": "Selección de máxima ventaja matemática en mercados **Draftea** (2 jugada(s) élite).",
@@ -505,6 +525,22 @@
       "ratio_l10": "5/6",
       "badge_floor": "🔒 TRUE FLOOR 5/6",
       "pick_amigable": "Austin Reaves Más de 1.5 Triples (3PM)"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "PIT @ JAX",
+      "equipo": "JAX",
+      "jugador": "QB T.Lawrence",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB T.Lawrence OVER 232.5 Yds Pase",
+      "probabilidad": 76.5,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": true,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🔒 TRUE FLOOR 6/8",
+      "pick_amigable": "QB T.Lawrence Más de 232.5 Yds Pase"
     },
     {
       "deporte": "NBA",
@@ -923,6 +959,22 @@
       "pick_amigable": "Matas Buzelis Más de 1.5 Triples (3PM)"
     },
     {
+      "deporte": "NFL",
+      "partido": "PIT @ JAX",
+      "equipo": "JAX",
+      "jugador": "WR J.Meyers",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR J.Meyers OVER 53.5 Yds Rec",
+      "probabilidad": 67.6,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "WR J.Meyers Más de 53.5 Yds Rec"
+    },
+    {
       "deporte": "NBA",
       "partido": "Golden State Warriors @ Memphis Grizzlies",
       "equipo": "Golden State Warriors",
@@ -1131,6 +1183,22 @@
       "pick_amigable": "Trae Young Menos de 29.5 Pts+Reb+Ast (PRA)"
     },
     {
+      "deporte": "NFL",
+      "partido": "PIT @ JAX",
+      "equipo": "PIT",
+      "jugador": "QB A.Rodgers",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB A.Rodgers OVER 182.5 Yds Pase",
+      "probabilidad": 63.6,
+      "racha_l5": "🟢🟢🔴🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "QB A.Rodgers Más de 182.5 Yds Pase"
+    },
+    {
       "deporte": "NBA",
       "partido": "New Orleans Pelicans @ Los Angeles Lakers",
       "equipo": "New Orleans Pelicans",
@@ -1307,6 +1375,22 @@
       "pick_amigable": "Collin Gillespie Más de 1.5 Triples (3PM)"
     },
     {
+      "deporte": "NFL",
+      "partido": "PIT @ JAX",
+      "equipo": "PIT",
+      "jugador": "WR G.Bernard",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR G.Bernard OVER 26.5 Yds Rec",
+      "probabilidad": 54.9,
+      "racha_l5": "🟢🔴🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "WR G.Bernard Más de 26.5 Yds Rec"
+    },
+    {
       "deporte": "NBA",
       "partido": "Philadelphia 76ers @ Orlando Magic",
       "equipo": "Philadelphia 76ers",
@@ -1425,6 +1509,10 @@
       "texto": "**1. [Atlanta Hawks]** `Nickeil Alexander-Walker OVER 16.5 Puntos` (`🔒 TRUE FLOOR`) ➡️ **Prob: `83.0%`** (`@1.87` | Proy: `20.7` | 🟢🔴🟢🟢🟢)\n**2. [Los Angeles Lakers]** `Austin Reaves OVER 1.5 Triples (3PM)` (`🔒 TRUE FLOOR`) ➡️ **Prob: `76.6%`** (`@1.87` | Proy: `2.8` | 🟢🟢🟢🟢🔴)\n**3. [Orlando Magic]** `Desmond Bane OVER 18.5 Puntos` (`🔒 TRUE FLOOR`) ➡️ **Prob: `75.3%`** (`@1.87` | Proy: `21.9` | 🟢🟢🟢🟢🟢)\n\n> 💰 **Cuota Real Combinada:** `6.54x` | **Prob. Conjunta Calibrada:** `47.9%` | **Stake:** `5.0%`"
     },
     {
+      "deporte": "NFL",
+      "texto": "**1. [JAX]** `QB T.Lawrence OVER 232.5 Yds Pase` (`🔒 TRUE FLOOR`) ➡️ **Prob: `76.5%`** (`@1.87` | Proy: `268.2` | 🟢🟢🟢🟢🔴)\n**2. [JAX]** `WR J.Meyers OVER 53.5 Yds Rec` (`🛡️ SÓLIDO`) ➡️ **Prob: `67.6%`** (`@1.87` | Proy: `62.7` | 🟢🔴🟢🟢🟢)\n**3. [PIT]** `QB A.Rodgers OVER 182.5 Yds Pase` (`🛡️ SÓLIDO`) ➡️ **Prob: `63.6%`** (`@1.87` | Proy: `197.6` | 🟢🟢🔴🔴🟢)\n**4. [PIT]** `WR G.Bernard OVER 26.5 Yds Rec` (`🛡️ SÓLIDO`) ➡️ **Prob: `54.9%`** (`@1.87` | Proy: `29.1` | 🟢🔴🟢🟢🔴)\n\n> 💰 **Cuota Real Combinada:** `12.23x` | **Prob. Conjunta Calibrada:** `18.0%` | **Stake:** `1.6%`"
+    },
+    {
       "deporte": "SOCCER",
       "texto": "**1. [Juventus vs Monza]** `Gustavo Varela OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `77.6%`** (`@1.22` | Proy: `1.50`)\n**2. [Juventus vs Monza]** `Edon Zhegrova OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `83.6%`** (`@1.22` | Proy: `1.81`)\n**3. [Atalanta vs Genoa]** `Nikola Krstovic OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `77.4%`** (`@1.22` | Proy: `1.49`)\n**4. [Espanyol vs Celta Vigo]** `Pablo Durán OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `68.1%`** (`@1.38` | Proy: `1.14`)\n\n> 💰 **Cuota Combinada:** `2.51x` | **Prob. Conjunta:** `34.2%` | **Stake:** `1.0%`"
     }
@@ -1494,6 +1582,16 @@
       "titulo": "🎬 Guion Dominio NCAAB: Stetson Hatters @ Cincinnati Bearcats",
       "valor": "1️⃣ **Hándicap:** `Cincinnati Bearcats -29.5` (`91.6%`)\n2️⃣ **Totales:** `Menos de 146.5 pts` (`56.3%`)\n📊 *Proyección Tempo-Free:* `Stetson Hatters 66.8 - 77.5 Cincinnati Bearcats`",
       "deporte": "NCAAB"
+    },
+    {
+      "titulo": "🏈 #1 PIT @ JAX — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **JAX** toma el control del marcador (`61.4%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB JAX** (`DvP Tierra #1`) $\\rightarrow$ **PIT** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB A.Rodgers**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana JAX (ML)` (`61.4%`)\n  • 🏃 **Suceso 2 (Reloj `JAX`):** `RB JAX OVER 49.5 Yds Tierra` (Proy: `58.0` | `62.5%`)\n  • 🎯 **Suceso 3 (Aire `JAX`):** `QB T.Lawrence OVER 232.5 Yds Pase` (Proy: `268.2` | `76.5%`)\n  • 📡 **Suceso 4 (Persecución `PIT`):** `QB A.Rodgers OVER 182.5 Yds Pase` (Proy: `197.6` | `63.6%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.0%`** | Cuota Est: `5.50x` | Stake: `1.6%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [PIT @ JAX]** `Gana JAX + RB JAX OVER 49.5 Yds Tierra (JAX) + QB A.Rodgers OVER 182.5 Yds Pase (PIT)`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.0%` | **Stake Sugerido:** `1.6%`",
+      "deporte": "NFL"
     },
     {
       "titulo": "🎬 Guion Lluvia de Goles Draftea: UTA @ COL",
@@ -2916,6 +3014,136 @@
       "hora_partido": "6:00 PM CST",
       "fecha_hora": "14 Dic • 6:00 PM CST",
       "commence_utc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-14",
+      "duelo": "PIT @ JAX",
+      "pick_principal": "Ganador: JAX",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "9db9ad5ac54b",
+      "equipo_a": "PIT",
+      "equipo_b": "JAX",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (37.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MÁS DE (Over)` (`55.8%` | Cuota: `1.91`) *(Ap: `42.0`)*\n> **Proyección V11.0:** `42.5` pts (`PIT: 18.8` - `JAX: 23.6`)\n> 📈 **Hit Rate Over 37.5 (L5):** `50%` (`PIT:` 🔴🟢🔴🔴🔴 | `JAX:` 🟢🟢🟢🟢🔴)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "JAX",
+        "prob": 61.4
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 37.5 pts",
+        "prob": 55.8
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "PIT +5.5",
+        "prob": 52.5
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "PIT @ JAX",
+          "equipo": "JAX",
+          "jugador": "QB T.Lawrence",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB T.Lawrence OVER 232.5 Yds Pase",
+          "probabilidad": 76.5,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🔒 TRUE FLOOR 6/8",
+          "pick_amigable": "QB T.Lawrence Más de 232.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "PIT @ JAX",
+          "equipo": "JAX",
+          "jugador": "WR J.Meyers",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR J.Meyers OVER 53.5 Yds Rec",
+          "probabilidad": 67.6,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR J.Meyers Más de 53.5 Yds Rec",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "PIT @ JAX",
+          "equipo": "PIT",
+          "jugador": "QB A.Rodgers",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB A.Rodgers OVER 182.5 Yds Pase",
+          "probabilidad": 63.6,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "QB A.Rodgers Más de 182.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "PIT @ JAX",
+          "equipo": "PIT",
+          "jugador": "WR G.Bernard",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR G.Bernard OVER 26.5 Yds Rec",
+          "probabilidad": 54.9,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "WR G.Bernard Más de 26.5 Yds Rec",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 PIT @ JAX — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **JAX** toma el control del marcador (`61.4%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB JAX** (`DvP Tierra #1`) $\\rightarrow$ **PIT** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB A.Rodgers**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana JAX (ML)` (`61.4%`)\n  • 🏃 **Suceso 2 (Reloj `JAX`):** `RB JAX OVER 49.5 Yds Tierra` (Proy: `58.0` | `62.5%`)\n  • 🎯 **Suceso 3 (Aire `JAX`):** `QB T.Lawrence OVER 232.5 Yds Pase` (Proy: `268.2` | `76.5%`)\n  • 📡 **Suceso 4 (Persecución `PIT`):** `QB A.Rodgers OVER 182.5 Yds Pase` (Proy: `197.6` | `63.6%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.0%`** | Cuota Est: `5.50x` | Stake: `1.6%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [PIT @ JAX]** `Gana JAX + RB JAX OVER 49.5 Yds Tierra (JAX) + QB A.Rodgers OVER 182.5 Yds Pase (PIT)`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.0%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap JAX: -6.5 pts",
+        "linea_2": "Altas / Bajas: 42.0 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-02 10:00:09"
+      },
+      "fecha_corta": "14 Dic",
+      "hora_partido": "7:15 PM CST",
+      "fecha_hora": "14 Dic • 7:15 PM CST",
+      "commence_utc": "2026-12-15T01:15:00Z"
     },
     {
       "deporte": "NHL",
@@ -4661,8 +4889,88 @@
       "linea_2": "Altas / Bajas: 42.0 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-02 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "PIT @ JAX",
+          "equipo": "JAX",
+          "jugador": "QB T.Lawrence",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB T.Lawrence OVER 232.5 Yds Pase",
+          "probabilidad": 76.5,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🔒 TRUE FLOOR 6/8",
+          "pick_amigable": "QB T.Lawrence Más de 232.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "PIT @ JAX",
+          "equipo": "JAX",
+          "jugador": "WR J.Meyers",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR J.Meyers OVER 53.5 Yds Rec",
+          "probabilidad": 67.6,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR J.Meyers Más de 53.5 Yds Rec",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "PIT @ JAX",
+          "equipo": "PIT",
+          "jugador": "QB A.Rodgers",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB A.Rodgers OVER 182.5 Yds Pase",
+          "probabilidad": 63.6,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "QB A.Rodgers Más de 182.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "PIT @ JAX",
+          "equipo": "PIT",
+          "jugador": "WR G.Bernard",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR G.Bernard OVER 26.5 Yds Rec",
+          "probabilidad": 54.9,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "WR G.Bernard Más de 26.5 Yds Rec",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 PIT @ JAX — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **JAX** toma el control del marcador (`61.4%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB JAX** (`DvP Tierra #1`) $\\rightarrow$ **PIT** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB A.Rodgers**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana JAX (ML)` (`61.4%`)\n  • 🏃 **Suceso 2 (Reloj `JAX`):** `RB JAX OVER 49.5 Yds Tierra` (Proy: `58.0` | `62.5%`)\n  • 🎯 **Suceso 3 (Aire `JAX`):** `QB T.Lawrence OVER 232.5 Yds Pase` (Proy: `268.2` | `76.5%`)\n  • 📡 **Suceso 4 (Persecución `PIT`):** `QB A.Rodgers OVER 182.5 Yds Pase` (Proy: `197.6` | `63.6%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.0%`** | Cuota Est: `5.50x` | Stake: `1.6%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [PIT @ JAX]** `Gana JAX + RB JAX OVER 49.5 Yds Tierra (JAX) + QB A.Rodgers OVER 182.5 Yds Pase (PIT)`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.0%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "14 Dic",
       "hora_partido": "7:15 PM CST",
