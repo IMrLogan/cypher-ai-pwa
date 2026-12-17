@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-17 16:42 CST",
+  "updated_at": "2026-12-17 17:12 CST",
   "fecha_operativa": "2026-12-17",
   "kpis": {
-    "ganados": 682,
-    "perdidos": 511,
-    "total_auditados": 1193,
+    "ganados": 689,
+    "perdidos": 515,
+    "total_auditados": 1204,
     "win_rate": 57.2,
-    "unidades_netas": -130.03,
-    "roi_global": -10.9,
-    "picks_hoy": 22,
+    "unidades_netas": -127.19,
+    "roi_global": -10.6,
+    "picks_hoy": 25,
     "aperturas_activas": 59,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
     "props_true_floor_soccer_hoy": 0,
-    "props_nba_hit_rate": 52.4,
-    "props_true_floor_hit_rate": 43.8,
+    "props_nba_hit_rate": 53.7,
+    "props_true_floor_hit_rate": 52.6,
     "props_nfl_hit_rate": 58.4,
     "props_nfl_true_floor_hit_rate": 100.0,
     "props_soccer_hit_rate": 44.4,
     "props_soccer_true_floor_hit_rate": 71.8
   },
   "props_calibracion_nba": {
-    "auditados": 319,
-    "ganados": 167,
-    "perdidos": 152,
+    "auditados": 369,
+    "ganados": 198,
+    "perdidos": 171,
     "push": 0,
-    "hit_rate_pct": 52.4,
-    "unidades": -9.63,
-    "roi_pct": -3.0,
+    "hit_rate_pct": 53.7,
+    "unidades": -1.66,
+    "roi_pct": -0.4,
     "true_floor": {
-      "auditados": 16,
-      "ganados": 7,
+      "auditados": 19,
+      "ganados": 10,
       "perdidos": 9,
-      "hit_rate_pct": 43.8,
-      "unidades": -4.41,
-      "roi_pct": -27.5
+      "hit_rate_pct": 52.6,
+      "unidades": -1.8,
+      "roi_pct": -9.5
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 31,
-        "total": 55,
-        "pct": 56.4
+        "ganados": 38,
+        "total": 68,
+        "pct": 55.9
       },
       "75-79%": {
-        "ganados": 29,
-        "total": 62,
-        "pct": 46.8
+        "ganados": 33,
+        "total": 67,
+        "pct": 49.3
       },
       "80%+": {
-        "ganados": 23,
-        "total": 37,
-        "pct": 62.2
+        "ganados": 27,
+        "total": 43,
+        "pct": 62.8
       }
     }
   },
@@ -205,12 +205,12 @@
   ],
   "resumen_deportes": {
     "NBA": {
-      "ganados": 183,
-      "perdidos": 90,
-      "total": 273,
-      "win_rate": 67.0,
-      "unidades": 2.24,
-      "roi": 0.8
+      "ganados": 190,
+      "perdidos": 94,
+      "total": 284,
+      "win_rate": 66.9,
+      "unidades": 5.08,
+      "roi": 1.8
     },
     "NCAAB": {
       "ganados": 91,
@@ -388,10 +388,30 @@
     },
     {
       "fecha": "2026-12-16",
-      "unidades": -36.05
+      "unidades": -31.86
     }
   ],
   "diamantes": [
+    {
+      "deporte": "NBA",
+      "titulo": "💎 CYPHER AI: FILTRO MAESTRO 'PICKS DIAMANTE' (2026-12-17)",
+      "descripcion": "Selección institucional de **Francotirador V14.0 (Cero Relleno)**. Solo aparecen los partidos que superaron las **3 Compuertas de Convergencia** (Híbrido 60/40 SOS, Four Factors, Zonas, Árbitros, Regresos y Escudo RLM).",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 BALA DE PLATA ÚNICA: APUESTA DIRECTA BLINDADA (1 SELECCIÓN)",
+          "valor": "**1. Atlanta Hawks @ Denver Nuggets** — `💎💎💎 DIAMANTE PURO (Grado A+)`\n> 🎯 **Pick Diamante:** `Gana Denver Nuggets (ML)` (`66.5%` Prob Calibrada | Cuota: `1.91`)\n> 🛡️ **Auditoría 3 Compuertas:** MC Bivariado `66.5%` | Descanso Óptimo + Roster Confirmado\n> ⭐ **Prop Ancla del Juego:** `Jock Landale OVER 26.5 Pts+Reb+Ast (PRA) (Proy: 31.9 | Prob: 85.1%)`"
+        },
+        {
+          "titulo": "💰 Matemática del Boleto Diamante",
+          "valor": "> **Cuota Total:** `1.91x`\n> **Probabilidad Conjunta Real:** `66.5%`\n> **Stake Institucional Sugerido:** `5.0%` del Bankroll *(Se recomienda jugar también cada Bala de Plata en derecho)*"
+        },
+        {
+          "titulo": "📌 Radares Especiales de la Jornada (Líderes por Mercado)",
+          "valor": "• **Hándicap Más Sólido:** `Dallas Mavericks @ Philadelphia 76ers` ➡️ **Dallas Mavericks +7.5** (`67.6%`)\n• **Total Más Sólido (O/U):** `Portland Trail Blazers @ Indiana Pacers` ➡️ **MENOS DE (Under) 227.5** (`57.4%`)"
+        }
+      ]
+    },
     {
       "deporte": "NCAAB",
       "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NCAAB — 2026-12-17",
@@ -438,6 +458,22 @@
     }
   ],
   "props": [
+    {
+      "deporte": "NBA",
+      "partido": "Dallas Mavericks @ Philadelphia 76ers",
+      "equipo": "Dallas Mavericks",
+      "jugador": "Cooper Flagg",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
+      "pick": "Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 88.5,
+      "racha_l5": "🟢🟢🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/7",
+      "badge_floor": "",
+      "pick_amigable": "Cooper Flagg Más de 44.5 Pts+Reb+Ast (PRA)"
+    },
     {
       "deporte": "SOCCER",
       "partido": "Japan U18 vs South Korea U18",
@@ -535,6 +571,134 @@
       "pick_amigable": "Chile U20 Más de 2.5 Remates a Puerta"
     },
     {
+      "deporte": "NBA",
+      "partido": "Atlanta Hawks @ Denver Nuggets",
+      "equipo": "Atlanta Hawks",
+      "jugador": "Jock Landale",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3146557.png",
+      "pick": "Jock Landale OVER 26.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 85.1,
+      "racha_l5": "",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "1/1",
+      "badge_floor": "🛡️ SÓLIDO 1/1",
+      "pick_amigable": "Jock Landale Más de 26.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Atlanta Hawks @ Denver Nuggets",
+      "equipo": "Atlanta Hawks",
+      "jugador": "Nickeil Alexander-Walker",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png",
+      "pick": "Nickeil Alexander-Walker OVER 21.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 71.5,
+      "racha_l5": "🔴🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Nickeil Alexander-Walker Más de 21.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Atlanta Hawks @ Denver Nuggets",
+      "equipo": "Denver Nuggets",
+      "jugador": "Nikola Jokic",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png",
+      "pick": "Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 71.3,
+      "racha_l5": "🟢🟢🔴🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "Nikola Jokic Más de 36.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Portland Trail Blazers @ Indiana Pacers",
+      "equipo": "Indiana Pacers",
+      "jugador": "Pascal Siakam",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3149673.png",
+      "pick": "Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 70.0,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "Pascal Siakam Más de 24.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Portland Trail Blazers @ Indiana Pacers",
+      "equipo": "Indiana Pacers",
+      "jugador": "Ivica Zubac",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4017837.png",
+      "pick": "Ivica Zubac OVER 9.5 Rebotes",
+      "probabilidad": 68.2,
+      "racha_l5": "🔴🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Ivica Zubac Más de 9.5 Rebotes"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Portland Trail Blazers @ Indiana Pacers",
+      "equipo": "Portland Trail Blazers",
+      "jugador": "Deni Avdija",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png",
+      "pick": "Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 67.1,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Deni Avdija Más de 35.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Dallas Mavericks @ Philadelphia 76ers",
+      "equipo": "Dallas Mavericks",
+      "jugador": "Daniel Gafford",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png",
+      "pick": "Daniel Gafford OVER 7.5 Rebotes",
+      "probabilidad": 67.1,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/7",
+      "badge_floor": "",
+      "pick_amigable": "Daniel Gafford Más de 7.5 Rebotes"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Atlanta Hawks @ Denver Nuggets",
+      "equipo": "Denver Nuggets",
+      "jugador": "Jamal Murray",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3936299.png",
+      "pick": "Jamal Murray UNDER 4.5 Asistencias",
+      "probabilidad": 64.7,
+      "racha_l5": "🟢🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/7",
+      "badge_floor": "",
+      "pick_amigable": "Jamal Murray Menos de 4.5 Asistencias"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Uruguay U20 vs Chile U20",
       "equipo": "Uruguay U20",
@@ -549,6 +713,54 @@
       "badge_floor": "🎯 Tiros al Arco",
       "pick_amigable": "Darwin Núñez Más de 0.5 Tiros al Arco",
       "proyeccion": 1.01
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Dallas Mavericks @ Philadelphia 76ers",
+      "equipo": "Philadelphia 76ers",
+      "jugador": "Tyrese Maxey",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png",
+      "pick": "Tyrese Maxey UNDER 4.5 Rebotes",
+      "probabilidad": 62.3,
+      "racha_l5": "🔴🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/8",
+      "badge_floor": "🛡️ SÓLIDO 7/8",
+      "pick_amigable": "Tyrese Maxey Menos de 4.5 Rebotes"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Portland Trail Blazers @ Indiana Pacers",
+      "equipo": "Portland Trail Blazers",
+      "jugador": "Toumani Camara",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png",
+      "pick": "Toumani Camara OVER 2.5 Triples (3PM)",
+      "probabilidad": 61.2,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Toumani Camara Más de 2.5 Triples (3PM)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Dallas Mavericks @ Philadelphia 76ers",
+      "equipo": "Philadelphia 76ers",
+      "jugador": "Joel Embiid",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png",
+      "pick": "Joel Embiid UNDER 17.5 Puntos",
+      "probabilidad": 59.2,
+      "racha_l5": "🟢🔴🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/6",
+      "badge_floor": "",
+      "pick_amigable": "Joel Embiid Menos de 17.5 Puntos"
     },
     {
       "deporte": "SOCCER",
@@ -569,11 +781,35 @@
   ],
   "props_resumenes": [
     {
+      "deporte": "NBA",
+      "texto": "**1. [Dallas Mavericks]** `Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `88.5%`** (`@1.87` | Proy: `54.1` | 🟢🟢🔴🟢🟢)\n**2. [Atlanta Hawks]** `Jock Landale OVER 26.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `85.1%`** (`@1.87` | Proy: `31.9` | 🟢)\n**3. [Atlanta Hawks]** `Nickeil Alexander-Walker OVER 21.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `71.5%`** (`@1.87` | Proy: `24.4` | 🔴🟢🟢🟢🔴)\n**4. [Denver Nuggets]** `Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `71.3%`** (`@1.87` | Proy: `40.0` | 🟢🟢🔴🔴🟢)\n\n> 💰 **Cuota Real Combinada:** `12.23x` | **Prob. Conjunta Calibrada:** `38.4%` | **Stake:** `4.9%`"
+    },
+    {
       "deporte": "SOCCER",
       "texto": "**1. [Uruguay U20 vs Chile U20]** `Darwin Núñez OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `63.6%`** (`@1.48` | Proy: `1.01`)\n**2. [Uruguay U20 vs Chile U20]** `Maxi Araújo Anota o Asiste` (`🎯 TOP PROP`) ➡️ **Prob: `55.1%`** (`@1.71` | Proy: `0.80`)\n\n> 💰 **Cuota Combinada:** `2.53x` | **Prob. Conjunta:** `35.0%` | **Stake:** `1.0%`"
     }
   ],
   "guiones": [
+    {
+      "titulo": "🏀 #1 Portland Trail Blazers @ Indiana Pacers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Indiana Pacers** toma el mando del partido (`59.4%` Prob Calibrada vs `🟡 DvP #27 Defensa Media (113.3 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Pascal Siakam** y el soporte en tableros/creación de **Ivica Zubac** $\\rightarrow$ **Portland Trail Blazers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Deni Avdija**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Indiana Pacers (ML)` (`59.4%`)\n  • 🔥 **Suceso 2 (Eje `Indiana Pacers`):** `Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA)` (Proy: `28.0` | `70.0%`)\n  • 🤝 **Suceso 3 (Sinergia `Indiana Pacers`):** `Ivica Zubac OVER 9.5 Rebotes` (Proy: `11.2` | `68.2%`)\n  • 📡 **Suceso 4 (Persecución `Portland Trail Blazers`):** `Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA)` (Proy: `38.6` | `67.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`31.8%`** | Cuota Est: `5.50x` | Stake: `2.0%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #2 Dallas Mavericks @ Philadelphia 76ers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Philadelphia 76ers** toma el mando del partido (`53.5%` Prob Calibrada vs `🔴 DvP #8 Muro Defensivo (109.6 PA)`) $\\rightarrow$ Capitaliza la ventaja con **VJ Edgecombe** y el soporte en tableros/creación de **Tyrese Maxey** $\\rightarrow$ **Dallas Mavericks** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Cooper Flagg**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Philadelphia 76ers (ML)` (`53.5%`)\n  • 🔥 **Suceso 2 (Eje `Philadelphia 76ers`):** `VJ Edgecombe OVER 19.5 Pts+Reb+Ast (PRA)` (Proy: `19.9` | `53.0%`)\n  • 🤝 **Suceso 3 (Sinergia `Philadelphia 76ers`):** `Tyrese Maxey UNDER 4.5 Rebotes` (Proy: `4.1` | `62.3%`)\n  • 📡 **Suceso 4 (Persecución `Dallas Mavericks`):** `Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA)` (Proy: `54.1` | `88.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.6%`** | Cuota Est: `5.50x` | Stake: `1.6%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #3 Atlanta Hawks @ Denver Nuggets — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Denver Nuggets** toma el mando del partido (`66.5%` Prob Calibrada vs `🟡 DvP #28 Defensa Media (113.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Nikola Jokic** y el soporte en tableros/creación de **Jamal Murray** $\\rightarrow$ **Atlanta Hawks** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Jock Landale**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Denver Nuggets (ML)` (`66.5%`)\n  • 🔥 **Suceso 2 (Eje `Denver Nuggets`):** `Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA)` (Proy: `40.0` | `71.3%`)\n  • 🤝 **Suceso 3 (Sinergia `Denver Nuggets`):** `Jamal Murray UNDER 4.5 Asistencias` (Proy: `3.9` | `64.7%`)\n  • 📡 **Suceso 4 (Persecución `Atlanta Hawks`):** `Jock Landale OVER 26.5 Pts+Reb+Ast (PRA)` (Proy: `31.9` | `85.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`46.0%`** | Cuota Est: `5.50x` | Stake: `4.1%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [Atlanta Hawks @ Denver Nuggets]** `Gana Denver Nuggets + Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA) (Denver Nuggets) + Jock Landale OVER 26.5 Pts+Reb+Ast (PRA) (Atlanta Hawks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `46.0%` | **Stake Sugerido:** `4.1%`\n**2. [Portland Trail Blazers @ Indiana Pacers]** `Gana Indiana Pacers + Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA) (Indiana Pacers) + Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA) (Portland Trail Blazers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `31.8%` | **Stake Sugerido:** `2.0%`\n**3. [Dallas Mavericks @ Philadelphia 76ers]** `Gana Philadelphia 76ers + VJ Edgecombe OVER 19.5 Pts+Reb+Ast (PRA) (Philadelphia 76ers) + Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA) (Dallas Mavericks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.6%` | **Stake Sugerido:** `1.6%`",
+      "deporte": "NBA"
+    },
     {
       "titulo": "🎬 Guion Dominio NCAAB: Mount St. Mary's Mountaineers @ Nebraska Cornhuskers",
       "valor": "1️⃣ **Hándicap:** `Nebraska Cornhuskers -35.5` (`86.5%`)\n2️⃣ **Totales:** `Más de 143.5 pts` (`63.1%`)\n📊 *Proyección Tempo-Free:* `Mount St. Mary's Mountaineers 64.4 - 84.5 Nebraska Cornhuskers`",
@@ -641,6 +877,396 @@
     }
   ],
   "picks_hoy": [
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-17",
+      "duelo": "Atlanta Hawks @ Denver Nuggets",
+      "pick_principal": "Ganador: Denver Nuggets",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "e08a076715ce",
+      "equipo_a": "Atlanta Hawks",
+      "equipo_b": "Denver Nuggets",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Denver Nuggets:** `🟢 DvP #39 Defensa Vulnerable (117.8 PA)` | eFG `57.7%` • 3PAr `40%` • Pintura `49p` (`⚖️ Zonas Balanceadas`)\n> **Atlanta Hawks:** `🟡 DvP #28 Defensa Media (113.7 PA)` | eFG `52.6%` • 3PAr `44%` • Pintura `48p` (`🎯 Lluvia 3PT Abierta`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "Denver Nuggets",
+        "prob": 66.5
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 234.5 pts",
+        "prob": 55.0
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "Denver Nuggets -4.5",
+        "prob": 53.5
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Atlanta Hawks @ Denver Nuggets",
+          "equipo": "Atlanta Hawks",
+          "jugador": "Jock Landale",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3146557.png",
+          "pick": "Jock Landale OVER 26.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 85.1,
+          "racha_l5": "",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "1/1",
+          "badge_floor": "🛡️ SÓLIDO 1/1",
+          "pick_amigable": "Jock Landale Más de 26.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Atlanta Hawks @ Denver Nuggets",
+          "equipo": "Atlanta Hawks",
+          "jugador": "Nickeil Alexander-Walker",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png",
+          "pick": "Nickeil Alexander-Walker OVER 21.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 71.5,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Nickeil Alexander-Walker Más de 21.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Atlanta Hawks @ Denver Nuggets",
+          "equipo": "Denver Nuggets",
+          "jugador": "Nikola Jokic",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png",
+          "pick": "Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 71.3,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Nikola Jokic Más de 36.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Atlanta Hawks @ Denver Nuggets",
+          "equipo": "Denver Nuggets",
+          "jugador": "Jamal Murray",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3936299.png",
+          "pick": "Jamal Murray UNDER 4.5 Asistencias",
+          "probabilidad": 64.7,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Jamal Murray Menos de 4.5 Asistencias",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #3 Atlanta Hawks @ Denver Nuggets — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Denver Nuggets** toma el mando del partido (`66.5%` Prob Calibrada vs `🟡 DvP #28 Defensa Media (113.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Nikola Jokic** y el soporte en tableros/creación de **Jamal Murray** $\\rightarrow$ **Atlanta Hawks** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Jock Landale**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Denver Nuggets (ML)` (`66.5%`)\n  • 🔥 **Suceso 2 (Eje `Denver Nuggets`):** `Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA)` (Proy: `40.0` | `71.3%`)\n  • 🤝 **Suceso 3 (Sinergia `Denver Nuggets`):** `Jamal Murray UNDER 4.5 Asistencias` (Proy: `3.9` | `64.7%`)\n  • 📡 **Suceso 4 (Persecución `Atlanta Hawks`):** `Jock Landale OVER 26.5 Pts+Reb+Ast (PRA)` (Proy: `31.9` | `85.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`46.0%`** | Cuota Est: `5.50x` | Stake: `4.1%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Atlanta Hawks @ Denver Nuggets]** `Gana Denver Nuggets + Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA) (Denver Nuggets) + Jock Landale OVER 26.5 Pts+Reb+Ast (PRA) (Atlanta Hawks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `46.0%` | **Stake Sugerido:** `4.1%`\n**2. [Portland Trail Blazers @ Indiana Pacers]** `Gana Indiana Pacers + Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA) (Indiana Pacers) + Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA) (Portland Trail Blazers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `31.8%` | **Stake Sugerido:** `2.0%`\n**3. [Dallas Mavericks @ Philadelphia 76ers]** `Gana Philadelphia 76ers + VJ Edgecombe OVER 19.5 Pts+Reb+Ast (PRA) (Philadelphia 76ers) + Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA) (Dallas Mavericks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.6%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Denver Nuggets: -4.5 pts",
+        "linea_2": "Altas / Bajas: 233.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-17 08:00:04"
+      },
+      "fecha_corta": "17 Dic",
+      "hora_partido": "8:00 PM CST",
+      "fecha_hora": "17 Dic • 8:00 PM CST",
+      "commence_utc": "2026-12-18T02:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-17",
+      "duelo": "Dallas Mavericks @ Philadelphia 76ers",
+      "pick_principal": "Ganador: Philadelphia 76ers",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "3ffb4f511b97",
+      "equipo_a": "Dallas Mavericks",
+      "equipo_b": "Philadelphia 76ers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Philadelphia 76ers:** `🟢 DvP #37 Defensa Vulnerable (116.1 PA)` | eFG `47.8%` • 3PAr `36%` • Pintura `47p` (`⚖️ Zonas Balanceadas`)\n> **Dallas Mavericks:** `🔴 DvP #8 Muro Defensivo (109.6 PA)` | eFG `55.0%` • 3PAr `39%` • Pintura `56p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "Dallas Mavericks +7.5",
+        "prob": 67.6
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 223.5 pts",
+        "prob": 54.0
+      },
+      "pick_3": {
+        "etiqueta": "Ganador",
+        "texto": "Philadelphia 76ers",
+        "prob": 53.5
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Philadelphia 76ers",
+          "equipo": "Dallas Mavericks",
+          "jugador": "Cooper Flagg",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
+          "pick": "Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 88.5,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Cooper Flagg Más de 44.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Philadelphia 76ers",
+          "equipo": "Dallas Mavericks",
+          "jugador": "Daniel Gafford",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png",
+          "pick": "Daniel Gafford OVER 7.5 Rebotes",
+          "probabilidad": 67.1,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Daniel Gafford Más de 7.5 Rebotes",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Philadelphia 76ers",
+          "equipo": "Philadelphia 76ers",
+          "jugador": "Tyrese Maxey",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png",
+          "pick": "Tyrese Maxey UNDER 4.5 Rebotes",
+          "probabilidad": 62.3,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/8",
+          "badge_floor": "🛡️ SÓLIDO 7/8",
+          "pick_amigable": "Tyrese Maxey Menos de 4.5 Rebotes",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Philadelphia 76ers",
+          "equipo": "Philadelphia 76ers",
+          "jugador": "Joel Embiid",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png",
+          "pick": "Joel Embiid UNDER 17.5 Puntos",
+          "probabilidad": 59.2,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/6",
+          "badge_floor": "",
+          "pick_amigable": "Joel Embiid Menos de 17.5 Puntos",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #2 Dallas Mavericks @ Philadelphia 76ers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Philadelphia 76ers** toma el mando del partido (`53.5%` Prob Calibrada vs `🔴 DvP #8 Muro Defensivo (109.6 PA)`) $\\rightarrow$ Capitaliza la ventaja con **VJ Edgecombe** y el soporte en tableros/creación de **Tyrese Maxey** $\\rightarrow$ **Dallas Mavericks** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Cooper Flagg**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Philadelphia 76ers (ML)` (`53.5%`)\n  • 🔥 **Suceso 2 (Eje `Philadelphia 76ers`):** `VJ Edgecombe OVER 19.5 Pts+Reb+Ast (PRA)` (Proy: `19.9` | `53.0%`)\n  • 🤝 **Suceso 3 (Sinergia `Philadelphia 76ers`):** `Tyrese Maxey UNDER 4.5 Rebotes` (Proy: `4.1` | `62.3%`)\n  • 📡 **Suceso 4 (Persecución `Dallas Mavericks`):** `Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA)` (Proy: `54.1` | `88.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.6%`** | Cuota Est: `5.50x` | Stake: `1.6%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Atlanta Hawks @ Denver Nuggets]** `Gana Denver Nuggets + Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA) (Denver Nuggets) + Jock Landale OVER 26.5 Pts+Reb+Ast (PRA) (Atlanta Hawks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `46.0%` | **Stake Sugerido:** `4.1%`\n**2. [Portland Trail Blazers @ Indiana Pacers]** `Gana Indiana Pacers + Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA) (Indiana Pacers) + Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA) (Portland Trail Blazers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `31.8%` | **Stake Sugerido:** `2.0%`\n**3. [Dallas Mavericks @ Philadelphia 76ers]** `Gana Philadelphia 76ers + VJ Edgecombe OVER 19.5 Pts+Reb+Ast (PRA) (Philadelphia 76ers) + Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA) (Dallas Mavericks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.6%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Philadelphia 76ers: -8.5 pts",
+        "linea_2": "Altas / Bajas: 225.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-17 08:00:04"
+      },
+      "fecha_corta": "17 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "17 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-18T00:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-17",
+      "duelo": "Portland Trail Blazers @ Indiana Pacers",
+      "pick_principal": "Ganador: Indiana Pacers",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "8c476341822d",
+      "equipo_a": "Portland Trail Blazers",
+      "equipo_b": "Indiana Pacers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Indiana Pacers:** `🔴 DvP #12 Muro Defensivo (111.2 PA)` | eFG `61.8%` • 3PAr `41%` • Pintura `48p` (`⚖️ Zonas Balanceadas`)\n> **Portland Trail Blazers:** `🟡 DvP #27 Defensa Media (113.3 PA)` | eFG `49.2%` • 3PAr `50%` • Pintura `39p` (`🎯 Lluvia 3PT Abierta`)\n> 🦓 Terna Neutral (`+0.7p`) | Brian Forte, Andy Nagy, Bre"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "Indiana Pacers +1.5",
+        "prob": 64.1
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "Indiana Pacers",
+        "prob": 59.4
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 227.5 pts",
+        "prob": 57.4
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Portland Trail Blazers @ Indiana Pacers",
+          "equipo": "Indiana Pacers",
+          "jugador": "Pascal Siakam",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3149673.png",
+          "pick": "Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 70.0,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Pascal Siakam Más de 24.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Portland Trail Blazers @ Indiana Pacers",
+          "equipo": "Indiana Pacers",
+          "jugador": "Ivica Zubac",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4017837.png",
+          "pick": "Ivica Zubac OVER 9.5 Rebotes",
+          "probabilidad": 68.2,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Ivica Zubac Más de 9.5 Rebotes",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Portland Trail Blazers @ Indiana Pacers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Deni Avdija",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png",
+          "pick": "Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 67.1,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Deni Avdija Más de 35.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Portland Trail Blazers @ Indiana Pacers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Toumani Camara",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png",
+          "pick": "Toumani Camara OVER 2.5 Triples (3PM)",
+          "probabilidad": 61.2,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Toumani Camara Más de 2.5 Triples (3PM)",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #1 Portland Trail Blazers @ Indiana Pacers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Indiana Pacers** toma el mando del partido (`59.4%` Prob Calibrada vs `🟡 DvP #27 Defensa Media (113.3 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Pascal Siakam** y el soporte en tableros/creación de **Ivica Zubac** $\\rightarrow$ **Portland Trail Blazers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Deni Avdija**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Indiana Pacers (ML)` (`59.4%`)\n  • 🔥 **Suceso 2 (Eje `Indiana Pacers`):** `Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA)` (Proy: `28.0` | `70.0%`)\n  • 🤝 **Suceso 3 (Sinergia `Indiana Pacers`):** `Ivica Zubac OVER 9.5 Rebotes` (Proy: `11.2` | `68.2%`)\n  • 📡 **Suceso 4 (Persecución `Portland Trail Blazers`):** `Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA)` (Proy: `38.6` | `67.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`31.8%`** | Cuota Est: `5.50x` | Stake: `2.0%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Atlanta Hawks @ Denver Nuggets]** `Gana Denver Nuggets + Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA) (Denver Nuggets) + Jock Landale OVER 26.5 Pts+Reb+Ast (PRA) (Atlanta Hawks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `46.0%` | **Stake Sugerido:** `4.1%`\n**2. [Portland Trail Blazers @ Indiana Pacers]** `Gana Indiana Pacers + Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA) (Indiana Pacers) + Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA) (Portland Trail Blazers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `31.8%` | **Stake Sugerido:** `2.0%`\n**3. [Dallas Mavericks @ Philadelphia 76ers]** `Gana Philadelphia 76ers + VJ Edgecombe OVER 19.5 Pts+Reb+Ast (PRA) (Philadelphia 76ers) + Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA) (Dallas Mavericks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.6%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Indiana Pacers: +2.5 pts",
+        "linea_2": "Altas / Bajas: 227.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-17 08:00:04"
+      },
+      "fecha_corta": "17 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "17 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-18T00:00:00Z"
+    },
     {
       "deporte": "NHL",
       "liga": "NHL",
@@ -1680,8 +2306,88 @@
       "linea_2": "Altas / Bajas: 227.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-17 08:00:04",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Portland Trail Blazers @ Indiana Pacers",
+          "equipo": "Indiana Pacers",
+          "jugador": "Pascal Siakam",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3149673.png",
+          "pick": "Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 70.0,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Pascal Siakam Más de 24.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Portland Trail Blazers @ Indiana Pacers",
+          "equipo": "Indiana Pacers",
+          "jugador": "Ivica Zubac",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4017837.png",
+          "pick": "Ivica Zubac OVER 9.5 Rebotes",
+          "probabilidad": 68.2,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Ivica Zubac Más de 9.5 Rebotes",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Portland Trail Blazers @ Indiana Pacers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Deni Avdija",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png",
+          "pick": "Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 67.1,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Deni Avdija Más de 35.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Portland Trail Blazers @ Indiana Pacers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Toumani Camara",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png",
+          "pick": "Toumani Camara OVER 2.5 Triples (3PM)",
+          "probabilidad": 61.2,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Toumani Camara Más de 2.5 Triples (3PM)",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #1 Portland Trail Blazers @ Indiana Pacers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Indiana Pacers** toma el mando del partido (`59.4%` Prob Calibrada vs `🟡 DvP #27 Defensa Media (113.3 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Pascal Siakam** y el soporte en tableros/creación de **Ivica Zubac** $\\rightarrow$ **Portland Trail Blazers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Deni Avdija**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Indiana Pacers (ML)` (`59.4%`)\n  • 🔥 **Suceso 2 (Eje `Indiana Pacers`):** `Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA)` (Proy: `28.0` | `70.0%`)\n  • 🤝 **Suceso 3 (Sinergia `Indiana Pacers`):** `Ivica Zubac OVER 9.5 Rebotes` (Proy: `11.2` | `68.2%`)\n  • 📡 **Suceso 4 (Persecución `Portland Trail Blazers`):** `Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA)` (Proy: `38.6` | `67.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`31.8%`** | Cuota Est: `5.50x` | Stake: `2.0%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Atlanta Hawks @ Denver Nuggets]** `Gana Denver Nuggets + Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA) (Denver Nuggets) + Jock Landale OVER 26.5 Pts+Reb+Ast (PRA) (Atlanta Hawks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `46.0%` | **Stake Sugerido:** `4.1%`\n**2. [Portland Trail Blazers @ Indiana Pacers]** `Gana Indiana Pacers + Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA) (Indiana Pacers) + Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA) (Portland Trail Blazers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `31.8%` | **Stake Sugerido:** `2.0%`\n**3. [Dallas Mavericks @ Philadelphia 76ers]** `Gana Philadelphia 76ers + VJ Edgecombe OVER 19.5 Pts+Reb+Ast (PRA) (Philadelphia 76ers) + Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA) (Dallas Mavericks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.6%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "17 Dic",
       "hora_partido": "6:00 PM CST",
@@ -1703,8 +2409,88 @@
       "linea_2": "Altas / Bajas: 225.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-17 08:00:04",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Philadelphia 76ers",
+          "equipo": "Dallas Mavericks",
+          "jugador": "Cooper Flagg",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
+          "pick": "Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 88.5,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Cooper Flagg Más de 44.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Philadelphia 76ers",
+          "equipo": "Dallas Mavericks",
+          "jugador": "Daniel Gafford",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png",
+          "pick": "Daniel Gafford OVER 7.5 Rebotes",
+          "probabilidad": 67.1,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Daniel Gafford Más de 7.5 Rebotes",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Philadelphia 76ers",
+          "equipo": "Philadelphia 76ers",
+          "jugador": "Tyrese Maxey",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png",
+          "pick": "Tyrese Maxey UNDER 4.5 Rebotes",
+          "probabilidad": 62.3,
+          "racha_l5": "🔴🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/8",
+          "badge_floor": "🛡️ SÓLIDO 7/8",
+          "pick_amigable": "Tyrese Maxey Menos de 4.5 Rebotes",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Philadelphia 76ers",
+          "equipo": "Philadelphia 76ers",
+          "jugador": "Joel Embiid",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png",
+          "pick": "Joel Embiid UNDER 17.5 Puntos",
+          "probabilidad": 59.2,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/6",
+          "badge_floor": "",
+          "pick_amigable": "Joel Embiid Menos de 17.5 Puntos",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #2 Dallas Mavericks @ Philadelphia 76ers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Philadelphia 76ers** toma el mando del partido (`53.5%` Prob Calibrada vs `🔴 DvP #8 Muro Defensivo (109.6 PA)`) $\\rightarrow$ Capitaliza la ventaja con **VJ Edgecombe** y el soporte en tableros/creación de **Tyrese Maxey** $\\rightarrow$ **Dallas Mavericks** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Cooper Flagg**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Philadelphia 76ers (ML)` (`53.5%`)\n  • 🔥 **Suceso 2 (Eje `Philadelphia 76ers`):** `VJ Edgecombe OVER 19.5 Pts+Reb+Ast (PRA)` (Proy: `19.9` | `53.0%`)\n  • 🤝 **Suceso 3 (Sinergia `Philadelphia 76ers`):** `Tyrese Maxey UNDER 4.5 Rebotes` (Proy: `4.1` | `62.3%`)\n  • 📡 **Suceso 4 (Persecución `Dallas Mavericks`):** `Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA)` (Proy: `54.1` | `88.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.6%`** | Cuota Est: `5.50x` | Stake: `1.6%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Atlanta Hawks @ Denver Nuggets]** `Gana Denver Nuggets + Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA) (Denver Nuggets) + Jock Landale OVER 26.5 Pts+Reb+Ast (PRA) (Atlanta Hawks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `46.0%` | **Stake Sugerido:** `4.1%`\n**2. [Portland Trail Blazers @ Indiana Pacers]** `Gana Indiana Pacers + Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA) (Indiana Pacers) + Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA) (Portland Trail Blazers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `31.8%` | **Stake Sugerido:** `2.0%`\n**3. [Dallas Mavericks @ Philadelphia 76ers]** `Gana Philadelphia 76ers + VJ Edgecombe OVER 19.5 Pts+Reb+Ast (PRA) (Philadelphia 76ers) + Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA) (Dallas Mavericks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.6%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "17 Dic",
       "hora_partido": "6:00 PM CST",
@@ -1726,8 +2512,88 @@
       "linea_2": "Altas / Bajas: 233.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-17 08:00:04",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Atlanta Hawks @ Denver Nuggets",
+          "equipo": "Atlanta Hawks",
+          "jugador": "Jock Landale",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3146557.png",
+          "pick": "Jock Landale OVER 26.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 85.1,
+          "racha_l5": "",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "1/1",
+          "badge_floor": "🛡️ SÓLIDO 1/1",
+          "pick_amigable": "Jock Landale Más de 26.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Atlanta Hawks @ Denver Nuggets",
+          "equipo": "Atlanta Hawks",
+          "jugador": "Nickeil Alexander-Walker",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png",
+          "pick": "Nickeil Alexander-Walker OVER 21.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 71.5,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Nickeil Alexander-Walker Más de 21.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Atlanta Hawks @ Denver Nuggets",
+          "equipo": "Denver Nuggets",
+          "jugador": "Nikola Jokic",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png",
+          "pick": "Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 71.3,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Nikola Jokic Más de 36.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Atlanta Hawks @ Denver Nuggets",
+          "equipo": "Denver Nuggets",
+          "jugador": "Jamal Murray",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3936299.png",
+          "pick": "Jamal Murray UNDER 4.5 Asistencias",
+          "probabilidad": 64.7,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Jamal Murray Menos de 4.5 Asistencias",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #3 Atlanta Hawks @ Denver Nuggets — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Denver Nuggets** toma el mando del partido (`66.5%` Prob Calibrada vs `🟡 DvP #28 Defensa Media (113.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Nikola Jokic** y el soporte en tableros/creación de **Jamal Murray** $\\rightarrow$ **Atlanta Hawks** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Jock Landale**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Denver Nuggets (ML)` (`66.5%`)\n  • 🔥 **Suceso 2 (Eje `Denver Nuggets`):** `Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA)` (Proy: `40.0` | `71.3%`)\n  • 🤝 **Suceso 3 (Sinergia `Denver Nuggets`):** `Jamal Murray UNDER 4.5 Asistencias` (Proy: `3.9` | `64.7%`)\n  • 📡 **Suceso 4 (Persecución `Atlanta Hawks`):** `Jock Landale OVER 26.5 Pts+Reb+Ast (PRA)` (Proy: `31.9` | `85.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`46.0%`** | Cuota Est: `5.50x` | Stake: `4.1%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Atlanta Hawks @ Denver Nuggets]** `Gana Denver Nuggets + Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA) (Denver Nuggets) + Jock Landale OVER 26.5 Pts+Reb+Ast (PRA) (Atlanta Hawks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `46.0%` | **Stake Sugerido:** `4.1%`\n**2. [Portland Trail Blazers @ Indiana Pacers]** `Gana Indiana Pacers + Pascal Siakam OVER 24.5 Pts+Reb+Ast (PRA) (Indiana Pacers) + Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA) (Portland Trail Blazers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `31.8%` | **Stake Sugerido:** `2.0%`\n**3. [Dallas Mavericks @ Philadelphia 76ers]** `Gana Philadelphia 76ers + VJ Edgecombe OVER 19.5 Pts+Reb+Ast (PRA) (Philadelphia 76ers) + Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA) (Dallas Mavericks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.6%` | **Stake Sugerido:** `1.6%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "17 Dic",
       "hora_partido": "8:00 PM CST",
@@ -3227,6 +4093,136 @@
   ],
   "historial": [
     {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "Los Angeles Lakers @ Minnesota Timberwolves",
+      "pick_principal": "Ganador: Minnesota Timberwolves",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "Milwaukee Bucks @ Houston Rockets",
+      "pick_principal": "Ganador: Houston Rockets",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "Sacramento Kings @ Oklahoma City Thunder",
+      "pick_principal": "Ganador: Oklahoma City Thunder",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "New York Knicks @ New Orleans Pelicans",
+      "pick_principal": "Ganador: New York Knicks",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "Miami Heat @ Memphis Grizzlies",
+      "pick_principal": "Ganador: Memphis Grizzlies",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "Utah Jazz @ Chicago Bulls",
+      "pick_principal": "Ganador: Chicago Bulls",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "San Antonio Spurs @ Toronto Raptors",
+      "pick_principal": "Ganador: Toronto Raptors",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "Dallas Mavericks @ Brooklyn Nets",
+      "pick_principal": "Ganador: Dallas Mavericks",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "Cleveland Cavaliers @ Orlando Magic",
+      "pick_principal": "Ganador: Orlando Magic",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "Golden State Warriors @ Indiana Pacers",
+      "pick_principal": "Ganador: Indiana Pacers",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "Phoenix Suns @ Detroit Pistons",
+      "pick_principal": "Ganador: Detroit Pistons",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "LA Clippers @ Charlotte Hornets",
+      "pick_principal": "Ganador: Charlotte Hornets",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-16",
+      "duelo": "Washington Wizards @ Boston Celtics",
+      "pick_principal": "Ganador: Boston Celtics",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
       "deporte": "NHL",
       "liga": "NHL",
       "fecha": "2026-12-16",
@@ -3895,136 +4891,6 @@
       "cuota": 1.91,
       "estado": "Perdido",
       "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-15",
-      "duelo": "Campbell Fighting Camels @ Duke Blue Devils",
-      "pick_principal": "Hándicap (Spread): Campbell Fighting Camels +31.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-14",
-      "duelo": "New Orleans Pelicans @ Los Angeles Lakers",
-      "pick_principal": "Ganador: Los Angeles Lakers",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-14",
-      "duelo": "Minnesota Timberwolves @ Utah Jazz",
-      "pick_principal": "Ganador: Utah Jazz",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-14",
-      "duelo": "Atlanta Hawks @ Phoenix Suns",
-      "pick_principal": "Ganador: Phoenix Suns",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-14",
-      "duelo": "New York Knicks @ Houston Rockets",
-      "pick_principal": "Ganador: Houston Rockets",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-14",
-      "duelo": "Golden State Warriors @ Memphis Grizzlies",
-      "pick_principal": "Ganador: Memphis Grizzlies",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-14",
-      "duelo": "Milwaukee Bucks @ Dallas Mavericks",
-      "pick_principal": "Ganador: Dallas Mavericks",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-14",
-      "duelo": "Miami Heat @ Chicago Bulls",
-      "pick_principal": "Ganador: Miami Heat",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-14",
-      "duelo": "Washington Wizards @ Boston Celtics",
-      "pick_principal": "Ganador: Boston Celtics",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-14",
-      "duelo": "Philadelphia 76ers @ Orlando Magic",
-      "pick_principal": "Ganador: Orlando Magic",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-14",
-      "duelo": "Brooklyn Nets @ Detroit Pistons",
-      "pick_principal": "Ganador: Detroit Pistons",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-14",
-      "duelo": "Toronto Raptors @ Charlotte Hornets",
-      "pick_principal": "Ganador: Charlotte Hornets",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NHL",
-      "liga": "NHL",
-      "fecha": "2026-12-14",
-      "duelo": "Utah Mammoth @ Colorado Avalanche",
-      "pick_principal": "Handicap: Colorado Avalanche +1.5",
-      "cuota": 1.62,
-      "estado": "Ganado",
-      "ganancia": 0.62
     }
   ]
 }
