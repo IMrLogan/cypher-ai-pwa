@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 01:12 CST",
+  "updated_at": "2026-12-17 04:42 CST",
   "fecha_operativa": "2026-12-17",
   "kpis": {
     "ganados": 665,
@@ -9,7 +9,7 @@
     "unidades_netas": -130.63,
     "roi_global": -11.2,
     "picks_hoy": 0,
-    "aperturas_activas": 32,
+    "aperturas_activas": 34,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
@@ -391,10 +391,173 @@
       "unidades": -36.99
     }
   ],
-  "diamantes": [],
-  "props": [],
-  "props_resumenes": [],
-  "guiones": [],
+  "diamantes": [
+    {
+      "deporte": "SOCCER",
+      "titulo": "🛡️ CYPHER AI SOCCER: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-17)",
+      "descripcion": "El **Filtro Maestro de Francotirador V11.1** bloqueó el Boleto Diamante de hoy: ningún partido combinó **cuota >= `1.55`, `+EV` real, piernas frescas y sin RLM en contra**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay Principal hoy. Revisa los **Player Props (Tiros al Arco / G+A / Gol)** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radar Informativo (Solo Referencia Estadística)",
+          "valor": "• **Mejor Ambos Anotan:** `Japan U18 vs South Korea U18` ➡️ **SÍ** (`54.8%`)\n• **Mejor Línea de Goles:** `Japan U18 vs South Korea U18` ➡️ **Más de 1.5 Goles** (`71.8%`)"
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "deporte": "SOCCER",
+      "partido": "Japan U18 vs South Korea U18",
+      "equipo": "Japan U18",
+      "jugador": "Japan U18",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Japan U18 OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Japan U18 Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Japan U18 vs South Korea U18",
+      "equipo": "Japan U18",
+      "jugador": "Japan U18",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Japan U18 OVER 4.5 Córners del Equipo",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Japan U18 Más de 4.5 Córners del Equipo"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Japan U18 vs South Korea U18",
+      "equipo": "South Korea U18",
+      "jugador": "South Korea U18",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "South Korea U18 OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "South Korea U18 Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Japan U18 vs South Korea U18",
+      "equipo": "South Korea U18",
+      "jugador": "South Korea U18",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "South Korea U18 OVER 2.5 Remates a Puerta",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "South Korea U18 Más de 2.5 Remates a Puerta"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Uruguay U20 vs Chile U20",
+      "equipo": "Chile U20",
+      "jugador": "Chile U20",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Chile U20 OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Chile U20 Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Uruguay U20 vs Chile U20",
+      "equipo": "Chile U20",
+      "jugador": "Chile U20",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Chile U20 OVER 2.5 Remates a Puerta",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Chile U20 Más de 2.5 Remates a Puerta"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Uruguay U20 vs Chile U20",
+      "equipo": "Uruguay U20",
+      "jugador": "Darwin Núñez",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/271788.png",
+      "pick": "Darwin Núñez OVER 0.5 Tiros al Arco",
+      "probabilidad": 63.6,
+      "racha_l5": "3G/2A/7SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.48,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Darwin Núñez Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.01
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Uruguay U20 vs Chile U20",
+      "equipo": "Uruguay U20",
+      "jugador": "Maxi Araújo",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/287025.png",
+      "pick": "Maxi Araújo Anota o Asiste",
+      "probabilidad": 55.1,
+      "racha_l5": "4G/1A/4SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.71,
+      "badge_floor": "🔥 G+A",
+      "pick_amigable": "Maxi Araújo Anota o Asiste",
+      "proyeccion": 0.8
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "SOCCER",
+      "texto": "**1. [Uruguay U20 vs Chile U20]** `Darwin Núñez OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `63.6%`** (`@1.48` | Proy: `1.01`)\n**2. [Uruguay U20 vs Chile U20]** `Maxi Araújo Anota o Asiste` (`🎯 TOP PROP`) ➡️ **Prob: `55.1%`** (`@1.71` | Proy: `0.80`)\n\n> 💰 **Cuota Combinada:** `2.53x` | **Prob. Conjunta:** `35.0%` | **Stake:** `1.0%`"
+    }
+  ],
+  "guiones": [
+    {
+      "titulo": "⚽ #1 Japan U18 vs South Korea U18 — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Japan U18** monopoliza la posesión y el ritmo (`1.41 xG`) $\\rightarrow$ Genera volumen directo para **Japan U18** $\\rightarrow$ Rompe el cerrojo mientras **South Korea U18** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Japan U18 o Empate)` (`71.3%`)\n  • 🎯 **Suceso 2 (Punta `Japan U18`):** `Japan U18 OVER 4.5 Córners del Equipo` (`87.0%`)\n  • ⚽ **Suceso 3 (Pegada `Japan U18`):** `Japan U18 OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `South Korea U18`):** `South Korea U18 OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`55.0%`** | Cuota Est: `5.10x` | Stake: `5.0%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #2 Uruguay U20 vs Chile U20 — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Uruguay U20** monopoliza la posesión y el ritmo (`1.41 xG`) $\\rightarrow$ Genera volumen directo para **Darwin Núñez** $\\rightarrow$ Rompe el cerrojo mientras **Chile U20** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Uruguay U20 o Empate)` (`71.3%`)\n  • 🎯 **Suceso 2 (Punta `Uruguay U20`):** `Darwin Núñez OVER 0.5 Tiros al Arco` (`63.6%`)\n  • ⚽ **Suceso 3 (Pegada `Uruguay U20`):** `Maxi Araújo Anota o Asiste` (`55.1%`)\n  • 🟨 **Suceso 4 (Desgaste `Chile U20`):** `Chile U20 OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.7%`** | Cuota Est: `5.10x` | Stake: `1.4%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+      "valor": "**1. [Japan U18 vs South Korea U18]** `1X (Japan U18 o Empate) + Japan U18 OVER 4.5 Córners del Equipo + Japan U18 OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Uruguay U20 vs Chile U20]** `1X (Uruguay U20 o Empate) + Darwin Núñez OVER 0.5 Tiros al Arco + Maxi Araújo Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.7%` | **Stake Sugerido:** `1.4%`",
+      "deporte": "SOCCER"
+    }
+  ],
   "picks_hoy": [],
   "aperturas": [
     {
@@ -1132,6 +1295,212 @@
       "hora_partido": "7:15 PM CST",
       "fecha_hora": "28 Dic • 7:15 PM CST",
       "commence_utc": "2026-12-29T01:15:00Z"
+    },
+    {
+      "id": "8d32f6234439",
+      "deporte": "SOCCER",
+      "liga": "Friendlies",
+      "fecha": "2026-12-17",
+      "duelo": "Japan U18 vs South Korea U18",
+      "equipo_a": "Japan U18",
+      "equipo_b": "South Korea U18",
+      "separador": "vs",
+      "logo_a": "",
+      "logo_b": "",
+      "linea_1": "Ganador (Local / Empate / Visita): 1.00 / 1.00 / 1.00",
+      "linea_2": "Altas / Bajas 2.5 goles: 1.00 / 1.00",
+      "casino": "Pinnacle / Consenso",
+      "captura": "2026-12-17 04:30:51",
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Japan U18 vs South Korea U18",
+          "equipo": "Japan U18",
+          "jugador": "Japan U18",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Japan U18 OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Japan U18 Más de 0.5 Goles (Anota Gol)",
+          "lado": "ALL"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Japan U18 vs South Korea U18",
+          "equipo": "Japan U18",
+          "jugador": "Japan U18",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Japan U18 OVER 4.5 Córners del Equipo",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Japan U18 Más de 4.5 Córners del Equipo",
+          "lado": "ALL"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Japan U18 vs South Korea U18",
+          "equipo": "South Korea U18",
+          "jugador": "South Korea U18",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "South Korea U18 OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "South Korea U18 Más de 0.5 Goles (Anota Gol)",
+          "lado": "ALL"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Japan U18 vs South Korea U18",
+          "equipo": "South Korea U18",
+          "jugador": "South Korea U18",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "South Korea U18 OVER 2.5 Remates a Puerta",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "South Korea U18 Más de 2.5 Remates a Puerta",
+          "lado": "ALL"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #1 Japan U18 vs South Korea U18 — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Japan U18** monopoliza la posesión y el ritmo (`1.41 xG`) $\\rightarrow$ Genera volumen directo para **Japan U18** $\\rightarrow$ Rompe el cerrojo mientras **South Korea U18** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Japan U18 o Empate)` (`71.3%`)\n  • 🎯 **Suceso 2 (Punta `Japan U18`):** `Japan U18 OVER 4.5 Córners del Equipo` (`87.0%`)\n  • ⚽ **Suceso 3 (Pegada `Japan U18`):** `Japan U18 OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `South Korea U18`):** `South Korea U18 OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`55.0%`** | Cuota Est: `5.10x` | Stake: `5.0%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Japan U18 vs South Korea U18]** `1X (Japan U18 o Empate) + Japan U18 OVER 4.5 Córners del Equipo + Japan U18 OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Uruguay U20 vs Chile U20]** `1X (Uruguay U20 o Empate) + Darwin Núñez OVER 0.5 Tiros al Arco + Maxi Araújo Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.7%` | **Stake Sugerido:** `1.4%`",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": null,
+      "fecha_corta": "17 Dic",
+      "hora_partido": "",
+      "fecha_hora": "17 Dic",
+      "commence_utc": ""
+    },
+    {
+      "id": "04e8f6993d63",
+      "deporte": "SOCCER",
+      "liga": "Friendlies",
+      "fecha": "2026-12-17",
+      "duelo": "Uruguay U20 vs Chile U20",
+      "equipo_a": "Uruguay U20",
+      "equipo_b": "Chile U20",
+      "separador": "vs",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
+      "linea_1": "Ganador (Local / Empate / Visita): 1.00 / 1.00 / 1.00",
+      "linea_2": "Altas / Bajas 2.5 goles: 1.00 / 1.00",
+      "casino": "Pinnacle / Consenso",
+      "captura": "2026-12-17 04:31:16",
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Uruguay U20 vs Chile U20",
+          "equipo": "Chile U20",
+          "jugador": "Chile U20",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Chile U20 OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Chile U20 Más de 0.5 Goles (Anota Gol)",
+          "lado": "ALL"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Uruguay U20 vs Chile U20",
+          "equipo": "Chile U20",
+          "jugador": "Chile U20",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Chile U20 OVER 2.5 Remates a Puerta",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Chile U20 Más de 2.5 Remates a Puerta",
+          "lado": "ALL"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Uruguay U20 vs Chile U20",
+          "equipo": "Uruguay U20",
+          "jugador": "Darwin Núñez",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/271788.png",
+          "pick": "Darwin Núñez OVER 0.5 Tiros al Arco",
+          "probabilidad": 63.6,
+          "racha_l5": "3G/2A/7SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.48,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Darwin Núñez Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.01,
+          "lado": "ALL"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Uruguay U20 vs Chile U20",
+          "equipo": "Uruguay U20",
+          "jugador": "Maxi Araújo",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/287025.png",
+          "pick": "Maxi Araújo Anota o Asiste",
+          "probabilidad": 55.1,
+          "racha_l5": "4G/1A/4SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.71,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Maxi Araújo Anota o Asiste",
+          "proyeccion": 0.8,
+          "lado": "ALL"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #2 Uruguay U20 vs Chile U20 — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Uruguay U20** monopoliza la posesión y el ritmo (`1.41 xG`) $\\rightarrow$ Genera volumen directo para **Darwin Núñez** $\\rightarrow$ Rompe el cerrojo mientras **Chile U20** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Uruguay U20 o Empate)` (`71.3%`)\n  • 🎯 **Suceso 2 (Punta `Uruguay U20`):** `Darwin Núñez OVER 0.5 Tiros al Arco` (`63.6%`)\n  • ⚽ **Suceso 3 (Pegada `Uruguay U20`):** `Maxi Araújo Anota o Asiste` (`55.1%`)\n  • 🟨 **Suceso 4 (Desgaste `Chile U20`):** `Chile U20 OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.7%`** | Cuota Est: `5.10x` | Stake: `1.4%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Japan U18 vs South Korea U18]** `1X (Japan U18 o Empate) + Japan U18 OVER 4.5 Córners del Equipo + Japan U18 OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Uruguay U20 vs Chile U20]** `1X (Uruguay U20 o Empate) + Darwin Núñez OVER 0.5 Tiros al Arco + Maxi Araújo Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `28.7%` | **Stake Sugerido:** `1.4%`",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": null,
+      "fecha_corta": "17 Dic",
+      "hora_partido": "",
+      "fecha_hora": "17 Dic",
+      "commence_utc": ""
     }
   ],
   "historial": [
