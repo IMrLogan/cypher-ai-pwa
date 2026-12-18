@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18 15:42 CST",
+  "updated_at": "2026-12-18 16:42 CST",
   "fecha_operativa": "2026-12-18",
   "kpis": {
-    "ganados": 694,
-    "perdidos": 522,
-    "total_auditados": 1216,
-    "win_rate": 57.1,
-    "unidades_netas": -128.85,
-    "roi_global": -10.6,
-    "picks_hoy": 30,
+    "ganados": 696,
+    "perdidos": 525,
+    "total_auditados": 1221,
+    "win_rate": 57.0,
+    "unidades_netas": -130.68,
+    "roi_global": -10.7,
+    "picks_hoy": 37,
     "aperturas_activas": 109,
     "props_true_floor_hoy": 4,
     "props_true_floor_nba_hoy": 0,
@@ -229,12 +229,12 @@
       "roi": -1.8
     },
     "NHL": {
-      "ganados": 37,
-      "perdidos": 13,
-      "total": 50,
-      "win_rate": 74.0,
-      "unidades": 8.61,
-      "roi": 17.2
+      "ganados": 39,
+      "perdidos": 16,
+      "total": 55,
+      "win_rate": 70.9,
+      "unidades": 6.78,
+      "roi": 12.3
     },
     "UFC": {
       "ganados": 8,
@@ -388,7 +388,7 @@
     },
     {
       "fecha": "2026-12-17",
-      "unidades": -24.32
+      "unidades": -26.15
     }
   ],
   "diamantes": [
@@ -405,6 +405,22 @@
         {
           "titulo": "💎 Bala de Plata #2: Iowa State Cyclones @ Missouri State Bears (NCAA D1)",
           "valor": "**Mercado:** Hándicap (Spread)\n`Missouri State Bears +29.5` ➡️ **Prob:** `94.8%` | **Cuota:** `1.91` | **Edge:** `+42.4%`"
+        }
+      ]
+    },
+    {
+      "deporte": "NHL",
+      "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NHL — 2026-12-18",
+      "descripcion": "Selección de máxima ventaja matemática en mercados **Draftea** (2 jugada(s) élite).",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 Bala de Plata #1: Detroit Red Wings @ Philadelphia Flyers",
+          "valor": "**Mercado Draftea:** Handicap\n`Philadelphia Flyers +1.5` ➡️ **Prob:** `79.5%` | **Cuota:** `1.62` | **Edge:** `+20.3%`"
+        },
+        {
+          "titulo": "💎 Bala de Plata #2: New York Islanders @ Vegas Golden Knights",
+          "valor": "**Mercado Draftea:** Handicap\n`Vegas Golden Knights +1.5` ➡️ **Prob:** `77.4%` | **Cuota:** `1.62` | **Edge:** `+18.3%`"
         }
       ]
     },
@@ -1296,6 +1312,31 @@
       "deporte": "NCAAB"
     },
     {
+      "titulo": "🎬 Guion Lluvia de Goles Draftea: NSH @ NYR",
+      "valor": "1️⃣ **Goles Totales:** `Más de 6.5` (`48.2%`)\n2️⃣ **Ambos Anotan (60m Sin TE):** `Sí` (`91.4%`)\n3️⃣ **Total de Goles (New York Rangers):** `Más de 2.5` (`62.2%`)\n📊 *Proyección 60m:* `NSH 3.17 - 3.07 NYR`",
+      "deporte": "NHL"
+    },
+    {
+      "titulo": "🎬 Guion Dominio Local: DET @ PHI",
+      "valor": "1️⃣ **1X2 (60m Sin TE):** `Philadelphia Flyers Gana` (`51.7%`)\n2️⃣ **Total de Goles (Philadelphia Flyers):** `Más de 2.5` (`61.6%`)\n3️⃣ **¿Habrá Tiempo Extra?:** `No` (`82.5%`)\n📊 *Proyección 60m:* `DET 2.40 - 3.04 PHI`",
+      "deporte": "NHL"
+    },
+    {
+      "titulo": "🎬 Guion Lluvia de Goles Draftea: SEA @ PIT",
+      "valor": "1️⃣ **Goles Totales:** `Más de 6.5` (`54.4%`)\n2️⃣ **Ambos Anotan (60m Sin TE):** `Sí` (`92.9%`)\n3️⃣ **Total de Goles (Pittsburgh Penguins):** `Más de 2.5` (`65.6%`)\n📊 *Proyección 60m:* `SEA 3.40 - 3.24 PIT`",
+      "deporte": "NHL"
+    },
+    {
+      "titulo": "🎬 Guion Lluvia de Goles Draftea: ANA @ MIN",
+      "valor": "1️⃣ **Goles Totales:** `Más de 6.5` (`52.7%`)\n2️⃣ **Ambos Anotan (60m Sin TE):** `Sí` (`92.5%`)\n3️⃣ **Total de Goles (Minnesota Wild):** `Más de 2.5` (`67.5%`)\n📊 *Proyección 60m:* `ANA 3.19 - 3.34 MIN`",
+      "deporte": "NHL"
+    },
+    {
+      "titulo": "🎬 Guion Lluvia de Goles Draftea: CAR @ COL",
+      "valor": "1️⃣ **Goles Totales:** `Más de 6.5` (`54.7%`)\n2️⃣ **Ambos Anotan (60m Sin TE):** `Sí` (`92.9%`)\n3️⃣ **Total de Goles (Colorado Avalanche):** `Más de 3.5` (`50.2%`)\n📊 *Proyección 60m:* `CAR 3.13 - 3.54 COL`",
+      "deporte": "NHL"
+    },
+    {
       "titulo": "⚽ #1 Nice vs Toulouse — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
       "valor": "📖 **Cadena Causal:** **Nice** monopoliza la posesión y el ritmo (`1.41 xG`) $\\rightarrow$ Genera volumen directo para **Nice** $\\rightarrow$ Rompe el cerrojo mientras **Toulouse** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Nice o Empate)` (`72.3%`)\n  • 🎯 **Suceso 2 (Punta `Nice`):** `Nice OVER 4.5 Córners del Equipo` (`87.0%`)\n  • ⚽ **Suceso 3 (Pegada `Nice`):** `Nice OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Toulouse`):** `Toulouse OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`55.0%`** | Cuota Est: `5.10x` | Stake: `5.0%`*",
       "deporte": "SOCCER"
@@ -1598,6 +1639,300 @@
       "hora_partido": "",
       "fecha_hora": "18 Dic",
       "commence_utc": ""
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-18",
+      "duelo": "New York Islanders @ Vegas Golden Knights",
+      "pick_principal": "Handicap: Vegas Golden Knights +1.5",
+      "cuota": 1.62,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "7929e14faa14",
+      "equipo_a": "New York Islanders",
+      "equipo_b": "Vegas Golden Knights",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `NYI 2.79` - `3.39 VGK` (Total Vegas: `6.5`)\n• **Prob. 60m:** `VGK 50.9%` | `Empate (TE) 16.5%` | `NYI 32.6%`\n• **Ambos Anotan (60m):** `Sí 90.8%` | **Racha L10:** `NYI 3G (L1)` vs `VGK 5G (OT2)`\n• ⏱️ `NYI` juega 3ro en 4 noches"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Handicap",
+        "texto": "Vegas Golden Knights +1.5",
+        "prob": 77.4
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 1.91 vs 1.91",
+        "linea_2": "Goles Totales: 6.5 goles",
+        "casino": "ESPN Consenso (Respaldo)",
+        "captura": "2026-12-18 08:30:04"
+      },
+      "fecha_corta": "18 Dic",
+      "hora_partido": "9:00 PM CST",
+      "fecha_hora": "18 Dic • 9:00 PM CST",
+      "commence_utc": "2026-12-19T03:00:00Z"
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-18",
+      "duelo": "Carolina Hurricanes @ Colorado Avalanche",
+      "pick_principal": "Handicap: Colorado Avalanche +1.5",
+      "cuota": 1.62,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "f160e71ba6e9",
+      "equipo_a": "Carolina Hurricanes",
+      "equipo_b": "Colorado Avalanche",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `CAR 3.13` - `3.54 COL` (Total Vegas: `6.5`)\n• **Prob. 60m:** `COL 48.2%` | `Empate (TE) 16.1%` | `CAR 35.7%`\n• **Ambos Anotan (60m):** `Sí 92.9%` | **Racha L10:** `CAR 8G (L1)` vs `COL 7G (W1)`\n• ⚠️ `CAR` en Back-to-Back de visita (probable portero suplente)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Handicap",
+        "texto": "Colorado Avalanche +1.5",
+        "prob": 74.5
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 1.91 vs 1.91",
+        "linea_2": "Goles Totales: 6.5 goles",
+        "casino": "ESPN Consenso (Respaldo)",
+        "captura": "2026-12-18 08:30:04"
+      },
+      "fecha_corta": "18 Dic",
+      "hora_partido": "8:00 PM CST",
+      "fecha_hora": "18 Dic • 8:00 PM CST",
+      "commence_utc": "2026-12-19T02:00:00Z"
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-18",
+      "duelo": "Anaheim Ducks @ Minnesota Wild",
+      "pick_principal": "Total de Goles (Minnesota Wild): Minnesota Wild Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "957151d2c39d",
+      "equipo_a": "Anaheim Ducks",
+      "equipo_b": "Minnesota Wild",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `ANA 3.19` - `3.34 MIN` (Total Vegas: `6.5`)\n• **Prob. 60m:** `MIN 44.0%` | `Empate (TE) 16.5%` | `ANA 39.5%`\n• **Ambos Anotan (60m):** `Sí 92.5%` | **Racha L10:** `ANA 5G (W2)` vs `MIN 5G (W2)`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Total de Goles (Minnesota Wild)",
+        "texto": "Minnesota Wild Más de 2.5 Goles",
+        "prob": 67.5
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 1.91 vs 1.91",
+        "linea_2": "Goles Totales: 6.5 goles",
+        "casino": "ESPN Consenso (Respaldo)",
+        "captura": "2026-12-18 08:30:04"
+      },
+      "fecha_corta": "18 Dic",
+      "hora_partido": "7:00 PM CST",
+      "fecha_hora": "18 Dic • 7:00 PM CST",
+      "commence_utc": "2026-12-19T01:00:00Z"
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-18",
+      "duelo": "Montréal Canadiens @ Buffalo Sabres",
+      "pick_principal": "Handicap: Buffalo Sabres +1.5",
+      "cuota": 1.62,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "7083acfc0df7",
+      "equipo_a": "Montréal Canadiens",
+      "equipo_b": "Buffalo Sabres",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `MTL 2.96` - `2.93 BUF` (Total Vegas: `6.5`)\n• **Prob. 60m:** `BUF 40.9%` | `Empate (TE) 17.4%` | `MTL 41.7%`\n• **Ambos Anotan (60m):** `Sí 89.8%` | **Racha L10:** `MTL 3G (W2)` vs `BUF 6G (W3)`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Handicap",
+        "texto": "Buffalo Sabres +1.5",
+        "prob": 69.9
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 1.91 vs 1.91",
+        "linea_2": "Goles Totales: 6.5 goles",
+        "casino": "ESPN Consenso (Respaldo)",
+        "captura": "2026-12-18 08:30:04"
+      },
+      "fecha_corta": "18 Dic",
+      "hora_partido": "6:30 PM CST",
+      "fecha_hora": "18 Dic • 6:30 PM CST",
+      "commence_utc": "2026-12-19T00:30:00Z"
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-18",
+      "duelo": "Seattle Kraken @ Pittsburgh Penguins",
+      "pick_principal": "Total de Goles (Seattle Kraken): Seattle Kraken Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "2fdae9e59ef2",
+      "equipo_a": "Seattle Kraken",
+      "equipo_b": "Pittsburgh Penguins",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `SEA 3.40` - `3.24 PIT` (Total Vegas: `6.5`)\n• **Prob. 60m:** `PIT 39.4%` | `Empate (TE) 16.3%` | `SEA 44.3%`\n• **Ambos Anotan (60m):** `Sí 92.9%` | **Racha L10:** `SEA 3G (OT1)` vs `PIT 6G (OT1)`\n• ⚠️ `PIT` en Back-to-Back (0 días descanso)\n• ⚠️ `SEA` en Back-to-Back de visita (probable portero s"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Total de Goles (Seattle Kraken)",
+        "texto": "Seattle Kraken Más de 2.5 Goles",
+        "prob": 68.7
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 1.91 vs 1.91",
+        "linea_2": "Goles Totales: 6.5 goles",
+        "casino": "ESPN Consenso (Respaldo)",
+        "captura": "2026-12-18 08:30:04"
+      },
+      "fecha_corta": "18 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "18 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-19T00:00:00Z"
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-18",
+      "duelo": "Detroit Red Wings @ Philadelphia Flyers",
+      "pick_principal": "Handicap: Philadelphia Flyers +1.5",
+      "cuota": 1.62,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "ddb033f1de57",
+      "equipo_a": "Detroit Red Wings",
+      "equipo_b": "Philadelphia Flyers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `DET 2.40` - `3.04 PHI` (Total Vegas: `5.5`)\n• **Prob. 60m:** `PHI 51.7%` | `Empate (TE) 17.5%` | `DET 30.8%`\n• **Ambos Anotan (60m):** `Sí 86.7%` | **Racha L10:** `DET 3G (W2)` vs `PHI 4G (W3)`\n• ⚠️ `DET` en Back-to-Back de visita (probable portero suplente)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Handicap",
+        "texto": "Philadelphia Flyers +1.5",
+        "prob": 79.5
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 1.91 vs 1.91",
+        "linea_2": "Goles Totales: 5.5 goles",
+        "casino": "ESPN Consenso (Respaldo)",
+        "captura": "2026-12-18 08:30:04"
+      },
+      "fecha_corta": "18 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "18 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-19T00:00:00Z"
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-18",
+      "duelo": "Nashville Predators @ New York Rangers",
+      "pick_principal": "Total de Goles (Nashville Predators): Nashville Predators Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "405b06270abd",
+      "equipo_a": "Nashville Predators",
+      "equipo_b": "New York Rangers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
+      "contexto": [
+        {
+          "titulo": "📋 Factores Clave y Matriz Draftea",
+          "valor": "• **Proyección 60m:** `NSH 3.17` - `3.07 NYR` (Total Vegas: `6.5`)\n• **Prob. 60m:** `NYR 40.1%` | `Empate (TE) 16.9%` | `NSH 43.0%`\n• **Ambos Anotan (60m):** `Sí 91.4%` | **Racha L10:** `NSH 4G (L1)` vs `NYR 5G (L1)`\n• ⏱️ `NYR` juega 3ro en 4 noches"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Total de Goles (Nashville Predators)",
+        "texto": "Nashville Predators Más de 2.5 Goles",
+        "prob": 64.2
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "ML (Inc. TE): 1.91 vs 1.91",
+        "linea_2": "Goles Totales: 6.5 goles",
+        "casino": "ESPN Consenso (Respaldo)",
+        "captura": "2026-12-18 08:30:04"
+      },
+      "fecha_corta": "18 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "18 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-19T00:00:00Z"
     },
     {
       "deporte": "NCAAB",
@@ -6481,6 +6816,56 @@
   ],
   "historial": [
     {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-17",
+      "duelo": "Carolina Hurricanes @ Utah Mammoth",
+      "pick_principal": "ML (Inc. TE): Carolina Hurricanes ML",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-17",
+      "duelo": "Dallas Stars @ Edmonton Oilers",
+      "pick_principal": "Total de Goles (Dallas Stars): Dallas Stars Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-17",
+      "duelo": "Seattle Kraken @ Columbus Blue Jackets",
+      "pick_principal": "Total de Goles (Columbus Blue Jackets): Columbus Blue Jackets Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Ganado",
+      "ganancia": 0.55
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-17",
+      "duelo": "Los Angeles Kings @ Pittsburgh Penguins",
+      "pick_principal": "Handicap: Pittsburgh Penguins +1.5",
+      "cuota": 1.62,
+      "estado": "Ganado",
+      "ganancia": 0.62
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-17",
+      "duelo": "St. Louis Blues @ Boston Bruins",
+      "pick_principal": "Handicap: Boston Bruins +1.5",
+      "cuota": 1.62,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
       "deporte": "NCAAB",
       "liga": "NCAA D1",
       "fecha": "2026-12-17",
@@ -7229,56 +7614,6 @@
       "cuota": 1.91,
       "estado": "Perdido",
       "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-15",
-      "duelo": "East Texas A&M Lions @ Central Arkansas Bears",
-      "pick_principal": "Moneyline (Ganador): Central Arkansas Bears ML",
-      "cuota": 1.12,
-      "estado": "Ganado",
-      "ganancia": 0.12
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-15",
-      "duelo": "Drexel Dragons @ Pittsburgh Panthers",
-      "pick_principal": "Hándicap (Spread): Drexel Dragons +20.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-15",
-      "duelo": "UT Rio Grande Valley Vaqueros @ Dayton Flyers",
-      "pick_principal": "Hándicap (Spread): UT Rio Grande Valley Vaqueros +13.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-15",
-      "duelo": "Central Connecticut Blue Devils @ VCU Rams",
-      "pick_principal": "Hándicap (Spread): Central Connecticut Blue Devils +28.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-15",
-      "duelo": "North Carolina Central Eagles @ High Point Panthers",
-      "pick_principal": "Hándicap (Spread): North Carolina Central Eagles +30.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
     }
   ]
 }
