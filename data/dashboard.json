@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 17:12 CST",
+  "updated_at": "2026-12-17 18:12 CST",
   "fecha_operativa": "2026-12-17",
   "kpis": {
     "ganados": 689,
@@ -8,7 +8,7 @@
     "win_rate": 57.2,
     "unidades_netas": -127.19,
     "roi_global": -10.6,
-    "picks_hoy": 25,
+    "picks_hoy": 26,
     "aperturas_activas": 59,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
@@ -16,8 +16,8 @@
     "props_true_floor_soccer_hoy": 0,
     "props_nba_hit_rate": 53.7,
     "props_true_floor_hit_rate": 52.6,
-    "props_nfl_hit_rate": 58.4,
-    "props_nfl_true_floor_hit_rate": 100.0,
+    "props_nfl_hit_rate": 57.9,
+    "props_nfl_true_floor_hit_rate": 85.7,
     "props_soccer_hit_rate": 44.4,
     "props_soccer_true_floor_hit_rate": 71.8
   },
@@ -56,20 +56,20 @@
     }
   },
   "props_calibracion_nfl": {
-    "auditados": 149,
-    "ganados": 87,
-    "perdidos": 62,
+    "auditados": 152,
+    "ganados": 88,
+    "perdidos": 64,
     "push": 0,
-    "hit_rate_pct": 58.4,
-    "unidades": 14.73,
-    "roi_pct": 9.9,
+    "hit_rate_pct": 57.9,
+    "unidades": 13.6,
+    "roi_pct": 8.9,
     "true_floor": {
-      "auditados": 6,
+      "auditados": 7,
       "ganados": 6,
-      "perdidos": 0,
-      "hit_rate_pct": 100.0,
-      "unidades": 5.22,
-      "roi_pct": 87.0
+      "perdidos": 1,
+      "hit_rate_pct": 85.7,
+      "unidades": 4.22,
+      "roi_pct": 60.3
     },
     "cubetas": {
       "70-74%": {
@@ -79,8 +79,8 @@
       },
       "75-79%": {
         "ganados": 7,
-        "total": 10,
-        "pct": 70.0
+        "total": 11,
+        "pct": 63.6
       },
       "80%+": {
         "ganados": 9,
@@ -429,6 +429,18 @@
       ]
     },
     {
+      "deporte": "NFL",
+      "titulo": "🛡️ NFL CYPHER AI: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-17)",
+      "descripcion": "El **Filtro Maestro de Francotirador V11.0** bloqueó el Boleto Diamante de hoy debido a **QBs en duda (GTD), viento/lluvia severa, dinero Sharp en contra (RLM) o márgenes sin valor**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay de Equipos hoy. Revisa los **True Floor Props** y los **Guiones de Control de Reloj** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radares Informativos (Solo Referencia)",
+          "valor": "• **Hándicap con mayor cobertura:** `SF @ LAC` ➡️ **LAC +10.0** (`57.7%`)\n• **Total con mayor proyección:** `SF @ LAC` ➡️ **MENOS DE (Under) 50.5** (`53.7%`)"
+        }
+      ]
+    },
+    {
       "deporte": "NHL",
       "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NHL — 2026-12-17",
       "descripcion": "Selección de máxima ventaja matemática en mercados **Draftea** (2 jugada(s) élite).",
@@ -587,6 +599,54 @@
       "pick_amigable": "Jock Landale Más de 26.5 Pts+Reb+Ast (PRA)"
     },
     {
+      "deporte": "NFL",
+      "partido": "SF @ LAC",
+      "equipo": "SF",
+      "jugador": "QB B.Purdy",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB B.Purdy OVER 252.5 Yds Pase",
+      "probabilidad": 83.3,
+      "racha_l5": "🔴🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB B.Purdy Más de 252.5 Yds Pase"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "SF @ LAC",
+      "equipo": "LAC",
+      "jugador": "QB J.Herbert",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB J.Herbert OVER 168.5 Yds Pase",
+      "probabilidad": 81.2,
+      "racha_l5": "🟢🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB J.Herbert Más de 168.5 Yds Pase"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "SF @ LAC",
+      "equipo": "SF",
+      "jugador": "RB C.McCaffrey",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB C.McCaffrey OVER 57.5 Yds Tierra",
+      "probabilidad": 78.3,
+      "racha_l5": "🟢🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "RB C.McCaffrey Más de 57.5 Yds Tierra"
+    },
+    {
       "deporte": "NBA",
       "partido": "Atlanta Hawks @ Denver Nuggets",
       "equipo": "Atlanta Hawks",
@@ -633,6 +693,22 @@
       "ratio_l10": "5/8",
       "badge_floor": "",
       "pick_amigable": "Pascal Siakam Más de 24.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "SF @ LAC",
+      "equipo": "LAC",
+      "jugador": "RB O.Hampton",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB O.Hampton UNDER 65.5 Yds Tierra",
+      "probabilidad": 68.5,
+      "racha_l5": "🔴🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "RB O.Hampton Menos de 65.5 Yds Tierra"
     },
     {
       "deporte": "NBA",
@@ -785,6 +861,10 @@
       "texto": "**1. [Dallas Mavericks]** `Cooper Flagg OVER 44.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `88.5%`** (`@1.87` | Proy: `54.1` | 🟢🟢🔴🟢🟢)\n**2. [Atlanta Hawks]** `Jock Landale OVER 26.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `85.1%`** (`@1.87` | Proy: `31.9` | 🟢)\n**3. [Atlanta Hawks]** `Nickeil Alexander-Walker OVER 21.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `71.5%`** (`@1.87` | Proy: `24.4` | 🔴🟢🟢🟢🔴)\n**4. [Denver Nuggets]** `Nikola Jokic OVER 36.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `71.3%`** (`@1.87` | Proy: `40.0` | 🟢🟢🔴🔴🟢)\n\n> 💰 **Cuota Real Combinada:** `12.23x` | **Prob. Conjunta Calibrada:** `38.4%` | **Stake:** `4.9%`"
     },
     {
+      "deporte": "NFL",
+      "texto": "**1. [SF]** `QB B.Purdy OVER 252.5 Yds Pase` (`🛡️ SÓLIDO`) ➡️ **Prob: `83.3%`** (`@1.87` | Proy: `297.9` | 🔴🟢🟢🟢🔴)\n**2. [LAC]** `QB J.Herbert OVER 168.5 Yds Pase` (`🛡️ SÓLIDO`) ➡️ **Prob: `81.2%`** (`@1.87` | Proy: `208.5` | 🟢🔴🔴🟢🟢)\n**3. [SF]** `RB C.McCaffrey OVER 57.5 Yds Tierra` (`🛡️ SÓLIDO`) ➡️ **Prob: `78.3%`** (`@1.87` | Proy: `70.5` | 🟢🔴🔴🟢🟢)\n**4. [LAC]** `RB O.Hampton UNDER 65.5 Yds Tierra` (`🛡️ SÓLIDO`) ➡️ **Prob: `68.5%`** (`@1.87` | Proy: `54.0` | 🔴🔴🔴🟢🟢)\n\n> 💰 **Cuota Real Combinada:** `12.23x` | **Prob. Conjunta Calibrada:** `36.3%` | **Stake:** `4.6%`"
+    },
+    {
       "deporte": "SOCCER",
       "texto": "**1. [Uruguay U20 vs Chile U20]** `Darwin Núñez OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `63.6%`** (`@1.48` | Proy: `1.01`)\n**2. [Uruguay U20 vs Chile U20]** `Maxi Araújo Anota o Asiste` (`🎯 TOP PROP`) ➡️ **Prob: `55.1%`** (`@1.71` | Proy: `0.80`)\n\n> 💰 **Cuota Combinada:** `2.53x` | **Prob. Conjunta:** `35.0%` | **Stake:** `1.0%`"
     }
@@ -834,6 +914,16 @@
       "titulo": "🎬 Guion Dominio NCAAB: Jackson State Tigers @ Oklahoma Sooners",
       "valor": "1️⃣ **Hándicap:** `Oklahoma Sooners -25.5` (`89.1%`)\n2️⃣ **Totales:** `Menos de 142.5 pts` (`50.7%`)\n📊 *Proyección Tempo-Free:* `Jackson State Tigers 66.7 - 75.5 Oklahoma Sooners`",
       "deporte": "NCAAB"
+    },
+    {
+      "titulo": "🏈 #1 SF @ LAC — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **SF** toma el control del marcador (`66.7%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB C.McCaffrey** (`DvP Tierra #18`) $\\rightarrow$ **LAC** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB J.Herbert** [🦓 Ref Over (Adrian Hill)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana SF (ML)` (`66.7%`)\n  • 🏃 **Suceso 2 (Reloj `SF`):** `RB C.McCaffrey OVER 57.5 Yds Tierra` (Proy: `70.5` | `78.3%`)\n  • 🎯 **Suceso 3 (Aire `SF`):** `QB B.Purdy OVER 252.5 Yds Pase` (Proy: `297.9` | `83.3%`)\n  • 📡 **Suceso 4 (Persecución `LAC`):** `QB J.Herbert OVER 168.5 Yds Pase` (Proy: `208.5` | `81.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`48.7%`** | Cuota Est: `5.50x` | Stake: `4.6%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [SF @ LAC]** `Gana SF + RB C.McCaffrey OVER 57.5 Yds Tierra (SF) + QB J.Herbert OVER 168.5 Yds Pase (LAC)`\n   └ 🎯 **Prob. SGP Correlacionada:** `48.7%` | **Stake Sugerido:** `4.6%`",
+      "deporte": "NFL"
     },
     {
       "titulo": "🎬 Guion Lluvia de Goles Draftea: STL @ BOS",
@@ -1266,6 +1356,136 @@
       "hora_partido": "6:00 PM CST",
       "fecha_hora": "17 Dic • 6:00 PM CST",
       "commence_utc": "2026-12-18T00:00:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-17",
+      "duelo": "SF @ LAC",
+      "pick_principal": "Ganador: SF",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "24a9ba16556c",
+      "equipo_a": "SF",
+      "equipo_b": "LAC",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (50.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`53.7%` | Cuota: `1.91`) *(Ap: `47.5`)*\n> **Proyección V11.0:** `50.8` pts (`SF: 28.9` - `LAC: 21.9`)\n> 📈 **Hit Rate Over 50.5 (L5):** `40%` (`SF:` 🟢🔴🔴🟢🔴 | `LAC:` 🔴🟢🔴🔴🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "SF",
+        "prob": 66.7
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "LAC +10.0",
+        "prob": 57.7
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 50.5 pts",
+        "prob": 53.7
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "SF @ LAC",
+          "equipo": "SF",
+          "jugador": "QB B.Purdy",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB B.Purdy OVER 252.5 Yds Pase",
+          "probabilidad": 83.3,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB B.Purdy Más de 252.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "SF @ LAC",
+          "equipo": "LAC",
+          "jugador": "QB J.Herbert",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Herbert OVER 168.5 Yds Pase",
+          "probabilidad": 81.2,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB J.Herbert Más de 168.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "SF @ LAC",
+          "equipo": "SF",
+          "jugador": "RB C.McCaffrey",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB C.McCaffrey OVER 57.5 Yds Tierra",
+          "probabilidad": 78.3,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB C.McCaffrey Más de 57.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "SF @ LAC",
+          "equipo": "LAC",
+          "jugador": "RB O.Hampton",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB O.Hampton UNDER 65.5 Yds Tierra",
+          "probabilidad": 68.5,
+          "racha_l5": "🔴🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB O.Hampton Menos de 65.5 Yds Tierra",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 SF @ LAC — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **SF** toma el control del marcador (`66.7%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB C.McCaffrey** (`DvP Tierra #18`) $\\rightarrow$ **LAC** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB J.Herbert** [🦓 Ref Over (Adrian Hill)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana SF (ML)` (`66.7%`)\n  • 🏃 **Suceso 2 (Reloj `SF`):** `RB C.McCaffrey OVER 57.5 Yds Tierra` (Proy: `70.5` | `78.3%`)\n  • 🎯 **Suceso 3 (Aire `SF`):** `QB B.Purdy OVER 252.5 Yds Pase` (Proy: `297.9` | `83.3%`)\n  • 📡 **Suceso 4 (Persecución `LAC`):** `QB J.Herbert OVER 168.5 Yds Pase` (Proy: `208.5` | `81.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`48.7%`** | Cuota Est: `5.50x` | Stake: `4.6%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [SF @ LAC]** `Gana SF + RB C.McCaffrey OVER 57.5 Yds Tierra (SF) + QB J.Herbert OVER 168.5 Yds Pase (LAC)`\n   └ 🎯 **Prob. SGP Correlacionada:** `48.7%` | **Stake Sugerido:** `4.6%`",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap LAC: +13.0 pts",
+        "linea_2": "Altas / Bajas: 47.5 pts",
+        "casino": "BetOnline.ag",
+        "captura": "2026-12-09 10:00:09"
+      },
+      "fecha_corta": "17 Dic",
+      "hora_partido": "7:15 PM CST",
+      "fecha_hora": "17 Dic • 7:15 PM CST",
+      "commence_utc": "2026-12-18T01:15:00Z"
     },
     {
       "deporte": "NHL",
@@ -2615,8 +2835,88 @@
       "linea_2": "Altas / Bajas: 47.5 pts",
       "casino": "BetOnline.ag",
       "captura": "2026-12-09 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "SF @ LAC",
+          "equipo": "SF",
+          "jugador": "QB B.Purdy",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB B.Purdy OVER 252.5 Yds Pase",
+          "probabilidad": 83.3,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB B.Purdy Más de 252.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "SF @ LAC",
+          "equipo": "LAC",
+          "jugador": "QB J.Herbert",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Herbert OVER 168.5 Yds Pase",
+          "probabilidad": 81.2,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB J.Herbert Más de 168.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "SF @ LAC",
+          "equipo": "SF",
+          "jugador": "RB C.McCaffrey",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB C.McCaffrey OVER 57.5 Yds Tierra",
+          "probabilidad": 78.3,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB C.McCaffrey Más de 57.5 Yds Tierra",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "SF @ LAC",
+          "equipo": "LAC",
+          "jugador": "RB O.Hampton",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB O.Hampton UNDER 65.5 Yds Tierra",
+          "probabilidad": 68.5,
+          "racha_l5": "🔴🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB O.Hampton Menos de 65.5 Yds Tierra",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 SF @ LAC — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **SF** toma el control del marcador (`66.7%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB C.McCaffrey** (`DvP Tierra #18`) $\\rightarrow$ **LAC** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB J.Herbert** [🦓 Ref Over (Adrian Hill)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana SF (ML)` (`66.7%`)\n  • 🏃 **Suceso 2 (Reloj `SF`):** `RB C.McCaffrey OVER 57.5 Yds Tierra` (Proy: `70.5` | `78.3%`)\n  • 🎯 **Suceso 3 (Aire `SF`):** `QB B.Purdy OVER 252.5 Yds Pase` (Proy: `297.9` | `83.3%`)\n  • 📡 **Suceso 4 (Persecución `LAC`):** `QB J.Herbert OVER 168.5 Yds Pase` (Proy: `208.5` | `81.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`48.7%`** | Cuota Est: `5.50x` | Stake: `4.6%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [SF @ LAC]** `Gana SF + RB C.McCaffrey OVER 57.5 Yds Tierra (SF) + QB J.Herbert OVER 168.5 Yds Pase (LAC)`\n   └ 🎯 **Prob. SGP Correlacionada:** `48.7%` | **Stake Sugerido:** `4.6%`",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "17 Dic",
       "hora_partido": "7:15 PM CST",
