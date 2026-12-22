@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-22 16:42 CST",
+  "updated_at": "2026-12-22 17:12 CST",
   "fecha_operativa": "2026-12-22",
   "kpis": {
-    "ganados": 746,
-    "perdidos": 537,
-    "total_auditados": 1283,
-    "win_rate": 58.1,
-    "unidades_netas": -93.91,
-    "roi_global": -7.3,
-    "picks_hoy": 39,
+    "ganados": 752,
+    "perdidos": 539,
+    "total_auditados": 1291,
+    "win_rate": 58.2,
+    "unidades_netas": -89.93,
+    "roi_global": -7.0,
+    "picks_hoy": 42,
     "aperturas_activas": 105,
-    "props_true_floor_hoy": 0,
-    "props_true_floor_nba_hoy": 0,
+    "props_true_floor_hoy": 1,
+    "props_true_floor_nba_hoy": 1,
     "props_true_floor_nfl_hoy": 0,
     "props_true_floor_soccer_hoy": 0,
-    "props_nba_hit_rate": 55.2,
-    "props_true_floor_hit_rate": 56.5,
+    "props_nba_hit_rate": 55.9,
+    "props_true_floor_hit_rate": 52.0,
     "props_nfl_hit_rate": 59.5,
     "props_nfl_true_floor_hit_rate": 83.3,
     "props_soccer_hit_rate": 46.4,
     "props_soccer_true_floor_hit_rate": 70.7
   },
   "props_calibracion_nba": {
-    "auditados": 480,
-    "ganados": 265,
-    "perdidos": 215,
+    "auditados": 519,
+    "ganados": 290,
+    "perdidos": 229,
     "push": 0,
-    "hit_rate_pct": 55.2,
-    "unidades": 12.63,
-    "roi_pct": 2.6,
+    "hit_rate_pct": 55.9,
+    "unidades": 20.38,
+    "roi_pct": 3.9,
     "true_floor": {
-      "auditados": 23,
+      "auditados": 25,
       "ganados": 13,
-      "perdidos": 10,
-      "hit_rate_pct": 56.5,
-      "unidades": -0.19,
-      "roi_pct": -0.8
+      "perdidos": 12,
+      "hit_rate_pct": 52.0,
+      "unidades": -2.19,
+      "roi_pct": -8.7
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 54,
-        "total": 88,
-        "pct": 61.4
+        "ganados": 58,
+        "total": 96,
+        "pct": 60.4
       },
       "75-79%": {
-        "ganados": 35,
-        "total": 71,
-        "pct": 49.3
+        "ganados": 38,
+        "total": 77,
+        "pct": 49.4
       },
       "80%+": {
-        "ganados": 31,
-        "total": 52,
-        "pct": 59.6
+        "ganados": 35,
+        "total": 57,
+        "pct": 61.4
       }
     }
   },
@@ -205,12 +205,12 @@
   ],
   "resumen_deportes": {
     "NBA": {
-      "ganados": 185,
-      "perdidos": 94,
-      "total": 279,
-      "win_rate": 66.3,
-      "unidades": 10.95,
-      "roi": 3.9
+      "ganados": 191,
+      "perdidos": 96,
+      "total": 287,
+      "win_rate": 66.6,
+      "unidades": 14.93,
+      "roi": 5.2
     },
     "NCAAB": {
       "ganados": 136,
@@ -388,10 +388,30 @@
     },
     {
       "fecha": "2026-12-21",
-      "unidades": 21.69
+      "unidades": 26.97
     }
   ],
   "diamantes": [
+    {
+      "deporte": "NBA",
+      "titulo": "💎 CYPHER AI: FILTRO MAESTRO 'PICKS DIAMANTE' (2026-12-22)",
+      "descripcion": "Selección institucional de **Francotirador V14.0 (Cero Relleno)**. Solo aparecen los partidos que superaron las **3 Compuertas de Convergencia** (Híbrido 60/40 SOS, Four Factors, Zonas, Árbitros, Regresos y Escudo RLM).",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 BALA DE PLATA ÚNICA: APUESTA DIRECTA BLINDADA (1 SELECCIÓN)",
+          "valor": "**1. Toronto Raptors @ Washington Wizards** — `💎💎 DIAMANTE ÉLITE (Grado A)`\n> 🎯 **Pick Diamante:** `MENOS DE (Under) 220.5 Pts` (`58.2%` Prob Calibrada | Cuota: `1.91`)\n> 🛡️ **Auditoría 3 Compuertas:** Proy V14 `216.9p` | Hit L5 `60%`\n> ⭐ **Prop Ancla del Juego:** `RJ Barrett OVER 15.5 Puntos (Proy: 18.7 | Prob: 86.1%)`"
+        },
+        {
+          "titulo": "💰 Matemática del Boleto Diamante",
+          "valor": "> **Cuota Total:** `1.91x`\n> **Probabilidad Conjunta Real:** `58.2%`\n> **Stake Institucional Sugerido:** `2.2%` del Bankroll *(Se recomienda jugar también cada Bala de Plata en derecho)*"
+        },
+        {
+          "titulo": "📌 Radares Especiales de la Jornada (Líderes por Mercado)",
+          "valor": "• **Hándicap Más Sólido:** `Detroit Pistons @ Oklahoma City Thunder` ➡️ **Oklahoma City Thunder -1.5** (`62.8%`)\n• **Total Más Sólido (O/U):** `Dallas Mavericks @ Golden State Warriors` ➡️ **MÁS DE (Over) 221.5** (`58.9%`)"
+        }
+      ]
+    },
     {
       "deporte": "NCAAB",
       "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NCAAB — 2026-12-22",
@@ -425,9 +445,227 @@
       ]
     }
   ],
-  "props": [],
-  "props_resumenes": [],
+  "props": [
+    {
+      "deporte": "NBA",
+      "partido": "Detroit Pistons @ Oklahoma City Thunder",
+      "equipo": "Oklahoma City Thunder",
+      "jugador": "Shai Gilgeous-Alexander",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+      "pick": "Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 79.4,
+      "racha_l5": "🟢🟢🟢🔴🟢",
+      "es_true_floor": true,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/7",
+      "badge_floor": "🔒 TRUE FLOOR 6/7",
+      "pick_amigable": "Shai Gilgeous-Alexander Más de 33.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Toronto Raptors @ Washington Wizards",
+      "equipo": "Toronto Raptors",
+      "jugador": "RJ Barrett",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png",
+      "pick": "RJ Barrett OVER 15.5 Puntos",
+      "probabilidad": 86.1,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "RJ Barrett Más de 15.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Dallas Mavericks @ Golden State Warriors",
+      "equipo": "Dallas Mavericks",
+      "jugador": "Cooper Flagg",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
+      "pick": "Cooper Flagg OVER 9.5 Asistencias",
+      "probabilidad": 84.4,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/7",
+      "badge_floor": "",
+      "pick_amigable": "Cooper Flagg Más de 9.5 Asistencias"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Detroit Pistons @ Oklahoma City Thunder",
+      "equipo": "Oklahoma City Thunder",
+      "jugador": "Aday Mara",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5174983.png",
+      "pick": "Aday Mara OVER 21.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 70.3,
+      "racha_l5": "🟢🟢🟢🔴🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/7",
+      "badge_floor": "",
+      "pick_amigable": "Aday Mara Más de 21.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Dallas Mavericks @ Golden State Warriors",
+      "equipo": "Golden State Warriors",
+      "jugador": "Brandin Podziemski",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png",
+      "pick": "Brandin Podziemski OVER 3.5 Asistencias",
+      "probabilidad": 69.8,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Brandin Podziemski Más de 3.5 Asistencias"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Dallas Mavericks @ Golden State Warriors",
+      "equipo": "Dallas Mavericks",
+      "jugador": "Daniel Gafford",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png",
+      "pick": "Daniel Gafford OVER 7.5 Rebotes",
+      "probabilidad": 69.0,
+      "racha_l5": "🟢🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/7",
+      "badge_floor": "",
+      "pick_amigable": "Daniel Gafford Más de 7.5 Rebotes"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Toronto Raptors @ Washington Wizards",
+      "equipo": "Toronto Raptors",
+      "jugador": "Collin Murray-Boyles",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
+      "pick": "Collin Murray-Boyles OVER 13.5 Puntos",
+      "probabilidad": 63.4,
+      "racha_l5": "🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/4",
+      "badge_floor": "🛡️ SÓLIDO 3/4",
+      "pick_amigable": "Collin Murray-Boyles Más de 13.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Toronto Raptors @ Washington Wizards",
+      "equipo": "Washington Wizards",
+      "jugador": "Anthony Davis",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png",
+      "pick": "Anthony Davis OVER 34.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 62.9,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/7",
+      "badge_floor": "🛡️ SÓLIDO 6/7",
+      "pick_amigable": "Anthony Davis Más de 34.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Detroit Pistons @ Oklahoma City Thunder",
+      "equipo": "Detroit Pistons",
+      "jugador": "Ausar Thompson",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4684742.png",
+      "pick": "Ausar Thompson OVER 8.5 Rebotes",
+      "probabilidad": 62.0,
+      "racha_l5": "🔴🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "Ausar Thompson Más de 8.5 Rebotes"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Toronto Raptors @ Washington Wizards",
+      "equipo": "Washington Wizards",
+      "jugador": "AJ Dybantsa",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5142718.png",
+      "pick": "AJ Dybantsa OVER 23.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 61.9,
+      "racha_l5": "🔴🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "AJ Dybantsa Más de 23.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Dallas Mavericks @ Golden State Warriors",
+      "equipo": "Golden State Warriors",
+      "jugador": "Yaxel Lendeborg",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5175737.png",
+      "pick": "Yaxel Lendeborg OVER 5.5 Rebotes",
+      "probabilidad": 59.8,
+      "racha_l5": "🟢🟢🔴🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Yaxel Lendeborg Más de 5.5 Rebotes"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Detroit Pistons @ Oklahoma City Thunder",
+      "equipo": "Detroit Pistons",
+      "jugador": "Daniss Jenkins",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5107199.png",
+      "pick": "Daniss Jenkins OVER 3.5 Asistencias",
+      "probabilidad": 57.1,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Daniss Jenkins Más de 3.5 Asistencias"
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "NBA",
+      "texto": "**1. [Oklahoma City Thunder]** `Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA)` (`🔒 TRUE FLOOR`) ➡️ **Prob: `79.4%`** (`@1.87` | Proy: `38.3` | 🟢🟢🟢🔴🟢)\n**2. [Toronto Raptors]** `RJ Barrett OVER 15.5 Puntos` (`🛡️ SÓLIDO`) ➡️ **Prob: `86.1%`** (`@1.87` | Proy: `18.7` | 🟢🟢🟢🟢🟢)\n**3. [Dallas Mavericks]** `Cooper Flagg OVER 9.5 Asistencias` (`🛡️ SÓLIDO`) ➡️ **Prob: `84.4%`** (`@1.87` | Proy: `13.1` | 🟢🟢🟢🟢🔴)\n**4. [Oklahoma City Thunder]** `Aday Mara OVER 21.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `70.3%`** (`@1.87` | Proy: `24.7` | 🟢🟢🟢🔴🔴)\n\n> 💰 **Cuota Real Combinada:** `12.23x` | **Prob. Conjunta Calibrada:** `40.5%` | **Stake:** `5.0%`"
+    }
+  ],
   "guiones": [
+    {
+      "titulo": "🏀 #1 Toronto Raptors @ Washington Wizards — 🧱 Guion de Cerrojo y Reloj Lento (Posesiones Largas)",
+      "valor": "📖 **Cadena Causal:** Duelo físico de media cancha (`216.9` pts proyectados) $\\rightarrow$ Posesiones largas agotando los 24 segundos generan menor porcentaje de acierto, más rebotes en disputa para **Kyshawn George** y control de línea en **Trae Young**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MENOS DE (Under) 220.5 Pts` (`58.2%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `Toronto Raptors +1.5` (`50.8%`)\n  • 💪 **Suceso 3 (Cosecha Tableros):** `Kyshawn George OVER 4.5 Rebotes` (Proy: `5.4` | `62.8%`)\n  • 🔒 **Suceso 4 (Control Reloj):** `Trae Young UNDER 2.5 Triples (3PM)` (Proy: `2.2` | `63.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`21.2%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #2 Detroit Pistons @ Oklahoma City Thunder — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Oklahoma City Thunder** toma el mando del partido (`67.0%` Prob Calibrada vs `🔴 DvP #6 Muro Defensivo (109.0 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Shai Gilgeous-Alexander** y el soporte en tableros/creación de **Aday Mara** $\\rightarrow$ **Detroit Pistons** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Daniss Jenkins**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Oklahoma City Thunder (ML)` (`67.0%`)\n  • 🔥 **Suceso 2 (Eje `Oklahoma City Thunder`):** `Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA)` (Proy: `38.3` | `79.4%`)\n  • 🤝 **Suceso 3 (Sinergia `Oklahoma City Thunder`):** `Aday Mara OVER 21.5 Pts+Reb+Ast (PRA)` (Proy: `24.7` | `70.3%`)\n  • 📡 **Suceso 4 (Persecución `Detroit Pistons`):** `Daniss Jenkins OVER 23.5 Pts+Reb+Ast (PRA)` (Proy: `24.4` | `58.3%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`35.3%`** | Cuota Est: `5.50x` | Stake: `2.6%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #3 Dallas Mavericks @ Golden State Warriors — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Dallas Mavericks** toma el mando del partido (`64.4%` Prob Calibrada vs `🟢 DvP #34 Defensa Vulnerable (114.6 PA)` (⚖️ Zonas Balanceadas)) $\\rightarrow$ Capitaliza la ventaja con **Cooper Flagg** y el soporte en tableros/creación de **Daniel Gafford** $\\rightarrow$ **Golden State Warriors** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Yaxel Lendeborg**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Dallas Mavericks (ML)` (`64.4%`)\n  • 🔥 **Suceso 2 (Eje `Dallas Mavericks`):** `Cooper Flagg OVER 29.5 Puntos` (Proy: `38.0` | `88.5%`)\n  • 🤝 **Suceso 3 (Sinergia `Dallas Mavericks`):** `Daniel Gafford OVER 21.5 Pts+Reb+Ast (PRA)` (Proy: `27.9` | `78.5%`)\n  • 📡 **Suceso 4 (Persecución `Golden State Warriors`):** `Yaxel Lendeborg OVER 25.5 Pts+Reb+Ast (PRA)` (Proy: `30.5` | `75.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`49.0%`** | Cuota Est: `5.50x` | Stake: `4.5%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [Dallas Mavericks @ Golden State Warriors]** `Gana Dallas Mavericks + Cooper Flagg OVER 29.5 Puntos (Dallas Mavericks) + Yaxel Lendeborg OVER 25.5 Pts+Reb+Ast (PRA) (Golden State Warriors)`\n   └ 🎯 **Prob. SGP Correlacionada:** `49.0%` | **Stake Sugerido:** `4.5%`\n**2. [Detroit Pistons @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA) (Oklahoma City Thunder) + Daniss Jenkins OVER 23.5 Pts+Reb+Ast (PRA) (Detroit Pistons)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.3%` | **Stake Sugerido:** `2.6%`\n**3. [Toronto Raptors @ Washington Wizards]** `MENOS DE (Under) 220.5 + Toronto Raptors +1.5 + Trae Young UNDER 2.5 Triples (3PM)`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.2%` | **Stake Sugerido:** `0.8%`",
+      "deporte": "NBA"
+    },
     {
       "titulo": "🎬 Guion Dominio NCAAB: Louisiana Ragin' Cajuns @ LSU Tigers",
       "valor": "1️⃣ **Hándicap:** `LSU Tigers -27.5` (`89.5%`)\n2️⃣ **Totales:** `Menos de 137.5 pts` (`67.5%`)\n📊 *Proyección Tempo-Free:* `Louisiana Ragin' Cajuns 60.0 - 69.8 LSU Tigers`",
@@ -480,6 +718,396 @@
     }
   ],
   "picks_hoy": [
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-22",
+      "duelo": "Dallas Mavericks @ Golden State Warriors",
+      "pick_principal": "Ganador: Dallas Mavericks",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "875795a74cc6",
+      "equipo_a": "Dallas Mavericks",
+      "equipo_b": "Golden State Warriors",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Golden State Warriors:** `🟢 DvP #34 Defensa Vulnerable (114.6 PA)` | eFG `58.9%` • 3PAr `49%` • Pintura `48p` (`🎯 Lluvia 3PT Abierta`)\n> **Dallas Mavericks:** `🔴 DvP #8 Muro Defensivo (110.0 PA)` | eFG `57.6%` • 3PAr `36%` • Pintura `61p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "Dallas Mavericks",
+        "prob": 64.4
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 221.5 pts",
+        "prob": 58.9
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "Dallas Mavericks -3.5",
+        "prob": 54.1
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Golden State Warriors",
+          "equipo": "Dallas Mavericks",
+          "jugador": "Cooper Flagg",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
+          "pick": "Cooper Flagg OVER 9.5 Asistencias",
+          "probabilidad": 84.4,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Cooper Flagg Más de 9.5 Asistencias",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Golden State Warriors",
+          "equipo": "Golden State Warriors",
+          "jugador": "Brandin Podziemski",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png",
+          "pick": "Brandin Podziemski OVER 3.5 Asistencias",
+          "probabilidad": 69.8,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Brandin Podziemski Más de 3.5 Asistencias",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Golden State Warriors",
+          "equipo": "Dallas Mavericks",
+          "jugador": "Daniel Gafford",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png",
+          "pick": "Daniel Gafford OVER 7.5 Rebotes",
+          "probabilidad": 69.0,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Daniel Gafford Más de 7.5 Rebotes",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Golden State Warriors",
+          "equipo": "Golden State Warriors",
+          "jugador": "Yaxel Lendeborg",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5175737.png",
+          "pick": "Yaxel Lendeborg OVER 5.5 Rebotes",
+          "probabilidad": 59.8,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Yaxel Lendeborg Más de 5.5 Rebotes",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #3 Dallas Mavericks @ Golden State Warriors — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Dallas Mavericks** toma el mando del partido (`64.4%` Prob Calibrada vs `🟢 DvP #34 Defensa Vulnerable (114.6 PA)` (⚖️ Zonas Balanceadas)) $\\rightarrow$ Capitaliza la ventaja con **Cooper Flagg** y el soporte en tableros/creación de **Daniel Gafford** $\\rightarrow$ **Golden State Warriors** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Yaxel Lendeborg**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Dallas Mavericks (ML)` (`64.4%`)\n  • 🔥 **Suceso 2 (Eje `Dallas Mavericks`):** `Cooper Flagg OVER 29.5 Puntos` (Proy: `38.0` | `88.5%`)\n  • 🤝 **Suceso 3 (Sinergia `Dallas Mavericks`):** `Daniel Gafford OVER 21.5 Pts+Reb+Ast (PRA)` (Proy: `27.9` | `78.5%`)\n  • 📡 **Suceso 4 (Persecución `Golden State Warriors`):** `Yaxel Lendeborg OVER 25.5 Pts+Reb+Ast (PRA)` (Proy: `30.5` | `75.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`49.0%`** | Cuota Est: `5.50x` | Stake: `4.5%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Dallas Mavericks @ Golden State Warriors]** `Gana Dallas Mavericks + Cooper Flagg OVER 29.5 Puntos (Dallas Mavericks) + Yaxel Lendeborg OVER 25.5 Pts+Reb+Ast (PRA) (Golden State Warriors)`\n   └ 🎯 **Prob. SGP Correlacionada:** `49.0%` | **Stake Sugerido:** `4.5%`\n**2. [Detroit Pistons @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA) (Oklahoma City Thunder) + Daniss Jenkins OVER 23.5 Pts+Reb+Ast (PRA) (Detroit Pistons)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.3%` | **Stake Sugerido:** `2.6%`\n**3. [Toronto Raptors @ Washington Wizards]** `MENOS DE (Under) 220.5 + Toronto Raptors +1.5 + Trae Young UNDER 2.5 Triples (3PM)`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.2%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Golden State Warriors: -3.5 pts",
+        "linea_2": "Altas / Bajas: 227.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-22 08:00:05"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "9:30 PM CST",
+      "fecha_hora": "22 Dic • 9:30 PM CST",
+      "commence_utc": "2026-12-23T03:30:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-22",
+      "duelo": "Detroit Pistons @ Oklahoma City Thunder",
+      "pick_principal": "Ganador: Oklahoma City Thunder",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "e660a041e520",
+      "equipo_a": "Detroit Pistons",
+      "equipo_b": "Oklahoma City Thunder",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Oklahoma City Thunder:** `🔴 DvP #10 Muro Defensivo (110.8 PA)` | eFG `54.3%` • 3PAr `34%` • Pintura `54p` (`🧱 Muro en Aro Rival`)\n> **Detroit Pistons:** `🔴 DvP #6 Muro Defensivo (109.0 PA)` | eFG `55.8%` • 3PAr `42%` • Pintura `44p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "Oklahoma City Thunder",
+        "prob": 67.0
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "Oklahoma City Thunder -1.5",
+        "prob": 62.8
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "🔴 DvP #10 Muro Defensivo (110.8 PA)",
+        "prob": 54.3
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Detroit Pistons @ Oklahoma City Thunder",
+          "equipo": "Oklahoma City Thunder",
+          "jugador": "Shai Gilgeous-Alexander",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+          "pick": "Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 79.4,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/7",
+          "badge_floor": "🔒 TRUE FLOOR 6/7",
+          "pick_amigable": "Shai Gilgeous-Alexander Más de 33.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Detroit Pistons @ Oklahoma City Thunder",
+          "equipo": "Oklahoma City Thunder",
+          "jugador": "Aday Mara",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5174983.png",
+          "pick": "Aday Mara OVER 21.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 70.3,
+          "racha_l5": "🟢🟢🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Aday Mara Más de 21.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Detroit Pistons @ Oklahoma City Thunder",
+          "equipo": "Detroit Pistons",
+          "jugador": "Ausar Thompson",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4684742.png",
+          "pick": "Ausar Thompson OVER 8.5 Rebotes",
+          "probabilidad": 62.0,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Ausar Thompson Más de 8.5 Rebotes",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Detroit Pistons @ Oklahoma City Thunder",
+          "equipo": "Detroit Pistons",
+          "jugador": "Daniss Jenkins",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5107199.png",
+          "pick": "Daniss Jenkins OVER 3.5 Asistencias",
+          "probabilidad": 57.1,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Daniss Jenkins Más de 3.5 Asistencias",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #2 Detroit Pistons @ Oklahoma City Thunder — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Oklahoma City Thunder** toma el mando del partido (`67.0%` Prob Calibrada vs `🔴 DvP #6 Muro Defensivo (109.0 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Shai Gilgeous-Alexander** y el soporte en tableros/creación de **Aday Mara** $\\rightarrow$ **Detroit Pistons** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Daniss Jenkins**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Oklahoma City Thunder (ML)` (`67.0%`)\n  • 🔥 **Suceso 2 (Eje `Oklahoma City Thunder`):** `Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA)` (Proy: `38.3` | `79.4%`)\n  • 🤝 **Suceso 3 (Sinergia `Oklahoma City Thunder`):** `Aday Mara OVER 21.5 Pts+Reb+Ast (PRA)` (Proy: `24.7` | `70.3%`)\n  • 📡 **Suceso 4 (Persecución `Detroit Pistons`):** `Daniss Jenkins OVER 23.5 Pts+Reb+Ast (PRA)` (Proy: `24.4` | `58.3%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`35.3%`** | Cuota Est: `5.50x` | Stake: `2.6%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Dallas Mavericks @ Golden State Warriors]** `Gana Dallas Mavericks + Cooper Flagg OVER 29.5 Puntos (Dallas Mavericks) + Yaxel Lendeborg OVER 25.5 Pts+Reb+Ast (PRA) (Golden State Warriors)`\n   └ 🎯 **Prob. SGP Correlacionada:** `49.0%` | **Stake Sugerido:** `4.5%`\n**2. [Detroit Pistons @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA) (Oklahoma City Thunder) + Daniss Jenkins OVER 23.5 Pts+Reb+Ast (PRA) (Detroit Pistons)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.3%` | **Stake Sugerido:** `2.6%`\n**3. [Toronto Raptors @ Washington Wizards]** `MENOS DE (Under) 220.5 + Toronto Raptors +1.5 + Trae Young UNDER 2.5 Triples (3PM)`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.2%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Oklahoma City Thunder: -1.5 pts",
+        "linea_2": "Altas / Bajas: 219.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-22 08:00:05"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "7:00 PM CST",
+      "fecha_hora": "22 Dic • 7:00 PM CST",
+      "commence_utc": "2026-12-23T01:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-22",
+      "duelo": "Toronto Raptors @ Washington Wizards",
+      "pick_principal": "Ganador: Washington Wizards",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "49619d624203",
+      "equipo_a": "Toronto Raptors",
+      "equipo_b": "Washington Wizards",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Washington Wizards:** `🟢 DvP #32 Defensa Vulnerable (113.8 PA)` | eFG `49.5%` • 3PAr `40%` • Pintura `40p` (`⚖️ Zonas Balanceadas`)\n> **Toronto Raptors:** `🔴 DvP #12 Muro Defensivo (111.5 PA)` | eFG `46.5%` • 3PAr `37%` • Pintura `46p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 220.5 pts",
+        "prob": 58.2
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "Washington Wizards",
+        "prob": 54.0
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "Toronto Raptors +1.5",
+        "prob": 50.8
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Toronto Raptors @ Washington Wizards",
+          "equipo": "Toronto Raptors",
+          "jugador": "RJ Barrett",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png",
+          "pick": "RJ Barrett OVER 15.5 Puntos",
+          "probabilidad": 86.1,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "RJ Barrett Más de 15.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Toronto Raptors @ Washington Wizards",
+          "equipo": "Toronto Raptors",
+          "jugador": "Collin Murray-Boyles",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
+          "pick": "Collin Murray-Boyles OVER 13.5 Puntos",
+          "probabilidad": 63.4,
+          "racha_l5": "🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/4",
+          "badge_floor": "🛡️ SÓLIDO 3/4",
+          "pick_amigable": "Collin Murray-Boyles Más de 13.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Toronto Raptors @ Washington Wizards",
+          "equipo": "Washington Wizards",
+          "jugador": "Anthony Davis",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png",
+          "pick": "Anthony Davis OVER 34.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 62.9,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/7",
+          "badge_floor": "🛡️ SÓLIDO 6/7",
+          "pick_amigable": "Anthony Davis Más de 34.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Toronto Raptors @ Washington Wizards",
+          "equipo": "Washington Wizards",
+          "jugador": "AJ Dybantsa",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5142718.png",
+          "pick": "AJ Dybantsa OVER 23.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 61.9,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "AJ Dybantsa Más de 23.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #1 Toronto Raptors @ Washington Wizards — 🧱 Guion de Cerrojo y Reloj Lento (Posesiones Largas)",
+          "valor": "📖 **Cadena Causal:** Duelo físico de media cancha (`216.9` pts proyectados) $\\rightarrow$ Posesiones largas agotando los 24 segundos generan menor porcentaje de acierto, más rebotes en disputa para **Kyshawn George** y control de línea en **Trae Young**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MENOS DE (Under) 220.5 Pts` (`58.2%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `Toronto Raptors +1.5` (`50.8%`)\n  • 💪 **Suceso 3 (Cosecha Tableros):** `Kyshawn George OVER 4.5 Rebotes` (Proy: `5.4` | `62.8%`)\n  • 🔒 **Suceso 4 (Control Reloj):** `Trae Young UNDER 2.5 Triples (3PM)` (Proy: `2.2` | `63.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`21.2%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Dallas Mavericks @ Golden State Warriors]** `Gana Dallas Mavericks + Cooper Flagg OVER 29.5 Puntos (Dallas Mavericks) + Yaxel Lendeborg OVER 25.5 Pts+Reb+Ast (PRA) (Golden State Warriors)`\n   └ 🎯 **Prob. SGP Correlacionada:** `49.0%` | **Stake Sugerido:** `4.5%`\n**2. [Detroit Pistons @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA) (Oklahoma City Thunder) + Daniss Jenkins OVER 23.5 Pts+Reb+Ast (PRA) (Detroit Pistons)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.3%` | **Stake Sugerido:** `2.6%`\n**3. [Toronto Raptors @ Washington Wizards]** `MENOS DE (Under) 220.5 + Toronto Raptors +1.5 + Trae Young UNDER 2.5 Triples (3PM)`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.2%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Washington Wizards: -1.5 pts",
+        "linea_2": "Altas / Bajas: 221.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-22 08:00:04"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "22 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-23T00:00:00Z"
+    },
     {
       "deporte": "NHL",
       "liga": "NHL",
@@ -2256,9 +2884,9 @@
         "captura": "2026-12-22 08:15:03"
       },
       "fecha_corta": "22 Dic",
-      "hora_partido": "2:00 PM CST",
-      "fecha_hora": "22 Dic • 2:00 PM CST",
-      "commence_utc": "2026-12-22T20:00:00Z"
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
     }
   ],
   "aperturas": [
@@ -2277,8 +2905,88 @@
       "linea_2": "Altas / Bajas: 221.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-22 08:00:04",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Toronto Raptors @ Washington Wizards",
+          "equipo": "Toronto Raptors",
+          "jugador": "RJ Barrett",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png",
+          "pick": "RJ Barrett OVER 15.5 Puntos",
+          "probabilidad": 86.1,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "RJ Barrett Más de 15.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Toronto Raptors @ Washington Wizards",
+          "equipo": "Toronto Raptors",
+          "jugador": "Collin Murray-Boyles",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
+          "pick": "Collin Murray-Boyles OVER 13.5 Puntos",
+          "probabilidad": 63.4,
+          "racha_l5": "🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/4",
+          "badge_floor": "🛡️ SÓLIDO 3/4",
+          "pick_amigable": "Collin Murray-Boyles Más de 13.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Toronto Raptors @ Washington Wizards",
+          "equipo": "Washington Wizards",
+          "jugador": "Anthony Davis",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png",
+          "pick": "Anthony Davis OVER 34.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 62.9,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/7",
+          "badge_floor": "🛡️ SÓLIDO 6/7",
+          "pick_amigable": "Anthony Davis Más de 34.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Toronto Raptors @ Washington Wizards",
+          "equipo": "Washington Wizards",
+          "jugador": "AJ Dybantsa",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5142718.png",
+          "pick": "AJ Dybantsa OVER 23.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 61.9,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "AJ Dybantsa Más de 23.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #1 Toronto Raptors @ Washington Wizards — 🧱 Guion de Cerrojo y Reloj Lento (Posesiones Largas)",
+          "valor": "📖 **Cadena Causal:** Duelo físico de media cancha (`216.9` pts proyectados) $\\rightarrow$ Posesiones largas agotando los 24 segundos generan menor porcentaje de acierto, más rebotes en disputa para **Kyshawn George** y control de línea en **Trae Young**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MENOS DE (Under) 220.5 Pts` (`58.2%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `Toronto Raptors +1.5` (`50.8%`)\n  • 💪 **Suceso 3 (Cosecha Tableros):** `Kyshawn George OVER 4.5 Rebotes` (Proy: `5.4` | `62.8%`)\n  • 🔒 **Suceso 4 (Control Reloj):** `Trae Young UNDER 2.5 Triples (3PM)` (Proy: `2.2` | `63.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`21.2%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Dallas Mavericks @ Golden State Warriors]** `Gana Dallas Mavericks + Cooper Flagg OVER 29.5 Puntos (Dallas Mavericks) + Yaxel Lendeborg OVER 25.5 Pts+Reb+Ast (PRA) (Golden State Warriors)`\n   └ 🎯 **Prob. SGP Correlacionada:** `49.0%` | **Stake Sugerido:** `4.5%`\n**2. [Detroit Pistons @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA) (Oklahoma City Thunder) + Daniss Jenkins OVER 23.5 Pts+Reb+Ast (PRA) (Detroit Pistons)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.3%` | **Stake Sugerido:** `2.6%`\n**3. [Toronto Raptors @ Washington Wizards]** `MENOS DE (Under) 220.5 + Toronto Raptors +1.5 + Trae Young UNDER 2.5 Triples (3PM)`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.2%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
       "hora_partido": "6:00 PM CST",
@@ -2300,8 +3008,88 @@
       "linea_2": "Altas / Bajas: 219.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-22 08:00:05",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Detroit Pistons @ Oklahoma City Thunder",
+          "equipo": "Oklahoma City Thunder",
+          "jugador": "Shai Gilgeous-Alexander",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+          "pick": "Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 79.4,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/7",
+          "badge_floor": "🔒 TRUE FLOOR 6/7",
+          "pick_amigable": "Shai Gilgeous-Alexander Más de 33.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Detroit Pistons @ Oklahoma City Thunder",
+          "equipo": "Oklahoma City Thunder",
+          "jugador": "Aday Mara",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5174983.png",
+          "pick": "Aday Mara OVER 21.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 70.3,
+          "racha_l5": "🟢🟢🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Aday Mara Más de 21.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Detroit Pistons @ Oklahoma City Thunder",
+          "equipo": "Detroit Pistons",
+          "jugador": "Ausar Thompson",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4684742.png",
+          "pick": "Ausar Thompson OVER 8.5 Rebotes",
+          "probabilidad": 62.0,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Ausar Thompson Más de 8.5 Rebotes",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Detroit Pistons @ Oklahoma City Thunder",
+          "equipo": "Detroit Pistons",
+          "jugador": "Daniss Jenkins",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5107199.png",
+          "pick": "Daniss Jenkins OVER 3.5 Asistencias",
+          "probabilidad": 57.1,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Daniss Jenkins Más de 3.5 Asistencias",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #2 Detroit Pistons @ Oklahoma City Thunder — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Oklahoma City Thunder** toma el mando del partido (`67.0%` Prob Calibrada vs `🔴 DvP #6 Muro Defensivo (109.0 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Shai Gilgeous-Alexander** y el soporte en tableros/creación de **Aday Mara** $\\rightarrow$ **Detroit Pistons** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Daniss Jenkins**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Oklahoma City Thunder (ML)` (`67.0%`)\n  • 🔥 **Suceso 2 (Eje `Oklahoma City Thunder`):** `Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA)` (Proy: `38.3` | `79.4%`)\n  • 🤝 **Suceso 3 (Sinergia `Oklahoma City Thunder`):** `Aday Mara OVER 21.5 Pts+Reb+Ast (PRA)` (Proy: `24.7` | `70.3%`)\n  • 📡 **Suceso 4 (Persecución `Detroit Pistons`):** `Daniss Jenkins OVER 23.5 Pts+Reb+Ast (PRA)` (Proy: `24.4` | `58.3%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`35.3%`** | Cuota Est: `5.50x` | Stake: `2.6%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Dallas Mavericks @ Golden State Warriors]** `Gana Dallas Mavericks + Cooper Flagg OVER 29.5 Puntos (Dallas Mavericks) + Yaxel Lendeborg OVER 25.5 Pts+Reb+Ast (PRA) (Golden State Warriors)`\n   └ 🎯 **Prob. SGP Correlacionada:** `49.0%` | **Stake Sugerido:** `4.5%`\n**2. [Detroit Pistons @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA) (Oklahoma City Thunder) + Daniss Jenkins OVER 23.5 Pts+Reb+Ast (PRA) (Detroit Pistons)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.3%` | **Stake Sugerido:** `2.6%`\n**3. [Toronto Raptors @ Washington Wizards]** `MENOS DE (Under) 220.5 + Toronto Raptors +1.5 + Trae Young UNDER 2.5 Triples (3PM)`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.2%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
       "hora_partido": "7:00 PM CST",
@@ -2323,8 +3111,88 @@
       "linea_2": "Altas / Bajas: 227.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-22 08:00:05",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Golden State Warriors",
+          "equipo": "Dallas Mavericks",
+          "jugador": "Cooper Flagg",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
+          "pick": "Cooper Flagg OVER 9.5 Asistencias",
+          "probabilidad": 84.4,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Cooper Flagg Más de 9.5 Asistencias",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Golden State Warriors",
+          "equipo": "Golden State Warriors",
+          "jugador": "Brandin Podziemski",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png",
+          "pick": "Brandin Podziemski OVER 3.5 Asistencias",
+          "probabilidad": 69.8,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Brandin Podziemski Más de 3.5 Asistencias",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Golden State Warriors",
+          "equipo": "Dallas Mavericks",
+          "jugador": "Daniel Gafford",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png",
+          "pick": "Daniel Gafford OVER 7.5 Rebotes",
+          "probabilidad": 69.0,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Daniel Gafford Más de 7.5 Rebotes",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Dallas Mavericks @ Golden State Warriors",
+          "equipo": "Golden State Warriors",
+          "jugador": "Yaxel Lendeborg",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5175737.png",
+          "pick": "Yaxel Lendeborg OVER 5.5 Rebotes",
+          "probabilidad": 59.8,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Yaxel Lendeborg Más de 5.5 Rebotes",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #3 Dallas Mavericks @ Golden State Warriors — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Dallas Mavericks** toma el mando del partido (`64.4%` Prob Calibrada vs `🟢 DvP #34 Defensa Vulnerable (114.6 PA)` (⚖️ Zonas Balanceadas)) $\\rightarrow$ Capitaliza la ventaja con **Cooper Flagg** y el soporte en tableros/creación de **Daniel Gafford** $\\rightarrow$ **Golden State Warriors** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Yaxel Lendeborg**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Dallas Mavericks (ML)` (`64.4%`)\n  • 🔥 **Suceso 2 (Eje `Dallas Mavericks`):** `Cooper Flagg OVER 29.5 Puntos` (Proy: `38.0` | `88.5%`)\n  • 🤝 **Suceso 3 (Sinergia `Dallas Mavericks`):** `Daniel Gafford OVER 21.5 Pts+Reb+Ast (PRA)` (Proy: `27.9` | `78.5%`)\n  • 📡 **Suceso 4 (Persecución `Golden State Warriors`):** `Yaxel Lendeborg OVER 25.5 Pts+Reb+Ast (PRA)` (Proy: `30.5` | `75.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`49.0%`** | Cuota Est: `5.50x` | Stake: `4.5%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Dallas Mavericks @ Golden State Warriors]** `Gana Dallas Mavericks + Cooper Flagg OVER 29.5 Puntos (Dallas Mavericks) + Yaxel Lendeborg OVER 25.5 Pts+Reb+Ast (PRA) (Golden State Warriors)`\n   └ 🎯 **Prob. SGP Correlacionada:** `49.0%` | **Stake Sugerido:** `4.5%`\n**2. [Detroit Pistons @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 33.5 Pts+Reb+Ast (PRA) (Oklahoma City Thunder) + Daniss Jenkins OVER 23.5 Pts+Reb+Ast (PRA) (Detroit Pistons)`\n   └ 🎯 **Prob. SGP Correlacionada:** `35.3%` | **Stake Sugerido:** `2.6%`\n**3. [Toronto Raptors @ Washington Wizards]** `MENOS DE (Under) 220.5 + Toronto Raptors +1.5 + Trae Young UNDER 2.5 Triples (3PM)`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.2%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
       "hora_partido": "9:30 PM CST",
@@ -3046,9 +3914,9 @@
       ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
-      "hora_partido": "2:00 PM CST",
-      "fecha_hora": "22 Dic • 2:00 PM CST",
-      "commence_utc": "2026-12-22T20:00:00Z"
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
     },
     {
       "id": "eb9e31fe1d64",
@@ -3605,9 +4473,9 @@
       ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
-      "hora_partido": "12:00 PM CST",
-      "fecha_hora": "22 Dic • 12:00 PM CST",
-      "commence_utc": "2026-12-22T18:00:00Z"
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
     },
     {
       "id": "7a8f81cbd4ac",
@@ -3674,9 +4542,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
-      "hora_partido": "3:00 PM CST",
-      "fecha_hora": "22 Dic • 3:00 PM CST",
-      "commence_utc": "2026-12-22T21:00:00Z"
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
     },
     {
       "id": "b796ffe12cef",
@@ -3731,9 +4599,9 @@
       ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
-      "hora_partido": "3:00 PM CST",
-      "fecha_hora": "22 Dic • 3:00 PM CST",
-      "commence_utc": "2026-12-22T21:00:00Z"
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
     },
     {
       "id": "dd49822e5267",
@@ -4220,9 +5088,9 @@
       ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
-      "hora_partido": "11:00 AM CST",
-      "fecha_hora": "22 Dic • 11:00 AM CST",
-      "commence_utc": "2026-12-22T17:00:00Z"
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
     },
     {
       "id": "d2e1649521c5",
@@ -4645,9 +5513,9 @@
       ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
-      "hora_partido": "3:00 PM CST",
-      "fecha_hora": "22 Dic • 3:00 PM CST",
-      "commence_utc": "2026-12-22T21:00:00Z"
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
     },
     {
       "id": "77c57b050dba",
@@ -4743,6 +5611,106 @@
     }
   ],
   "historial": [
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-21",
+      "duelo": "Denver Nuggets @ LA Clippers",
+      "pick_principal": "Ganador: Denver Nuggets",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-21",
+      "duelo": "Indiana Pacers @ Los Angeles Lakers",
+      "pick_principal": "Ganador: Los Angeles Lakers",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-21",
+      "duelo": "Milwaukee Bucks @ San Antonio Spurs",
+      "pick_principal": "Ganador: San Antonio Spurs",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-21",
+      "duelo": "Memphis Grizzlies @ New Orleans Pelicans",
+      "pick_principal": "Ganador: Memphis Grizzlies",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-21",
+      "duelo": "Phoenix Suns @ Minnesota Timberwolves",
+      "pick_principal": "Ganador: Minnesota Timberwolves",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-21",
+      "duelo": "Chicago Bulls @ Miami Heat",
+      "pick_principal": "Ganador: Miami Heat",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-21",
+      "duelo": "Portland Trail Blazers @ Brooklyn Nets",
+      "pick_principal": "Ganador: Portland Trail Blazers",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-21",
+      "duelo": "Sacramento Kings @ Orlando Magic",
+      "pick_principal": "Ganador: Orlando Magic",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-21",
+      "duelo": "New York Knicks @ Cleveland Cavaliers",
+      "pick_principal": "Ganador: Cleveland Cavaliers",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-21",
+      "duelo": "Philadelphia 76ers @ Charlotte Hornets",
+      "pick_principal": "Ganador: Charlotte Hornets",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
     {
       "deporte": "NHL",
       "liga": "NHL",
@@ -5439,106 +6407,6 @@
       "fecha": "2026-12-19",
       "duelo": "Sacramento State Hornets @ Fresno State Bulldogs",
       "pick_principal": "Hándicap (Spread): Fresno State Bulldogs -5.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-19",
-      "duelo": "Virginia Tech Hokies @ UCF Knights",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 151.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-19",
-      "duelo": "Alabama A&M Bulldogs @ Tennessee State Tigers",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 145.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-19",
-      "duelo": "Morehead State Eagles @ UNC Asheville Bulldogs",
-      "pick_principal": "Hándicap (Spread): Morehead State Eagles +6.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Big East",
-      "fecha": "2026-12-19",
-      "duelo": "Villanova Wildcats @ Creighton Bluejays",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 149.5 pts",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Big East",
-      "fecha": "2026-12-19",
-      "duelo": "Xavier Musketeers @ Marquette Golden Eagles",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 149.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Southland",
-      "fecha": "2026-12-19",
-      "duelo": "SE Louisiana Lions @ East Texas A&M Lions",
-      "pick_principal": "Hándicap (Spread): SE Louisiana Lions +1.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Sun Belt",
-      "fecha": "2026-12-19",
-      "duelo": "Old Dominion Monarchs @ South Alabama Jaguars",
-      "pick_principal": "Hándicap (Spread): Old Dominion Monarchs -1.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Southland",
-      "fecha": "2026-12-19",
-      "duelo": "Stephen F. Austin Lumberjacks @ UT Rio Grande Valley Vaqueros",
-      "pick_principal": "Hándicap (Spread): UT Rio Grande Valley Vaqueros +1.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "SoCon",
-      "fecha": "2026-12-19",
-      "duelo": "Wofford Terriers @ Samford Bulldogs",
-      "pick_principal": "Totales (Altas/Bajas): Más de 154.5 pts",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Southland",
-      "fecha": "2026-12-19",
-      "duelo": "Nicholls Colonels @ Incarnate Word Cardinals",
-      "pick_principal": "Hándicap (Spread): Incarnate Word Cardinals -4.5",
       "cuota": 1.91,
       "estado": "Perdido",
       "ganancia": -1.0
