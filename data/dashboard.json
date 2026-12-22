@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 01:12 CST",
+  "updated_at": "2026-12-22 04:42 CST",
   "fecha_operativa": "2026-12-22",
   "kpis": {
     "ganados": 739,
@@ -18,8 +18,8 @@
     "props_true_floor_hit_rate": 56.5,
     "props_nfl_hit_rate": 59.5,
     "props_nfl_true_floor_hit_rate": 83.3,
-    "props_soccer_hit_rate": 46.5,
-    "props_soccer_true_floor_hit_rate": 71.9
+    "props_soccer_hit_rate": 46.4,
+    "props_soccer_true_floor_hit_rate": 70.7
   },
   "props_calibracion_nba": {
     "auditados": 480,
@@ -90,28 +90,28 @@
     }
   },
   "props_calibracion_soccer": {
-    "auditados": 329,
-    "ganados": 153,
-    "perdidos": 176,
-    "push": 21,
-    "hit_rate_pct": 46.5,
-    "unidades": -100.18,
-    "roi_pct": -30.4,
+    "auditados": 334,
+    "ganados": 155,
+    "perdidos": 179,
+    "push": 22,
+    "hit_rate_pct": 46.4,
+    "unidades": -102.47,
+    "roi_pct": -30.7,
     "true_floor": {
-      "auditados": 57,
+      "auditados": 58,
       "ganados": 41,
-      "perdidos": 16,
-      "hit_rate_pct": 71.9,
-      "unidades": -6.41,
-      "roi_pct": -11.2
+      "perdidos": 17,
+      "hit_rate_pct": 70.7,
+      "unidades": -7.41,
+      "roi_pct": -12.8
     },
     "mercados": {
       "sot_05": {
         "label": "🎯 Tiros al Arco 0.5+",
-        "ganados": 129,
-        "total": 225,
-        "pct": 57.3,
-        "unidades": -53.72
+        "ganados": 131,
+        "total": 229,
+        "pct": 57.2,
+        "unidades": -55.01
       },
       "sot_15": {
         "label": "🎯 Tiros al Arco 1.5+",
@@ -130,15 +130,15 @@
       "anytime_goal": {
         "label": "⚽ Anota Gol",
         "ganados": 15,
-        "total": 68,
-        "pct": 22.1,
-        "unidades": -28.31
+        "total": 69,
+        "pct": 21.7,
+        "unidades": -29.31
       }
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 27,
-        "total": 52,
+        "ganados": 28,
+        "total": 54,
         "pct": 51.9
       },
       "75-79%": {
