@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-22 15:12 CST",
+  "updated_at": "2026-12-22 15:42 CST",
   "fecha_operativa": "2026-12-22",
   "kpis": {
-    "ganados": 739,
-    "perdidos": 544,
-    "total_auditados": 1283,
-    "win_rate": 57.6,
-    "unidades_netas": -105.54,
-    "roi_global": -8.2,
-    "picks_hoy": 0,
+    "ganados": 744,
+    "perdidos": 536,
+    "total_auditados": 1280,
+    "win_rate": 58.1,
+    "unidades_netas": -94.08,
+    "roi_global": -7.3,
+    "picks_hoy": 28,
     "aperturas_activas": 105,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
@@ -213,12 +213,12 @@
       "roi": 3.9
     },
     "NCAAB": {
-      "ganados": 131,
-      "perdidos": 135,
-      "total": 266,
-      "win_rate": 49.2,
-      "unidades": -22.61,
-      "roi": -8.5
+      "ganados": 136,
+      "perdidos": 127,
+      "total": 263,
+      "win_rate": 51.7,
+      "unidades": -11.15,
+      "roi": -4.2
     },
     "NFL": {
       "ganados": 90,
@@ -271,131 +271,1493 @@
   },
   "curva_banca": [
     {
-      "fecha": "2026-11-21",
-      "unidades": -3.94
-    },
-    {
       "fecha": "2026-11-22",
-      "unidades": -6.62
+      "unidades": -2.68
     },
     {
       "fecha": "2026-11-23",
-      "unidades": -9.63
+      "unidades": -5.69
     },
     {
       "fecha": "2026-11-24",
-      "unidades": -12.23
+      "unidades": -8.29
     },
     {
       "fecha": "2026-11-25",
-      "unidades": -9.71
+      "unidades": -5.77
     },
     {
       "fecha": "2026-11-26",
-      "unidades": -9.16
+      "unidades": -5.22
     },
     {
       "fecha": "2026-11-27",
-      "unidades": -6.21
+      "unidades": -2.27
     },
     {
       "fecha": "2026-11-28",
-      "unidades": -4.29
+      "unidades": -0.35
     },
     {
       "fecha": "2026-11-29",
-      "unidades": -3.89
+      "unidades": 0.05
     },
     {
       "fecha": "2026-11-30",
-      "unidades": -2.52
+      "unidades": 1.42
     },
     {
       "fecha": "2026-12-01",
-      "unidades": -7.25
+      "unidades": -3.31
     },
     {
       "fecha": "2026-12-02",
-      "unidades": -10.0
+      "unidades": -6.06
     },
     {
       "fecha": "2026-12-03",
-      "unidades": -10.47
+      "unidades": -6.53
     },
     {
       "fecha": "2026-12-04",
-      "unidades": -9.08
+      "unidades": -5.14
     },
     {
       "fecha": "2026-12-05",
-      "unidades": -9.57
+      "unidades": -5.63
     },
     {
       "fecha": "2026-12-06",
-      "unidades": -9.09
+      "unidades": -5.15
     },
     {
       "fecha": "2026-12-07",
-      "unidades": -9.98
+      "unidades": -6.04
     },
     {
       "fecha": "2026-12-08",
-      "unidades": -16.47
+      "unidades": -1.72
     },
     {
       "fecha": "2026-12-09",
-      "unidades": -15.01
+      "unidades": -0.26
     },
     {
       "fecha": "2026-12-10",
-      "unidades": -13.77
+      "unidades": 0.98
     },
     {
       "fecha": "2026-12-11",
-      "unidades": -20.07
+      "unidades": -5.32
     },
     {
       "fecha": "2026-12-12",
-      "unidades": -25.43
+      "unidades": -10.68
     },
     {
       "fecha": "2026-12-13",
-      "unidades": -24.73
+      "unidades": -9.98
     },
     {
       "fecha": "2026-12-14",
-      "unidades": -18.75
+      "unidades": -4.0
     },
     {
       "fecha": "2026-12-15",
-      "unidades": -16.33
+      "unidades": -1.58
     },
     {
       "fecha": "2026-12-16",
-      "unidades": -11.54
+      "unidades": 3.21
     },
     {
       "fecha": "2026-12-17",
-      "unidades": -17.0
+      "unidades": -2.25
     },
     {
       "fecha": "2026-12-18",
-      "unidades": -9.13
+      "unidades": 5.62
     },
     {
       "fecha": "2026-12-19",
-      "unidades": 1.32
+      "unidades": 16.07
     },
     {
       "fecha": "2026-12-20",
-      "unidades": 6.12
+      "unidades": 20.87
+    },
+    {
+      "fecha": "2026-12-21",
+      "unidades": 21.52
     }
   ],
-  "diamantes": [],
+  "diamantes": [
+    {
+      "deporte": "NCAAB",
+      "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NCAAB — 2026-12-22",
+      "descripcion": "Selección Tempo-Free de máxima ventaja matemática (2 jugada(s) élite).",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 Bala de Plata #1: Providence Friars @ Villanova Wildcats (Big East)",
+          "valor": "**Mercado:** Hándicap (Spread)\n`Providence Friars +1.5` ➡️ **Prob:** `98.9%` | **Cuota:** `1.91` | **Edge:** `+46.5%`"
+        },
+        {
+          "titulo": "💎 Bala de Plata #2: Creighton Bluejays @ Xavier Musketeers (Big East)",
+          "valor": "**Mercado:** Hándicap (Spread)\n`Creighton Bluejays +4.5` ➡️ **Prob:** `96.8%` | **Cuota:** `1.91` | **Edge:** `+44.4%`"
+        }
+      ]
+    }
+  ],
   "props": [],
   "props_resumenes": [],
-  "guiones": [],
-  "picks_hoy": [],
+  "guiones": [
+    {
+      "titulo": "🎬 Guion Dominio NCAAB: Louisiana Ragin' Cajuns @ LSU Tigers",
+      "valor": "1️⃣ **Hándicap:** `LSU Tigers -27.5` (`89.5%`)\n2️⃣ **Totales:** `Menos de 137.5 pts` (`67.5%`)\n📊 *Proyección Tempo-Free:* `Louisiana Ragin' Cajuns 60.0 - 69.8 LSU Tigers`",
+      "deporte": "NCAAB"
+    },
+    {
+      "titulo": "🎬 Guion Dominio NCAAB: Oakland Golden Grizzlies @ Michigan State Spartans",
+      "valor": "1️⃣ **Hándicap:** `Michigan State Spartans -27.5` (`55.8%`)\n2️⃣ **Totales:** `Más de 145.5 pts` (`95.0%`)\n📊 *Proyección Tempo-Free:* `Oakland Golden Grizzlies 73.5 - 99.1 Michigan State Spartans`",
+      "deporte": "NCAAB"
+    },
+    {
+      "titulo": "🎬 Guion Dominio NCAAB: Indiana State Sycamores @ Kansas Jayhawks",
+      "valor": "1️⃣ **Hándicap:** `Kansas Jayhawks -32.5` (`61.9%`)\n2️⃣ **Totales:** `Más de 153.5 pts` (`56.5%`)\n📊 *Proyección Tempo-Free:* `Indiana State Sycamores 63.7 - 92.1 Kansas Jayhawks`",
+      "deporte": "NCAAB"
+    },
+    {
+      "titulo": "🎬 Guion Dominio NCAAB: Fairleigh Dickinson Knights @ Indiana Hoosiers",
+      "valor": "1️⃣ **Hándicap:** `Indiana Hoosiers -34.5` (`78.8%`)\n2️⃣ **Totales:** `Menos de 149.5 pts` (`51.9%`)\n📊 *Proyección Tempo-Free:* `Fairleigh Dickinson Knights 62.9 - 86.4 Indiana Hoosiers`",
+      "deporte": "NCAAB"
+    },
+    {
+      "titulo": "🎬 Guion Dominio NCAAB: Western Michigan Broncos @ USC Trojans",
+      "valor": "1️⃣ **Hándicap:** `USC Trojans -21.5` (`72.7%`)\n2️⃣ **Totales:** `Más de 148.5 pts` (`56.2%`)\n📊 *Proyección Tempo-Free:* `Western Michigan Broncos 68.9 - 82.0 USC Trojans`",
+      "deporte": "NCAAB"
+    }
+  ],
+  "picks_hoy": [
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Morgan State Bears @ VCU Rams",
+      "pick_principal": "Hándicap (Spread): Morgan State Bears +34.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "338ef64705d1",
+      "equipo_a": "Morgan State Bears",
+      "equipo_b": "VCU Rams",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2415.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2670.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 153.5 pts` ➡️ **Prob:** `66.9%` | **Cuota:** `1.91` (`+14.5% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Morgan State Bears 67.5` - `78.5 VCU Rams`\n• **Línea Mercado:** `VCU Rams -34.5` | **Total:** `153.5`\n• **Promedios Temporada:** `Morgan State Bears 73.5 PF / 71.5 PA` vs `VCU Rams 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Morgan State Bears +34.5",
+        "prob": 95.5
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -34.5 pts",
+        "linea_2": "Totales: 153.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "22 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-23T00:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Longwood Lancers @ Georgia Tech Yellow Jackets",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 164.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "6711605b281f",
+      "equipo_a": "Longwood Lancers",
+      "equipo_b": "Georgia Tech Yellow Jackets",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2344.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 164.5 pts` ➡️ **Prob:** `82.4%` | **Cuota:** `1.91` (`+30.0% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Longwood Lancers 71.9` - `76.9 Georgia Tech Yellow Jackets`\n• **Línea Mercado:** `Georgia Tech Yellow Jackets -10.5` | **Total:** `164.5`\n• **Promedios Temporada:** `Longwood Lancers 73.5 PF / 71.5 PA` vs `Georgia Tech Yellow Jackets 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Menos de 164.5 pts",
+        "prob": 82.4
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -10.5 pts",
+        "linea_2": "Totales: 165.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "22 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-23T00:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Elon Phoenix @ Radford Highlanders",
+      "pick_principal": "Moneyline (Ganador): Radford Highlanders ML",
+      "cuota": 1.72,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "841590c3544a",
+      "equipo_a": "Elon Phoenix",
+      "equipo_b": "Radford Highlanders",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2210.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
+      "contexto": [
+        {
+          "titulo": "🥉 Opción #3 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 143.5 pts` ➡️ **Prob:** `50.4%` | **Cuota:** `1.91` (`-2.0% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Elon Phoenix 70.8` - `72.7 Radford Highlanders`\n• **Línea Mercado:** `Radford Highlanders -1.5` | **Total:** `143.5`\n• **Promedios Temporada:** `Elon Phoenix 73.5 PF / 71.5 PA` vs `Radford Highlanders 73.5 PF / 71.5 PA`\n• 🔥 RLM / Spread Steam hacia `Radford Highlanders` (+1.5 → -1.5)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Moneyline (Ganador)",
+        "texto": "Radford Highlanders ML",
+        "prob": 55.2
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: +1.5 pts",
+        "linea_2": "Totales: 143.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "22 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-23T00:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Marist Red Foxes @ Cincinnati Bearcats",
+      "pick_principal": "Hándicap (Spread): Marist Red Foxes +29.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "4cfd12659f7d",
+      "equipo_a": "Marist Red Foxes",
+      "equipo_b": "Cincinnati Bearcats",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 133.5 pts` ➡️ **Prob:** `82.3%` | **Cuota:** `1.91` (`+30.0% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Marist Red Foxes 51.7` - `66.8 Cincinnati Bearcats`\n• **Línea Mercado:** `Cincinnati Bearcats -29.5` | **Total:** `133.5`\n• **Promedios Temporada:** `Marist Red Foxes 54.5 PF / 60.0 PA` vs `Cincinnati Bearcats 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Marist Red Foxes +29.5",
+        "prob": 85.9
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -30.5 pts",
+        "linea_2": "Totales: 132.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "22 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-23T00:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Temple Owls @ Princeton Tigers",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 146.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "bf69cc354304",
+      "equipo_a": "Temple Owls",
+      "equipo_b": "Princeton Tigers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/163.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 146.5 pts` ➡️ **Prob:** `54.6%` | **Cuota:** `1.91` (`+2.2% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Temple Owls 71.2` - `73.1 Princeton Tigers`\n• **Línea Mercado:** `Princeton Tigers -1.5` | **Total:** `146.5`\n• **Promedios Temporada:** `Temple Owls 73.5 PF / 71.5 PA` vs `Princeton Tigers 73.5 PF / 71.5 PA`\n• 🔥 RLM / Spread Steam hacia `Princeton Tigers` (+1.5 → -1.5)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Menos de 146.5 pts",
+        "prob": 54.6
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -15.5 pts",
+        "linea_2": "Totales: 154.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "1:00 PM CST",
+      "fecha_hora": "22 Dic • 1:00 PM CST",
+      "commence_utc": "2026-12-22T19:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "UC Santa Barbara Gauchos @ Fresno State Bulldogs",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 144.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "1f5e79e4b791",
+      "equipo_a": "UC Santa Barbara Gauchos",
+      "equipo_b": "Fresno State Bulldogs",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2540.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 144.5 pts` ➡️ **Prob:** `71.2%` | **Cuota:** `1.91` (`+18.8% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `UC Santa Barbara Gauchos 68.5` - `66.8 Fresno State Bulldogs`\n• **Línea Mercado:** `Fresno State Bulldogs +5.5` | **Total:** `144.5`\n• **Promedios Temporada:** `UC Santa Barbara Gauchos 69.5 PF / 64.0 PA` vs `Fresno State Bulldogs 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Menos de 144.5 pts",
+        "prob": 71.2
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: +5.5 pts",
+        "linea_2": "Totales: 144.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "22 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-23T00:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Bethune-Cookman Wildcats @ Florida State Seminoles",
+      "pick_principal": "Hándicap (Spread): Bethune-Cookman Wildcats +21.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "0b66772cc380",
+      "equipo_a": "Bethune-Cookman Wildcats",
+      "equipo_b": "Florida State Seminoles",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2065.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 157.5 pts` ➡️ **Prob:** `74.2%` | **Cuota:** `1.91` (`+21.8% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Bethune-Cookman Wildcats 69.6` - `77.4 Florida State Seminoles`\n• **Línea Mercado:** `Florida State Seminoles -21.5` | **Total:** `157.5`\n• **Promedios Temporada:** `Bethune-Cookman Wildcats 73.5 PF / 71.5 PA` vs `Florida State Seminoles 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Bethune-Cookman Wildcats +21.5",
+        "prob": 84.3
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -21.5 pts",
+        "linea_2": "Totales: 158.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Buffalo Bulls @ Rhode Island Rams",
+      "pick_principal": "Moneyline (Ganador): Rhode Island Rams ML",
+      "cuota": 1.23,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "16adb19f8dac",
+      "equipo_a": "Buffalo Bulls",
+      "equipo_b": "Rhode Island Rams",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/227.png",
+      "contexto": [
+        {
+          "titulo": "🥉 Opción #3 • Totales (Altas/Bajas)",
+          "valor": "`Más de 143.5 pts` ➡️ **Prob:** `58.4%` | **Cuota:** `1.91` (`+6.1% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Buffalo Bulls 68.1` - `78.5 Rhode Island Rams`\n• **Línea Mercado:** `Rhode Island Rams -6.5` | **Total:** `143.5`\n• **Promedios Temporada:** `Buffalo Bulls 71.2 PF / 77.8 PA` vs `Rhode Island Rams 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Moneyline (Ganador)",
+        "texto": "Rhode Island Rams ML",
+        "prob": 77.3
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -6.5 pts",
+        "linea_2": "Totales: 144.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "American University Eagles @ Pennsylvania Quakers",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 150.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "d5127bdddb1f",
+      "equipo_a": "American University Eagles",
+      "equipo_b": "Pennsylvania Quakers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/219.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 150.5 pts` ➡️ **Prob:** `59.5%` | **Cuota:** `1.91` (`+7.1% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `American University Eagles 71.3` - `75.1 Pennsylvania Quakers`\n• **Línea Mercado:** `Pennsylvania Quakers -5.5` | **Total:** `150.5`\n• **Promedios Temporada:** `American University Eagles 73.5 PF / 71.5 PA` vs `Pennsylvania Quakers 73.5 PF / 71.5 PA`\n• 📊 Movimiento Total: `148.5` → `150.5`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Menos de 150.5 pts",
+        "prob": 59.5
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -5.5 pts",
+        "linea_2": "Totales: 148.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Wyoming Cowboys @ Loyola Marymount Lions",
+      "pick_principal": "Hándicap (Spread): Loyola Marymount Lions +5.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "881ac46beda2",
+      "equipo_a": "Wyoming Cowboys",
+      "equipo_b": "Loyola Marymount Lions",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Más de 142.5 pts` ➡️ **Prob:** `52.1%` | **Cuota:** `1.91` (`-0.3% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Wyoming Cowboys 71.6` - `71.7 Loyola Marymount Lions`\n• **Línea Mercado:** `Loyola Marymount Lions +5.5` | **Total:** `142.5`\n• **Promedios Temporada:** `Wyoming Cowboys 73.5 PF / 71.5 PA` vs `Loyola Marymount Lions 73.5 PF / 71.5 PA`\n• 🔥 RLM / Spread Steam hacia `Loyola Marymount Lions` ("
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Loyola Marymount Lions +5.5",
+        "prob": 66.1
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: +7.5 pts",
+        "linea_2": "Totales: 142.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Northeastern Huskies @ California Golden Bears",
+      "pick_principal": "Hándicap (Spread): Northeastern Huskies +16.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "9f018d71542d",
+      "equipo_a": "Northeastern Huskies",
+      "equipo_b": "California Golden Bears",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/111.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 153.5 pts` ➡️ **Prob:** `67.6%` | **Cuota:** `1.91` (`+15.2% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Northeastern Huskies 69.8` - `76.3 California Golden Bears`\n• **Línea Mercado:** `California Golden Bears -16.5` | **Total:** `153.5`\n• **Promedios Temporada:** `Northeastern Huskies 73.5 PF / 71.5 PA` vs `California Golden Bears 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Northeastern Huskies +16.5",
+        "prob": 76.4
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -16.5 pts",
+        "linea_2": "Totales: 153.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Long Island University Sharks @ San Diego State Aztecs",
+      "pick_principal": "Hándicap (Spread): Long Island University Sharks +27.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "d1d6cf38e0b6",
+      "equipo_a": "Long Island University Sharks",
+      "equipo_b": "San Diego State Aztecs",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/112358.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Más de 144.5 pts` ➡️ **Prob:** `75.3%` | **Cuota:** `1.91` (`+22.9% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Portland Pilots 73.9` - `82.1 Long Beach State Beach`\n• **Línea Mercado:** `Long Beach State Beach -1.5` | **Total:** `144.5`\n• **Promedios Temporada:** `Portland Pilots 73.5 PF / 71.5 PA` vs `Long Beach State Beach 85.5 PF / 76.0 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Long Island University Sharks +27.5",
+        "prob": 90.7
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -1.5 pts",
+        "linea_2": "Totales: 144.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "2:00 PM CST",
+      "fecha_hora": "22 Dic • 2:00 PM CST",
+      "commence_utc": "2026-12-22T20:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "North Carolina A&T Aggies @ Charlotte 49ers",
+      "pick_principal": "Hándicap (Spread): North Carolina A&T Aggies +14.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "255968b1d2cb",
+      "equipo_a": "North Carolina A&T Aggies",
+      "equipo_b": "Charlotte 49ers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2448.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2429.png",
+      "contexto": [
+        {
+          "titulo": "🥉 Opción #3 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 144.5 pts` ➡️ **Prob:** `51.7%` | **Cuota:** `1.91` (`-0.6% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `North Carolina A&T Aggies 68.9` - `74.9 Charlotte 49ers`\n• **Línea Mercado:** `Charlotte 49ers -14.5` | **Total:** `144.5`\n• **Promedios Temporada:** `North Carolina A&T Aggies 73.5 PF / 71.5 PA` vs `Charlotte 49ers 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "North Carolina A&T Aggies +14.5",
+        "prob": 73.7
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -14.5 pts",
+        "linea_2": "Totales: 143.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Norfolk State Spartans @ Drexel Dragons",
+      "pick_principal": "Totales (Altas/Bajas): Más de 139.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "2a943122e8c3",
+      "equipo_a": "Norfolk State Spartans",
+      "equipo_b": "Drexel Dragons",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2182.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Más de 139.5 pts` ➡️ **Prob:** `60.2%` | **Cuota:** `1.91` (`+7.8% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Norfolk State Spartans 69.7` - `74.0 Drexel Dragons`\n• **Línea Mercado:** `Drexel Dragons -7.5` | **Total:** `139.5`\n• **Promedios Temporada:** `Norfolk State Spartans 73.5 PF / 71.5 PA` vs `Drexel Dragons 73.5 PF / 71.5 PA`\n• 📊 Movimiento Total: `137.5` → `139.5` (Over)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Más de 139.5 pts",
+        "prob": 60.2
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -7.5 pts",
+        "linea_2": "Totales: 137.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Portland Pilots @ Long Beach State Beach",
+      "pick_principal": "Totales (Altas/Bajas): Más de 144.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "bb5a4969e3ce",
+      "equipo_a": "Portland Pilots",
+      "equipo_b": "Long Beach State Beach",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2501.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/299.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Más de 144.5 pts` ➡️ **Prob:** `75.3%` | **Cuota:** `1.91` (`+22.9% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Portland Pilots 73.9` - `82.1 Long Beach State Beach`\n• **Línea Mercado:** `Long Beach State Beach -1.5` | **Total:** `144.5`\n• **Promedios Temporada:** `Portland Pilots 73.5 PF / 71.5 PA` vs `Long Beach State Beach 85.5 PF / 76.0 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Más de 144.5 pts",
+        "prob": 75.3
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -1.5 pts",
+        "linea_2": "Totales: 144.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "4:00 PM CST",
+      "fecha_hora": "22 Dic • 4:00 PM CST",
+      "commence_utc": "2026-12-22T22:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "MVC",
+      "fecha": "2026-12-22",
+      "duelo": "Evansville Purple Aces @ Valparaiso Beacons",
+      "pick_principal": "Hándicap (Spread): Evansville Purple Aces +10.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "44c17da7a34c",
+      "equipo_a": "Evansville Purple Aces",
+      "equipo_b": "Valparaiso Beacons",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/339.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2674.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Más de 149.5 pts` ➡️ **Prob:** `60.4%` | **Cuota:** `1.91` (`+8.0% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Evansville Purple Aces 76.1` - `77.9 Valparaiso Beacons`\n• **Línea Mercado:** `Valparaiso Beacons -10.5` | **Total:** `149.5`\n• **Promedios Temporada:** `Evansville Purple Aces 74.0 PF / 79.0 PA` vs `Valparaiso Beacons 70.0 PF / 79.0 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Evansville Purple Aces +10.5",
+        "prob": 73.1
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -10.5 pts",
+        "linea_2": "Totales: 149.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "8:00 PM CST",
+      "fecha_hora": "22 Dic • 8:00 PM CST",
+      "commence_utc": "2026-12-23T02:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "Big East",
+      "fecha": "2026-12-22",
+      "duelo": "Creighton Bluejays @ Xavier Musketeers",
+      "pick_principal": "Hándicap (Spread): Creighton Bluejays +4.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "e534d2a76170",
+      "equipo_a": "Creighton Bluejays",
+      "equipo_b": "Xavier Musketeers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/156.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 160.5 pts` ➡️ **Prob:** `78.3%` | **Cuota:** `1.91` (`+25.9% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Creighton Bluejays 84.4` - `63.6 Xavier Musketeers`\n• **Línea Mercado:** `Xavier Musketeers -4.5` | **Total:** `160.5`\n• **Promedios Temporada:** `Creighton Bluejays 86.0 PF / 77.0 PA` vs `Xavier Musketeers 53.0 PF / 75.0 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Creighton Bluejays +4.5",
+        "prob": 96.8
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -4.5 pts",
+        "linea_2": "Totales: 159.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "7:30 PM CST",
+      "fecha_hora": "22 Dic • 7:30 PM CST",
+      "commence_utc": "2026-12-23T01:30:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "SoCon",
+      "fecha": "2026-12-22",
+      "duelo": "Mercer Bears @ Tennessee Tech Golden Eagles",
+      "pick_principal": "Hándicap (Spread): Tennessee Tech Golden Eagles -13.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "94e21103051b",
+      "equipo_a": "Mercer Bears",
+      "equipo_b": "Tennessee Tech Golden Eagles",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
+      "contexto": [
+        {
+          "titulo": "🥉 Opción #3 • Totales (Altas/Bajas)",
+          "valor": "`Más de 179.5 pts` ➡️ **Prob:** `66.2%` | **Cuota:** `1.91` (`+13.8% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Mercer Bears 81.5` - `104.8 Tennessee Tech Golden Eagles`\n• **Línea Mercado:** `Tennessee Tech Golden Eagles -13.5` | **Total:** `179.5`\n• **Promedios Temporada:** `Mercer Bears 76.5 PF / 71.5 PA` vs `Tennessee Tech Golden Eagles 108.5 PF / 79.0 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Tennessee Tech Golden Eagles -13.5",
+        "prob": 76.5
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -14.5 pts",
+        "linea_2": "Totales: 178.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "SoCon",
+      "fecha": "2026-12-22",
+      "duelo": "Furman Paladins @ East Tennessee State Buccaneers",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 147.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "4cd55ca47e1b",
+      "equipo_a": "Furman Paladins",
+      "equipo_b": "East Tennessee State Buccaneers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/231.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 147.5 pts` ➡️ **Prob:** `68.0%` | **Cuota:** `1.91` (`+15.7% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Furman Paladins 71.0` - `68.5 East Tennessee State Buccaneers`\n• **Línea Mercado:** `East Tennessee State Buccaneers -1.5` | **Total:** `147.5`\n• **Promedios Temporada:** `Furman Paladins 78.0 PF / 66.5 PA` vs `East Tennessee State Buccaneers 71.5 PF / 67.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Menos de 147.5 pts",
+        "prob": 68.0
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -1.5 pts",
+        "linea_2": "Totales: 147.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "22 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-23T00:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "SoCon",
+      "fecha": "2026-12-22",
+      "duelo": "Samford Bulldogs @ Chattanooga Mocs",
+      "pick_principal": "Totales (Altas/Bajas): Más de 149.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "fa8a2c9fcffb",
+      "equipo_a": "Samford Bulldogs",
+      "equipo_b": "Chattanooga Mocs",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/236.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Más de 149.5 pts` ➡️ **Prob:** `93.7%` | **Cuota:** `1.91` (`+41.3% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Samford Bulldogs 87.1` - `88.4 Chattanooga Mocs`\n• **Línea Mercado:** `Chattanooga Mocs -3.5` | **Total:** `149.5`\n• **Promedios Temporada:** `Samford Bulldogs 86.5 PF / 91.0 PA` vs `Chattanooga Mocs 73.0 PF / 79.0 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Más de 149.5 pts",
+        "prob": 93.7
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -3.5 pts",
+        "linea_2": "Totales: 150.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "22 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-23T00:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "MVC",
+      "fecha": "2026-12-22",
+      "duelo": "Southern Illinois Salukis @ Drake Bulldogs",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 147.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "e344cae6c4b0",
+      "equipo_a": "Southern Illinois Salukis",
+      "equipo_b": "Drake Bulldogs",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/79.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2181.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 147.5 pts` ➡️ **Prob:** `71.1%` | **Cuota:** `1.91` (`+18.7% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Southern Illinois Salukis 66.7` - `71.2 Drake Bulldogs`\n• **Línea Mercado:** `Drake Bulldogs -4.5` | **Total:** `147.5`\n• **Promedios Temporada:** `Southern Illinois Salukis 66.0 PF / 63.0 PA` vs `Drake Bulldogs 79.0 PF / 74.0 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Menos de 147.5 pts",
+        "prob": 71.1
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -4.5 pts",
+        "linea_2": "Totales: 147.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "22 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-23T00:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "Big East",
+      "fecha": "2026-12-22",
+      "duelo": "Providence Friars @ Villanova Wildcats",
+      "pick_principal": "Hándicap (Spread): Providence Friars +1.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "6c2862690402",
+      "equipo_a": "Providence Friars",
+      "equipo_b": "Villanova Wildcats",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Más de 144.5 pts` ➡️ **Prob:** `96.4%` | **Cuota:** `1.91` (`+44.0% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Providence Friars 102.1` - `72.3 Villanova Wildcats`\n• **Línea Mercado:** `Villanova Wildcats -1.5` | **Total:** `144.5`\n• **Promedios Temporada:** `Providence Friars 97.0 PF / 67.0 PA` vs `Villanova Wildcats 77.0 PF / 86.0 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Providence Friars +1.5",
+        "prob": 98.9
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -1.5 pts",
+        "linea_2": "Totales: 144.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "5:30 PM CST",
+      "fecha_hora": "22 Dic • 5:30 PM CST",
+      "commence_utc": "2026-12-22T23:30:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "SoCon",
+      "fecha": "2026-12-22",
+      "duelo": "Western Carolina Catamounts @ Wofford Terriers",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 151.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "ebf744459e3e",
+      "equipo_a": "Western Carolina Catamounts",
+      "equipo_b": "Wofford Terriers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2717.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 151.5 pts` ➡️ **Prob:** `86.1%` | **Cuota:** `1.91` (`+33.7% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Western Carolina Catamounts 66.3` - `67.4 Wofford Terriers`\n• **Línea Mercado:** `Wofford Terriers +1.5` | **Total:** `151.5`\n• **Promedios Temporada:** `Western Carolina Catamounts 64.5 PF / 63.0 PA` vs `Wofford Terriers 72.0 PF / 73.0 PA`\n• 🔥 RLM / Spread Steam hacia `Western Carolina Ca"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Menos de 151.5 pts",
+        "prob": 86.1
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -1.5 pts",
+        "linea_2": "Totales: 149.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Western Michigan Broncos @ USC Trojans",
+      "pick_principal": "Hándicap (Spread): Western Michigan Broncos +21.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "4aeb7446bcbc",
+      "equipo_a": "Western Michigan Broncos",
+      "equipo_b": "USC Trojans",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+      "contexto": [
+        {
+          "titulo": "🥉 Opción #3 • Totales (Altas/Bajas)",
+          "valor": "`Más de 148.5 pts` ➡️ **Prob:** `56.2%` | **Cuota:** `1.91` (`+3.8% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Western Michigan Broncos 68.9` - `82.0 USC Trojans`\n• **Línea Mercado:** `USC Trojans -21.5` | **Total:** `148.5`\n• **Promedios Temporada:** `Western Michigan Broncos 72.0 PF / 72.8 PA` vs `USC Trojans 79.0 PF / 73.5 PA`\n• 🏅 `USC Trojans` rankeado **#15 AP Top-25**"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Western Michigan Broncos +21.5",
+        "prob": 72.7
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Western Michigan Broncos @ USC Trojans",
+          "valor": "1️⃣ **Hándicap:** `USC Trojans -21.5` (`72.7%`)\n2️⃣ **Totales:** `Más de 148.5 pts` (`56.2%`)\n📊 *Proyección Tempo-Free:* `Western Michigan Broncos 68.9 - 82.0 USC Trojans`",
+          "deporte": "NCAAB"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -21.5 pts",
+        "linea_2": "Totales: 148.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "9:00 PM CST",
+      "fecha_hora": "22 Dic • 9:00 PM CST",
+      "commence_utc": "2026-12-23T03:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Fairleigh Dickinson Knights @ Indiana Hoosiers",
+      "pick_principal": "Hándicap (Spread): Fairleigh Dickinson Knights +34.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "cb862db4e5ac",
+      "equipo_a": "Fairleigh Dickinson Knights",
+      "equipo_b": "Indiana Hoosiers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+      "contexto": [
+        {
+          "titulo": "🥉 Opción #3 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 149.5 pts` ➡️ **Prob:** `51.9%` | **Cuota:** `1.91` (`-0.5% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Fairleigh Dickinson Knights 62.9` - `86.4 Indiana Hoosiers`\n• **Línea Mercado:** `Indiana Hoosiers -34.5` | **Total:** `149.5`\n• **Promedios Temporada:** `Fairleigh Dickinson Knights 73.5 PF / 71.5 PA` vs `Indiana Hoosiers 84.0 PF / 66.0 PA`\n• 🏅 `Indiana Hoosiers` rankeado **#13 AP Top-25*"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Fairleigh Dickinson Knights +34.5",
+        "prob": 78.8
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Fairleigh Dickinson Knights @ Indiana Hoosiers",
+          "valor": "1️⃣ **Hándicap:** `Indiana Hoosiers -34.5` (`78.8%`)\n2️⃣ **Totales:** `Menos de 149.5 pts` (`51.9%`)\n📊 *Proyección Tempo-Free:* `Fairleigh Dickinson Knights 62.9 - 86.4 Indiana Hoosiers`",
+          "deporte": "NCAAB"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -35.5 pts",
+        "linea_2": "Totales: 150.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "22 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-23T00:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Indiana State Sycamores @ Kansas Jayhawks",
+      "pick_principal": "Moneyline (Ganador): Kansas Jayhawks ML",
+      "cuota": 1.12,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "f3032125dc41",
+      "equipo_a": "Indiana State Sycamores",
+      "equipo_b": "Kansas Jayhawks",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/282.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
+      "contexto": [
+        {
+          "titulo": "🥉 Opción #3 • Totales (Altas/Bajas)",
+          "valor": "`Más de 153.5 pts` ➡️ **Prob:** `56.5%` | **Cuota:** `1.91` (`+4.2% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Indiana State Sycamores 63.7` - `92.1 Kansas Jayhawks`\n• **Línea Mercado:** `Kansas Jayhawks -32.5` | **Total:** `153.5`\n• **Promedios Temporada:** `Indiana State Sycamores 68.0 PF / 89.0 PA` vs `Kansas Jayhawks 73.5 PF / 71.5 PA`\n• 🏅 `Kansas Jayhawks` rankeado **#12 AP Top-25**"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Moneyline (Ganador)",
+        "texto": "Kansas Jayhawks ML",
+        "prob": 98.2
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Indiana State Sycamores @ Kansas Jayhawks",
+          "valor": "1️⃣ **Hándicap:** `Kansas Jayhawks -32.5` (`61.9%`)\n2️⃣ **Totales:** `Más de 153.5 pts` (`56.5%`)\n📊 *Proyección Tempo-Free:* `Indiana State Sycamores 63.7 - 92.1 Kansas Jayhawks`",
+          "deporte": "NCAAB"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -31.5 pts",
+        "linea_2": "Totales: 153.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Oakland Golden Grizzlies @ Michigan State Spartans",
+      "pick_principal": "Totales (Altas/Bajas): Más de 145.5 pts",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "8ab011ae5687",
+      "equipo_a": "Oakland Golden Grizzlies",
+      "equipo_b": "Michigan State Spartans",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2473.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+      "contexto": [
+        {
+          "titulo": "🥇 Pick #1 • Totales (Altas/Bajas)",
+          "valor": "`Más de 145.5 pts` ➡️ **Prob:** `95.0%` | **Cuota:** `1.91` (`+42.6% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Oakland Golden Grizzlies 73.5` - `99.1 Michigan State Spartans`\n• **Línea Mercado:** `Michigan State Spartans -27.5` | **Total:** `145.5`\n• **Promedios Temporada:** `Oakland Golden Grizzlies 88.0 PF / 94.0 PA` vs `Michigan State Spartans 78.5 PF / 66.5 PA`\n• 🏅 `Michigan State Spartans` ran"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Totales (Altas/Bajas)",
+        "texto": "Más de 145.5 pts",
+        "prob": 95.0
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Oakland Golden Grizzlies @ Michigan State Spartans",
+          "valor": "1️⃣ **Hándicap:** `Michigan State Spartans -27.5` (`55.8%`)\n2️⃣ **Totales:** `Más de 145.5 pts` (`95.0%`)\n📊 *Proyección Tempo-Free:* `Oakland Golden Grizzlies 73.5 - 99.1 Michigan State Spartans`",
+          "deporte": "NCAAB"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -26.5 pts",
+        "linea_2": "Totales: 145.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "5:00 PM CST",
+      "fecha_hora": "22 Dic • 5:00 PM CST",
+      "commence_utc": "2026-12-22T23:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-22",
+      "duelo": "Louisiana Ragin' Cajuns @ LSU Tigers",
+      "pick_principal": "Hándicap (Spread): Louisiana Ragin' Cajuns +27.5",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "7350d3e86085",
+      "equipo_a": "Louisiana Ragin' Cajuns",
+      "equipo_b": "LSU Tigers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 137.5 pts` ➡️ **Prob:** `67.5%` | **Cuota:** `1.91` (`+15.1% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Louisiana Ragin' Cajuns 60.0` - `69.8 LSU Tigers`\n• **Línea Mercado:** `LSU Tigers -27.5` | **Total:** `137.5`\n• **Promedios Temporada:** `Louisiana Ragin' Cajuns 65.5 PF / 63.5 PA` vs `LSU Tigers 73.5 PF / 71.5 PA`\n• 🏅 `LSU Tigers` rankeado **#4 AP Top-25**\n• 📊 Movimiento Total: `139.5` →"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap (Spread)",
+        "texto": "Louisiana Ragin' Cajuns +27.5",
+        "prob": 89.5
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Louisiana Ragin' Cajuns @ LSU Tigers",
+          "valor": "1️⃣ **Hándicap:** `LSU Tigers -27.5` (`89.5%`)\n2️⃣ **Totales:** `Menos de 137.5 pts` (`67.5%`)\n📊 *Proyección Tempo-Free:* `Louisiana Ragin' Cajuns 60.0 - 69.8 LSU Tigers`",
+          "deporte": "NCAAB"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Local: -27.5 pts",
+        "linea_2": "Totales: 139.5 pts",
+        "casino": "Draft Kings",
+        "captura": "2026-12-22 08:15:03"
+      },
+      "fecha_corta": "22 Dic",
+      "hora_partido": "2:00 PM CST",
+      "fecha_hora": "22 Dic • 2:00 PM CST",
+      "commence_utc": "2026-12-22T20:00:00Z"
+    }
+  ],
   "aperturas": [
     {
       "id": "aa97e53a4033",
@@ -1172,7 +2534,13 @@
       "casino": "Draft Kings",
       "captura": "2026-12-22 08:15:03",
       "props_partido": [],
-      "guiones_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Louisiana Ragin' Cajuns @ LSU Tigers",
+          "valor": "1️⃣ **Hándicap:** `LSU Tigers -27.5` (`89.5%`)\n2️⃣ **Totales:** `Menos de 137.5 pts` (`67.5%`)\n📊 *Proyección Tempo-Free:* `Louisiana Ragin' Cajuns 60.0 - 69.8 LSU Tigers`",
+          "deporte": "NCAAB"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
       "hora_partido": "2:00 PM CST",
@@ -1195,7 +2563,13 @@
       "casino": "Draft Kings",
       "captura": "2026-12-22 08:15:03",
       "props_partido": [],
-      "guiones_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Oakland Golden Grizzlies @ Michigan State Spartans",
+          "valor": "1️⃣ **Hándicap:** `Michigan State Spartans -27.5` (`55.8%`)\n2️⃣ **Totales:** `Más de 145.5 pts` (`95.0%`)\n📊 *Proyección Tempo-Free:* `Oakland Golden Grizzlies 73.5 - 99.1 Michigan State Spartans`",
+          "deporte": "NCAAB"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
       "hora_partido": "5:00 PM CST",
@@ -1218,7 +2592,13 @@
       "casino": "Draft Kings",
       "captura": "2026-12-22 08:15:03",
       "props_partido": [],
-      "guiones_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Indiana State Sycamores @ Kansas Jayhawks",
+          "valor": "1️⃣ **Hándicap:** `Kansas Jayhawks -32.5` (`61.9%`)\n2️⃣ **Totales:** `Más de 153.5 pts` (`56.5%`)\n📊 *Proyección Tempo-Free:* `Indiana State Sycamores 63.7 - 92.1 Kansas Jayhawks`",
+          "deporte": "NCAAB"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
       "hora_partido": "5:00 PM CST",
@@ -1241,7 +2621,13 @@
       "casino": "Draft Kings",
       "captura": "2026-12-22 08:15:03",
       "props_partido": [],
-      "guiones_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Fairleigh Dickinson Knights @ Indiana Hoosiers",
+          "valor": "1️⃣ **Hándicap:** `Indiana Hoosiers -34.5` (`78.8%`)\n2️⃣ **Totales:** `Menos de 149.5 pts` (`51.9%`)\n📊 *Proyección Tempo-Free:* `Fairleigh Dickinson Knights 62.9 - 86.4 Indiana Hoosiers`",
+          "deporte": "NCAAB"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
       "hora_partido": "6:00 PM CST",
@@ -1264,7 +2650,13 @@
       "casino": "Draft Kings",
       "captura": "2026-12-22 08:15:03",
       "props_partido": [],
-      "guiones_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Western Michigan Broncos @ USC Trojans",
+          "valor": "1️⃣ **Hándicap:** `USC Trojans -21.5` (`72.7%`)\n2️⃣ **Totales:** `Más de 148.5 pts` (`56.2%`)\n📊 *Proyección Tempo-Free:* `Western Michigan Broncos 68.9 - 82.0 USC Trojans`",
+          "deporte": "NCAAB"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
       "hora_partido": "9:00 PM CST",
@@ -1701,7 +3093,13 @@
       "casino": "Draft Kings",
       "captura": "2026-12-22 08:15:03",
       "props_partido": [],
-      "guiones_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Louisiana Ragin' Cajuns @ LSU Tigers",
+          "valor": "1️⃣ **Hándicap:** `LSU Tigers -27.5` (`89.5%`)\n2️⃣ **Totales:** `Menos de 137.5 pts` (`67.5%`)\n📊 *Proyección Tempo-Free:* `Louisiana Ragin' Cajuns 60.0 - 69.8 LSU Tigers`",
+          "deporte": "NCAAB"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
       "hora_partido": "2:00 PM CST",
@@ -1816,7 +3214,18 @@
       "casino": "Draft Kings",
       "captura": "2026-12-22 08:15:03",
       "props_partido": [],
-      "guiones_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Oakland Golden Grizzlies @ Michigan State Spartans",
+          "valor": "1️⃣ **Hándicap:** `Michigan State Spartans -27.5` (`55.8%`)\n2️⃣ **Totales:** `Más de 145.5 pts` (`95.0%`)\n📊 *Proyección Tempo-Free:* `Oakland Golden Grizzlies 73.5 - 99.1 Michigan State Spartans`",
+          "deporte": "NCAAB"
+        },
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Indiana State Sycamores @ Kansas Jayhawks",
+          "valor": "1️⃣ **Hándicap:** `Kansas Jayhawks -32.5` (`61.9%`)\n2️⃣ **Totales:** `Más de 153.5 pts` (`56.5%`)\n📊 *Proyección Tempo-Free:* `Indiana State Sycamores 63.7 - 92.1 Kansas Jayhawks`",
+          "deporte": "NCAAB"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
       "hora_partido": "2:00 PM CST",
@@ -2299,7 +3708,13 @@
       "casino": "Draft Kings",
       "captura": "2026-12-22 08:15:03",
       "props_partido": [],
-      "guiones_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Indiana State Sycamores @ Kansas Jayhawks",
+          "valor": "1️⃣ **Hándicap:** `Kansas Jayhawks -32.5` (`61.9%`)\n2️⃣ **Totales:** `Más de 153.5 pts` (`56.5%`)\n📊 *Proyección Tempo-Free:* `Indiana State Sycamores 63.7 - 92.1 Kansas Jayhawks`",
+          "deporte": "NCAAB"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
       "hora_partido": "11:00 AM CST",
@@ -2713,7 +4128,18 @@
       "casino": "Draft Kings",
       "captura": "2026-12-22 08:15:03",
       "props_partido": [],
-      "guiones_partido": [],
+      "guiones_partido": [
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Oakland Golden Grizzlies @ Michigan State Spartans",
+          "valor": "1️⃣ **Hándicap:** `Michigan State Spartans -27.5` (`55.8%`)\n2️⃣ **Totales:** `Más de 145.5 pts` (`95.0%`)\n📊 *Proyección Tempo-Free:* `Oakland Golden Grizzlies 73.5 - 99.1 Michigan State Spartans`",
+          "deporte": "NCAAB"
+        },
+        {
+          "titulo": "🎬 Guion Dominio NCAAB: Indiana State Sycamores @ Kansas Jayhawks",
+          "valor": "1️⃣ **Hándicap:** `Kansas Jayhawks -32.5` (`61.9%`)\n2️⃣ **Totales:** `Más de 153.5 pts` (`56.5%`)\n📊 *Proyección Tempo-Free:* `Indiana State Sycamores 63.7 - 92.1 Kansas Jayhawks`",
+          "deporte": "NCAAB"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "22 Dic",
       "hora_partido": "2:00 PM CST",
@@ -2814,6 +4240,256 @@
     }
   ],
   "historial": [
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Cleveland State Vikings @ Pittsburgh Panthers",
+      "pick_principal": "Hándicap (Spread): Cleveland State Vikings +25.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Lafayette Leopards @ Richmond Spiders",
+      "pick_principal": "Hándicap (Spread): Lafayette Leopards +13.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Queens University Royals @ West Georgia Wolves",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 163.5 pts",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Abilene Christian Wildcats @ Florida Gulf Coast Eagles",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 149.5 pts",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Jacksonville State Gamecocks @ Wichita State Shockers",
+      "pick_principal": "Hándicap (Spread): Jacksonville State Gamecocks +15.5",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Loyola Maryland Greyhounds @ High Point Panthers",
+      "pick_principal": "Hándicap (Spread): Loyola Maryland Greyhounds +30.5",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Tarleton State Texans @ Stetson Hatters",
+      "pick_principal": "Hándicap (Spread): Stetson Hatters +1.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "West Florida Argonauts @ North Alabama Lions",
+      "pick_principal": "Moneyline (Ganador): North Alabama Lions ML",
+      "cuota": 1.61,
+      "estado": "Ganado",
+      "ganancia": 0.61
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Cornell Big Red @ Monmouth Hawks",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 156.5 pts",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Quinnipiac Bobcats @ Pepperdine Waves",
+      "pick_principal": "Totales (Altas/Bajas): Más de 146.5 pts",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Bucknell Bison @ Hofstra Pride",
+      "pick_principal": "Totales (Altas/Bajas): Más de 130.5 pts",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Northern Arizona Lumberjacks @ Iowa State Cyclones",
+      "pick_principal": "Hándicap (Spread): Northern Arizona Lumberjacks +27.5",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "California Baptist Lancers @ Purdue Boilermakers",
+      "pick_principal": "Hándicap (Spread): California Baptist Lancers +22.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "VMI Keydets @ Virginia Tech Hokies",
+      "pick_principal": "Hándicap (Spread): VMI Keydets +27.5",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "MVC",
+      "fecha": "2026-12-21",
+      "duelo": "Belmont Bruins @ Illinois State Redbirds",
+      "pick_principal": "Hándicap (Spread): Belmont Bruins +7.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "Southland",
+      "fecha": "2026-12-21",
+      "duelo": "Stephen F. Austin Lumberjacks @ Texas A&M-Corpus Christi Islanders",
+      "pick_principal": "Hándicap (Spread): Texas A&M-Corpus Christi Islanders -1.5",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "Southland",
+      "fecha": "2026-12-21",
+      "duelo": "SE Louisiana Lions @ Northwestern State Demons",
+      "pick_principal": "Totales (Altas/Bajas): Más de 133.5 pts",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "Southland",
+      "fecha": "2026-12-21",
+      "duelo": "McNeese Cowboys @ East Texas A&M Lions",
+      "pick_principal": "Hándicap (Spread): McNeese Cowboys -10.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "Southland",
+      "fecha": "2026-12-21",
+      "duelo": "Lamar Cardinals @ UT Rio Grande Valley Vaqueros",
+      "pick_principal": "Hándicap (Spread): UT Rio Grande Valley Vaqueros -1.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "MVC",
+      "fecha": "2026-12-21",
+      "duelo": "Bradley Braves @ Northern Iowa Panthers",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 138.5 pts",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Northern Illinois Huskies @ Arizona Wildcats",
+      "pick_principal": "Hándicap (Spread): Northern Illinois Huskies +25.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Prairie View A&M Panthers @ Texas Longhorns",
+      "pick_principal": "Hándicap (Spread): Prairie View A&M Panthers +38.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "South Carolina State Bulldogs @ West Virginia Mountaineers",
+      "pick_principal": "Hándicap (Spread): South Carolina State Bulldogs +34.5",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Florida A&M Rattlers @ Florida Gators",
+      "pick_principal": "Hándicap (Spread): Florida A&M Rattlers +47.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-21",
+      "duelo": "Milwaukee Panthers @ Vanderbilt Commodores",
+      "pick_principal": "Moneyline (Ganador): Vanderbilt Commodores ML",
+      "cuota": 1.12,
+      "estado": "Ganado",
+      "ganancia": 0.12
+    },
     {
       "deporte": "NBA",
       "liga": "NBA",
@@ -3363,256 +5039,6 @@
       "cuota": 1.91,
       "estado": "Ganado",
       "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Southland",
-      "fecha": "2026-12-19",
-      "duelo": "McNeese Cowboys @ Northwestern State Demons",
-      "pick_principal": "Totales (Altas/Bajas): Más de 134.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-19",
-      "duelo": "BYU Cougars @ San Diego State Aztecs",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 157.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-19",
-      "duelo": "Utah State Aggies @ Tulsa Golden Hurricane",
-      "pick_principal": "Hándicap (Spread): Tulsa Golden Hurricane +12.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-19",
-      "duelo": "NC State Wolfpack @ Ole Miss Rebels",
-      "pick_principal": "Hándicap (Spread): NC State Wolfpack +5.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-19",
-      "duelo": "Arkansas Razorbacks @ Arizona Wildcats",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 158.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-19",
-      "duelo": "Gonzaga Bulldogs @ Michigan State Spartans",
-      "pick_principal": "Hándicap (Spread): Michigan State Spartans +1.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-19",
-      "duelo": "Jacksonville Dolphins @ USC Trojans",
-      "pick_principal": "Hándicap (Spread): Jacksonville Dolphins +26.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-19",
-      "duelo": "Quinnipiac Bobcats @ UCLA Bruins",
-      "pick_principal": "Totales (Altas/Bajas): Más de 146.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Big East",
-      "fecha": "2026-12-19",
-      "duelo": "DePaul Blue Demons @ St. John's Red Storm",
-      "pick_principal": "Hándicap (Spread): DePaul Blue Demons +11.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-18",
-      "duelo": "Chicago Bulls @ San Antonio Spurs",
-      "pick_principal": "Ganador: San Antonio Spurs",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-18",
-      "duelo": "Sacramento Kings @ New Orleans Pelicans",
-      "pick_principal": "Ganador: New Orleans Pelicans",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-18",
-      "duelo": "Los Angeles Lakers @ Minnesota Timberwolves",
-      "pick_principal": "Ganador: Los Angeles Lakers",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-18",
-      "duelo": "Phoenix Suns @ Milwaukee Bucks",
-      "pick_principal": "Ganador: Phoenix Suns",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-18",
-      "duelo": "Houston Rockets @ Memphis Grizzlies",
-      "pick_principal": "Ganador: Houston Rockets",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-18",
-      "duelo": "LA Clippers @ Miami Heat",
-      "pick_principal": "Ganador: Miami Heat",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-18",
-      "duelo": "Cleveland Cavaliers @ Detroit Pistons",
-      "pick_principal": "Ganador: Detroit Pistons",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-18",
-      "duelo": "Orlando Magic @ Brooklyn Nets",
-      "pick_principal": "Ganador: Orlando Magic",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-18",
-      "duelo": "Utah Jazz @ Boston Celtics",
-      "pick_principal": "Ganador: Boston Celtics",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-18",
-      "duelo": "Golden State Warriors @ Toronto Raptors",
-      "pick_principal": "Ganador: Golden State Warriors",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-18",
-      "duelo": "New York Knicks @ Washington Wizards",
-      "pick_principal": "Ganador: New York Knicks",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-18",
-      "duelo": "Oklahoma City Thunder @ Charlotte Hornets",
-      "pick_principal": "Ganador: Oklahoma City Thunder",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "SOCCER",
-      "liga": "Coupe de France",
-      "fecha": "2026-12-18",
-      "duelo": "Versailles vs Nantes",
-      "pick_principal": "🛡️ 1X (Local o Empate)",
-      "cuota": 1.66,
-      "estado": "Ganado",
-      "ganancia": 0.66
-    },
-    {
-      "deporte": "SOCCER",
-      "liga": "Coupe de France",
-      "fecha": "2026-12-18",
-      "duelo": "Clermont Foot vs RED Star FC 93",
-      "pick_principal": "🛡️ 1X (Local o Empate)",
-      "cuota": 1.68,
-      "estado": "Ganado",
-      "ganancia": 0.68
-    },
-    {
-      "deporte": "NHL",
-      "liga": "NHL",
-      "fecha": "2026-12-18",
-      "duelo": "Carolina Hurricanes @ Colorado Avalanche",
-      "pick_principal": "Handicap: Colorado Avalanche +1.5",
-      "cuota": 1.62,
-      "estado": "Ganado",
-      "ganancia": 0.62
-    },
-    {
-      "deporte": "NHL",
-      "liga": "NHL",
-      "fecha": "2026-12-18",
-      "duelo": "Anaheim Ducks @ Minnesota Wild",
-      "pick_principal": "Total de Goles (Minnesota Wild): Minnesota Wild Más de 2.5 Goles",
-      "cuota": 1.55,
-      "estado": "Ganado",
-      "ganancia": 0.55
     }
   ]
 }
