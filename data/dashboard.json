@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 17:42 CST",
+  "updated_at": "2026-12-21 18:12 CST",
   "fecha_operativa": "2026-12-21",
   "kpis": {
     "ganados": 739,
@@ -8,7 +8,7 @@
     "win_rate": 57.6,
     "unidades_netas": -105.54,
     "roi_global": -8.2,
-    "picks_hoy": 42,
+    "picks_hoy": 43,
     "aperturas_activas": 80,
     "props_true_floor_hoy": 3,
     "props_true_floor_nba_hoy": 2,
@@ -16,8 +16,8 @@
     "props_true_floor_soccer_hoy": 1,
     "props_nba_hit_rate": 55.2,
     "props_true_floor_hit_rate": 56.5,
-    "props_nfl_hit_rate": 59.1,
-    "props_nfl_true_floor_hit_rate": 87.5,
+    "props_nfl_hit_rate": 59.5,
+    "props_nfl_true_floor_hit_rate": 83.3,
     "props_soccer_hit_rate": 46.5,
     "props_soccer_true_floor_hit_rate": 71.9
   },
@@ -56,36 +56,36 @@
     }
   },
   "props_calibracion_nfl": {
-    "auditados": 164,
-    "ganados": 97,
-    "perdidos": 67,
+    "auditados": 210,
+    "ganados": 125,
+    "perdidos": 85,
     "push": 0,
-    "hit_rate_pct": 59.1,
-    "unidades": 18.43,
-    "roi_pct": 11.2,
+    "hit_rate_pct": 59.5,
+    "unidades": 24.79,
+    "roi_pct": 11.8,
     "true_floor": {
-      "auditados": 8,
-      "ganados": 7,
-      "perdidos": 1,
-      "hit_rate_pct": 87.5,
-      "unidades": 5.09,
-      "roi_pct": 63.6
+      "auditados": 12,
+      "ganados": 10,
+      "perdidos": 2,
+      "hit_rate_pct": 83.3,
+      "unidades": 6.7,
+      "roi_pct": 55.8
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 14,
-        "total": 23,
-        "pct": 60.9
+        "ganados": 20,
+        "total": 31,
+        "pct": 64.5
       },
       "75-79%": {
-        "ganados": 8,
-        "total": 13,
-        "pct": 61.5
+        "ganados": 11,
+        "total": 18,
+        "pct": 61.1
       },
       "80%+": {
-        "ganados": 11,
-        "total": 17,
-        "pct": 64.7
+        "ganados": 14,
+        "total": 21,
+        "pct": 66.7
       }
     }
   },
@@ -429,6 +429,18 @@
       ]
     },
     {
+      "deporte": "NFL",
+      "titulo": "🛡️ NFL CYPHER AI: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-21)",
+      "descripcion": "El **Filtro Maestro de Francotirador V11.0** bloqueó el Boleto Diamante de hoy debido a **QBs en duda (GTD), viento/lluvia severa, dinero Sharp en contra (RLM) o márgenes sin valor**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay de Equipos hoy. Revisa los **True Floor Props** y los **Guiones de Control de Reloj** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radares Informativos (Solo Referencia)",
+          "valor": "• **Hándicap con mayor cobertura:** `NE @ KC` ➡️ **NE +10.5** (`62.5%`)\n• **Total con mayor proyección:** `NE @ KC` ➡️ **MÁS DE (Over) 36.5** (`54.5%`)"
+        }
+      ]
+    },
+    {
       "deporte": "NHL",
       "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NHL — 2026-12-21",
       "descripcion": "Selección de máxima ventaja matemática en mercados **Draftea** (2 jugada(s) élite).",
@@ -747,6 +759,22 @@
       "pick_amigable": "Wendell Carter Jr. Más de 17.5 Pts+Reb+Ast (PRA)"
     },
     {
+      "deporte": "NFL",
+      "partido": "NE @ KC",
+      "equipo": "NE",
+      "jugador": "QB T.DeVito",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB T.DeVito UNDER 168.5 Yds Pase",
+      "probabilidad": 74.3,
+      "racha_l5": "🟢🟢🔴🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/6",
+      "badge_floor": "",
+      "pick_amigable": "QB T.DeVito Menos de 168.5 Yds Pase"
+    },
+    {
       "deporte": "NBA",
       "partido": "Denver Nuggets @ LA Clippers",
       "equipo": "LA Clippers",
@@ -809,6 +837,22 @@
       "ratio_l10": "6/9",
       "badge_floor": "",
       "pick_amigable": "Devin Booker Más de 35.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "NE @ KC",
+      "equipo": "KC",
+      "jugador": "RB K.Walker",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB K.Walker OVER 73.5 Yds Tierra",
+      "probabilidad": 72.6,
+      "racha_l5": "🔴🔴🟢🔴🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/8",
+      "badge_floor": "",
+      "pick_amigable": "RB K.Walker Más de 73.5 Yds Tierra"
     },
     {
       "deporte": "SOCCER",
@@ -1067,6 +1111,22 @@
       "proyeccion": 1.04
     },
     {
+      "deporte": "NFL",
+      "partido": "NE @ KC",
+      "equipo": "NE",
+      "jugador": "WR H.Henry",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR H.Henry UNDER 34.5 Yds Rec",
+      "probabilidad": 62.8,
+      "racha_l5": "🔴🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/8",
+      "badge_floor": "",
+      "pick_amigable": "WR H.Henry Menos de 34.5 Yds Rec"
+    },
+    {
       "deporte": "NBA",
       "partido": "Indiana Pacers @ Los Angeles Lakers",
       "equipo": "Los Angeles Lakers",
@@ -1163,6 +1223,22 @@
       "pick_amigable": "Norman Powell Menos de 23.5 Pts+Reb+Ast (PRA)"
     },
     {
+      "deporte": "NFL",
+      "partido": "NE @ KC",
+      "equipo": "KC",
+      "jugador": "WR T.Kelce",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR T.Kelce UNDER 4.5 Recepciones",
+      "probabilidad": 55.1,
+      "racha_l5": "🟢🔴🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "WR T.Kelce Menos de 4.5 Recepciones"
+    },
+    {
       "deporte": "NBA",
       "partido": "Milwaukee Bucks @ San Antonio Spurs",
       "equipo": "Milwaukee Bucks",
@@ -1231,6 +1307,10 @@
     {
       "deporte": "NBA",
       "texto": "**1. [New York Knicks]** `OG Anunoby OVER 15.5 Puntos` (`🔒 TRUE FLOOR`) ➡️ **Prob: `79.2%`** (`@1.87` | Proy: `18.8` | 🟢🟢🟢🟢🔴)\n**2. [Portland Trail Blazers]** `Deni Avdija OVER 35.5 Pts+Reb+Ast (PRA)` (`🔒 TRUE FLOOR`) ➡️ **Prob: `72.2%`** (`@1.87` | Proy: `38.1` | 🟢🟢🔴🟢🟢)\n\n> 💰 **Cuota Real Combinada:** `3.50x` | **Prob. Conjunta Calibrada:** `57.2%` | **Stake:** `5.0%`"
+    },
+    {
+      "deporte": "NFL",
+      "texto": "**1. [KC]** `RB K.Walker OVER 73.5 Yds Tierra` (`🛡️ SÓLIDO`) ➡️ **Prob: `72.6%`** (`@1.87` | Proy: `90.9` | 🔴🔴🟢🔴🔴)\n**2. [NE]** `WR H.Henry UNDER 34.5 Yds Rec` (`🛡️ SÓLIDO`) ➡️ **Prob: `62.8%`** (`@1.87` | Proy: `29.8` | 🔴🟢🔴🟢🔴)\n**3. [KC]** `WR T.Kelce UNDER 4.5 Recepciones` (`🛡️ SÓLIDO`) ➡️ **Prob: `55.1%`** (`@1.87` | Proy: `4.4` | 🟢🔴🟢🟢🔴)\n\n> 💰 **Cuota Real Combinada:** `6.54x` | **Prob. Conjunta Calibrada:** `25.1%` | **Stake:** `1.7%`"
     },
     {
       "deporte": "SOCCER",
@@ -1317,6 +1397,16 @@
       "titulo": "🎬 Guion Dominio NCAAB: McNeese Cowboys @ East Texas A&M Lions",
       "valor": "1️⃣ **Hándicap:** `McNeese Cowboys -10.5` (`70.9%`)\n2️⃣ **Totales:** `Más de 149.5 pts` (`70.0%`)\n📊 *Proyección Tempo-Free:* `McNeese Cowboys 88.1 - 69.9 East Texas A&M Lions`",
       "deporte": "NCAAB"
+    },
+    {
+      "titulo": "🏈 #1 NE @ KC — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **KC** toma el control del marcador (`66.6%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB K.Walker** (`DvP Tierra #12`) $\\rightarrow$ **NE** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB T.DeVito** [🦓 Ref Under (Shawn Smith)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana KC (ML)` (`66.6%`)\n  • 🏃 **Suceso 2 (Reloj `KC`):** `RB K.Walker OVER 73.5 Yds Tierra` (Proy: `90.9` | `72.6%`)\n  • 🎯 **Suceso 3 (Aire `KC`):** `QB P.Mahomes UNDER 258.5 Yds Pase` (Proy: `239.3` | `64.7%`)\n  • 📡 **Suceso 4 (Persecución `NE`):** `QB T.DeVito UNDER 168.5 Yds Pase` (Proy: `128.8` | `74.3%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`41.3%`** | Cuota Est: `5.50x` | Stake: `3.5%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [NE @ KC]** `Gana KC + RB K.Walker OVER 73.5 Yds Tierra (KC) + QB T.DeVito UNDER 168.5 Yds Pase (NE)`\n   └ 🎯 **Prob. SGP Correlacionada:** `41.3%` | **Stake Sugerido:** `3.5%`",
+      "deporte": "NFL"
     },
     {
       "titulo": "🎬 Guion Lluvia de Goles Draftea: STL @ FLA",
@@ -2616,6 +2706,136 @@
       "commence_utc": "2026-12-22T00:00:00Z"
     },
     {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-21",
+      "duelo": "NE @ KC",
+      "pick_principal": "Ganador: KC",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "7ebb33c34c2c",
+      "equipo_a": "NE",
+      "equipo_b": "KC",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (36.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MÁS DE (Over)` (`54.5%` | Cuota: `1.91`) *(Ap: `41.5`)*\n> **Proyección V11.0:** `40.1` pts (`NE: 16.8` - `KC: 23.3`)\n> 📈 **Hit Rate Over 36.5 (L5):** `70%` (`NE:` 🟢🟢🟢🟢🔴 | `KC:` 🟢🟢🔴🔴🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "KC",
+        "prob": 66.6
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "NE +10.5",
+        "prob": 62.5
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 36.5 pts",
+        "prob": 54.5
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "NE @ KC",
+          "equipo": "NE",
+          "jugador": "QB T.DeVito",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB T.DeVito UNDER 168.5 Yds Pase",
+          "probabilidad": 74.3,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/6",
+          "badge_floor": "",
+          "pick_amigable": "QB T.DeVito Menos de 168.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NE @ KC",
+          "equipo": "KC",
+          "jugador": "RB K.Walker",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB K.Walker OVER 73.5 Yds Tierra",
+          "probabilidad": 72.6,
+          "racha_l5": "🔴🔴🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "RB K.Walker Más de 73.5 Yds Tierra",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NE @ KC",
+          "equipo": "NE",
+          "jugador": "WR H.Henry",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR H.Henry UNDER 34.5 Yds Rec",
+          "probabilidad": 62.8,
+          "racha_l5": "🔴🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "WR H.Henry Menos de 34.5 Yds Rec",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NE @ KC",
+          "equipo": "KC",
+          "jugador": "WR T.Kelce",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR T.Kelce UNDER 4.5 Recepciones",
+          "probabilidad": 55.1,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR T.Kelce Menos de 4.5 Recepciones",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 NE @ KC — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **KC** toma el control del marcador (`66.6%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB K.Walker** (`DvP Tierra #12`) $\\rightarrow$ **NE** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB T.DeVito** [🦓 Ref Under (Shawn Smith)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana KC (ML)` (`66.6%`)\n  • 🏃 **Suceso 2 (Reloj `KC`):** `RB K.Walker OVER 73.5 Yds Tierra` (Proy: `90.9` | `72.6%`)\n  • 🎯 **Suceso 3 (Aire `KC`):** `QB P.Mahomes UNDER 258.5 Yds Pase` (Proy: `239.3` | `64.7%`)\n  • 📡 **Suceso 4 (Persecución `NE`):** `QB T.DeVito UNDER 168.5 Yds Pase` (Proy: `128.8` | `74.3%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`41.3%`** | Cuota Est: `5.50x` | Stake: `3.5%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [NE @ KC]** `Gana KC + RB K.Walker OVER 73.5 Yds Tierra (KC) + QB T.DeVito UNDER 168.5 Yds Pase (NE)`\n   └ 🎯 **Prob. SGP Correlacionada:** `41.3%` | **Stake Sugerido:** `3.5%`",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap KC: -9.5 pts",
+        "linea_2": "Altas / Bajas: 41.5 pts",
+        "casino": "LowVig.ag",
+        "captura": "2026-12-09 10:00:09"
+      },
+      "fecha_corta": "21 Dic",
+      "hora_partido": "7:15 PM CST",
+      "fecha_hora": "21 Dic • 7:15 PM CST",
+      "commence_utc": "2026-12-22T01:15:00Z"
+    },
+    {
       "deporte": "NHL",
       "liga": "NHL",
       "fecha": "2026-12-21",
@@ -3153,9 +3373,9 @@
         "captura": "2026-12-21 08:15:02"
       },
       "fecha_corta": "21 Dic",
-      "hora_partido": "1:00 PM CST",
-      "fecha_hora": "21 Dic • 1:00 PM CST",
-      "commence_utc": "2026-12-21T19:00:00Z"
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "21 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-22T00:00:00Z"
     },
     {
       "deporte": "NCAAB",
@@ -3907,9 +4127,9 @@
         "captura": "2026-12-21 08:15:02"
       },
       "fecha_corta": "21 Dic",
-      "hora_partido": "1:00 PM CST",
-      "fecha_hora": "21 Dic • 1:00 PM CST",
-      "commence_utc": "2026-12-21T19:00:00Z"
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "21 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-22T00:00:00Z"
     },
     {
       "deporte": "NCAAB",
@@ -3959,9 +4179,9 @@
         "captura": "2026-12-21 08:15:02"
       },
       "fecha_corta": "21 Dic",
-      "hora_partido": "1:00 PM CST",
-      "fecha_hora": "21 Dic • 1:00 PM CST",
-      "commence_utc": "2026-12-21T19:00:00Z"
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "21 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-22T00:00:00Z"
     },
     {
       "deporte": "NCAAB",
@@ -5119,8 +5339,88 @@
       "linea_2": "Altas / Bajas: 41.5 pts",
       "casino": "LowVig.ag",
       "captura": "2026-12-09 10:00:09",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "NE @ KC",
+          "equipo": "NE",
+          "jugador": "QB T.DeVito",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB T.DeVito UNDER 168.5 Yds Pase",
+          "probabilidad": 74.3,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/6",
+          "badge_floor": "",
+          "pick_amigable": "QB T.DeVito Menos de 168.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NE @ KC",
+          "equipo": "KC",
+          "jugador": "RB K.Walker",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB K.Walker OVER 73.5 Yds Tierra",
+          "probabilidad": 72.6,
+          "racha_l5": "🔴🔴🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "RB K.Walker Más de 73.5 Yds Tierra",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NE @ KC",
+          "equipo": "NE",
+          "jugador": "WR H.Henry",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR H.Henry UNDER 34.5 Yds Rec",
+          "probabilidad": 62.8,
+          "racha_l5": "🔴🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/8",
+          "badge_floor": "",
+          "pick_amigable": "WR H.Henry Menos de 34.5 Yds Rec",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NE @ KC",
+          "equipo": "KC",
+          "jugador": "WR T.Kelce",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR T.Kelce UNDER 4.5 Recepciones",
+          "probabilidad": 55.1,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR T.Kelce Menos de 4.5 Recepciones",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 NE @ KC — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **KC** toma el control del marcador (`66.6%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB K.Walker** (`DvP Tierra #12`) $\\rightarrow$ **NE** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB T.DeVito** [🦓 Ref Under (Shawn Smith)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana KC (ML)` (`66.6%`)\n  • 🏃 **Suceso 2 (Reloj `KC`):** `RB K.Walker OVER 73.5 Yds Tierra` (Proy: `90.9` | `72.6%`)\n  • 🎯 **Suceso 3 (Aire `KC`):** `QB P.Mahomes UNDER 258.5 Yds Pase` (Proy: `239.3` | `64.7%`)\n  • 📡 **Suceso 4 (Persecución `NE`):** `QB T.DeVito UNDER 168.5 Yds Pase` (Proy: `128.8` | `74.3%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`41.3%`** | Cuota Est: `5.50x` | Stake: `3.5%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [NE @ KC]** `Gana KC + RB K.Walker OVER 73.5 Yds Tierra (KC) + QB T.DeVito UNDER 168.5 Yds Pase (NE)`\n   └ 🎯 **Prob. SGP Correlacionada:** `41.3%` | **Stake Sugerido:** `3.5%`",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "21 Dic",
       "hora_partido": "7:15 PM CST",
@@ -5962,9 +6262,9 @@
       ],
       "apertura_ref": null,
       "fecha_corta": "21 Dic",
-      "hora_partido": "1:00 PM CST",
-      "fecha_hora": "21 Dic • 1:00 PM CST",
-      "commence_utc": "2026-12-21T19:00:00Z"
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "21 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-22T00:00:00Z"
     },
     {
       "id": "0cf627f3eaf8",
@@ -5991,9 +6291,9 @@
       ],
       "apertura_ref": null,
       "fecha_corta": "21 Dic",
-      "hora_partido": "1:00 PM CST",
-      "fecha_hora": "21 Dic • 1:00 PM CST",
-      "commence_utc": "2026-12-21T19:00:00Z"
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "21 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9c09fd423d82",
@@ -6601,9 +6901,9 @@
       "guiones_partido": [],
       "apertura_ref": null,
       "fecha_corta": "21 Dic",
-      "hora_partido": "1:00 PM CST",
-      "fecha_hora": "21 Dic • 1:00 PM CST",
-      "commence_utc": "2026-12-21T19:00:00Z"
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "21 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-22T00:00:00Z"
     },
     {
       "id": "e78a7cd516db",
