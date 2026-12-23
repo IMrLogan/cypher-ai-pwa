@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23 15:42 CST",
+  "updated_at": "2026-12-23 16:42 CST",
   "fecha_operativa": "2026-12-23",
   "kpis": {
-    "ganados": 768,
-    "perdidos": 545,
-    "total_auditados": 1313,
-    "win_rate": 58.5,
-    "unidades_netas": -83.03,
-    "roi_global": -6.3,
+    "ganados": 774,
+    "perdidos": 547,
+    "total_auditados": 1321,
+    "win_rate": 58.6,
+    "unidades_netas": -81.52,
+    "roi_global": -6.2,
     "picks_hoy": 6,
     "aperturas_activas": 56,
     "props_true_floor_hoy": 0,
@@ -229,12 +229,12 @@
       "roi": -1.8
     },
     "NHL": {
-      "ganados": 55,
-      "perdidos": 18,
-      "total": 73,
+      "ganados": 61,
+      "perdidos": 20,
+      "total": 81,
       "win_rate": 75.3,
-      "unidades": 14.21,
-      "roi": 19.5
+      "unidades": 15.72,
+      "roi": 19.4
     },
     "UFC": {
       "ganados": 8,
@@ -388,7 +388,7 @@
     },
     {
       "fecha": "2026-12-22",
-      "unidades": 36.55
+      "unidades": 38.06
     }
   ],
   "diamantes": [
@@ -2034,6 +2034,86 @@
   ],
   "historial": [
     {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-22",
+      "duelo": "San Jose Sharks @ Seattle Kraken",
+      "pick_principal": "Handicap: Seattle Kraken +1.5",
+      "cuota": 1.62,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-22",
+      "duelo": "Vegas Golden Knights @ Anaheim Ducks",
+      "pick_principal": "Handicap: Anaheim Ducks +1.5",
+      "cuota": 1.62,
+      "estado": "Ganado",
+      "ganancia": 0.62
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-22",
+      "duelo": "Los Angeles Kings @ Minnesota Wild",
+      "pick_principal": "Handicap: Minnesota Wild +1.5",
+      "cuota": 1.62,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-22",
+      "duelo": "Calgary Flames @ Dallas Stars",
+      "pick_principal": "Handicap: Dallas Stars +1.5",
+      "cuota": 1.62,
+      "estado": "Ganado",
+      "ganancia": 0.62
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-22",
+      "duelo": "Toronto Maple Leafs @ Detroit Red Wings",
+      "pick_principal": "Handicap: Detroit Red Wings +1.5",
+      "cuota": 1.62,
+      "estado": "Ganado",
+      "ganancia": 0.62
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-22",
+      "duelo": "Montréal Canadiens @ Columbus Blue Jackets",
+      "pick_principal": "Total de Goles (Montréal Canadiens): Montréal Canadiens Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Ganado",
+      "ganancia": 0.55
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-22",
+      "duelo": "Buffalo Sabres @ Pittsburgh Penguins",
+      "pick_principal": "Total de Goles (Pittsburgh Penguins): Pittsburgh Penguins Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Ganado",
+      "ganancia": 0.55
+    },
+    {
+      "deporte": "NHL",
+      "liga": "NHL",
+      "fecha": "2026-12-22",
+      "duelo": "New Jersey Devils @ New York Rangers",
+      "pick_principal": "Total de Goles (New York Rangers): New York Rangers Más de 2.5 Goles",
+      "cuota": 1.55,
+      "estado": "Ganado",
+      "ganancia": 0.55
+    },
+    {
       "deporte": "NCAAB",
       "liga": "NCAA D1",
       "fecha": "2026-12-22",
@@ -2752,86 +2832,6 @@
       "cuota": 1.91,
       "estado": "Ganado",
       "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-20",
-      "duelo": "Utah Jazz @ Cleveland Cavaliers",
-      "pick_principal": "Ganador: Cleveland Cavaliers",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-20",
-      "duelo": "Phoenix Suns @ Memphis Grizzlies",
-      "pick_principal": "Ganador: Memphis Grizzlies",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-20",
-      "duelo": "Houston Rockets @ Toronto Raptors",
-      "pick_principal": "Ganador: Houston Rockets",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-20",
-      "duelo": "Washington Wizards @ Brooklyn Nets",
-      "pick_principal": "Ganador: Brooklyn Nets",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "SOCCER",
-      "liga": "Serie A",
-      "fecha": "2026-12-20",
-      "duelo": "Atalanta vs Napoli",
-      "pick_principal": "🏠 Gana Atalanta",
-      "cuota": 2.53,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "SOCCER",
-      "liga": "Serie A",
-      "fecha": "2026-12-20",
-      "duelo": "Genoa vs Udinese",
-      "pick_principal": "🏠 Gana Genoa",
-      "cuota": 2.32,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NHL",
-      "liga": "NHL",
-      "fecha": "2026-12-20",
-      "duelo": "Seattle Kraken @ Colorado Avalanche",
-      "pick_principal": "Handicap: Colorado Avalanche +1.5",
-      "cuota": 1.62,
-      "estado": "Ganado",
-      "ganancia": 0.62
-    },
-    {
-      "deporte": "NHL",
-      "liga": "NHL",
-      "fecha": "2026-12-20",
-      "duelo": "Anaheim Ducks @ Edmonton Oilers",
-      "pick_principal": "Total de Goles (Anaheim Ducks): Anaheim Ducks Más de 2.5 Goles",
-      "cuota": 1.55,
-      "estado": "Perdido",
-      "ganancia": -1.0
     }
   ]
 }
