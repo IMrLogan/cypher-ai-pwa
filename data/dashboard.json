@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24 01:12 CST",
+  "updated_at": "2026-12-24 15:42 CST",
   "fecha_operativa": "2026-12-24",
   "kpis": {
-    "ganados": 768,
-    "perdidos": 542,
-    "total_auditados": 1310,
-    "win_rate": 58.6,
-    "unidades_netas": -78.0,
-    "roi_global": -6.0,
+    "ganados": 770,
+    "perdidos": 546,
+    "total_auditados": 1316,
+    "win_rate": 58.5,
+    "unidades_netas": -80.84,
+    "roi_global": -6.1,
     "picks_hoy": 0,
     "aperturas_activas": 32,
     "props_true_floor_hoy": 0,
@@ -213,12 +213,12 @@
       "roi": 6.7
     },
     "NCAAB": {
-      "ganados": 152,
-      "perdidos": 133,
-      "total": 285,
-      "win_rate": 53.3,
-      "unidades": -4.25,
-      "roi": -1.5
+      "ganados": 154,
+      "perdidos": 137,
+      "total": 291,
+      "win_rate": 52.9,
+      "unidades": -7.09,
+      "roi": -2.4
     },
     "NFL": {
       "ganados": 90,
@@ -271,124 +271,124 @@
   },
   "curva_banca": [
     {
-      "fecha": "2026-11-23",
-      "unidades": -3.01
-    },
-    {
       "fecha": "2026-11-24",
-      "unidades": -5.61
+      "unidades": -2.6
     },
     {
       "fecha": "2026-11-25",
-      "unidades": -3.09
+      "unidades": -0.08
     },
     {
       "fecha": "2026-11-26",
-      "unidades": -2.54
+      "unidades": 0.47
     },
     {
       "fecha": "2026-11-27",
-      "unidades": 0.41
+      "unidades": 3.42
     },
     {
       "fecha": "2026-11-28",
-      "unidades": 2.33
+      "unidades": 5.34
     },
     {
       "fecha": "2026-11-29",
-      "unidades": 2.73
+      "unidades": 5.74
     },
     {
       "fecha": "2026-11-30",
-      "unidades": 4.1
+      "unidades": 7.11
     },
     {
       "fecha": "2026-12-01",
-      "unidades": -0.63
+      "unidades": 2.38
     },
     {
       "fecha": "2026-12-02",
-      "unidades": -3.38
+      "unidades": -0.37
     },
     {
       "fecha": "2026-12-03",
-      "unidades": -3.85
+      "unidades": -0.84
     },
     {
       "fecha": "2026-12-04",
-      "unidades": -2.46
+      "unidades": 0.55
     },
     {
       "fecha": "2026-12-05",
-      "unidades": -2.95
+      "unidades": 0.06
     },
     {
       "fecha": "2026-12-06",
-      "unidades": -2.47
+      "unidades": 0.54
     },
     {
       "fecha": "2026-12-07",
-      "unidades": -3.36
+      "unidades": -0.35
     },
     {
       "fecha": "2026-12-08",
-      "unidades": 1.96
+      "unidades": 4.97
     },
     {
       "fecha": "2026-12-09",
-      "unidades": 0.78
+      "unidades": 3.79
     },
     {
       "fecha": "2026-12-10",
-      "unidades": 2.02
+      "unidades": 5.03
     },
     {
       "fecha": "2026-12-11",
-      "unidades": -4.28
+      "unidades": -1.27
     },
     {
       "fecha": "2026-12-12",
-      "unidades": -9.64
+      "unidades": -6.63
     },
     {
       "fecha": "2026-12-13",
-      "unidades": -8.94
+      "unidades": -5.93
     },
     {
       "fecha": "2026-12-14",
-      "unidades": -2.96
+      "unidades": 0.05
     },
     {
       "fecha": "2026-12-15",
-      "unidades": -0.54
+      "unidades": 2.47
     },
     {
       "fecha": "2026-12-16",
-      "unidades": 4.25
+      "unidades": 7.26
     },
     {
       "fecha": "2026-12-17",
-      "unidades": -1.21
+      "unidades": 1.8
     },
     {
       "fecha": "2026-12-18",
-      "unidades": 6.66
+      "unidades": 9.67
     },
     {
       "fecha": "2026-12-19",
-      "unidades": 17.11
+      "unidades": 20.12
     },
     {
       "fecha": "2026-12-20",
-      "unidades": 21.91
+      "unidades": 24.92
     },
     {
       "fecha": "2026-12-21",
-      "unidades": 28.01
+      "unidades": 31.02
     },
     {
       "fecha": "2026-12-22",
-      "unidades": 38.88
+      "unidades": 41.89
+    },
+    {
+      "fecha": "2026-12-23",
+      "unidades": 39.05
     }
   ],
   "diamantes": [],
@@ -1136,6 +1136,66 @@
   ],
   "historial": [
     {
+      "deporte": "NCAAB",
+      "liga": "Big East",
+      "fecha": "2026-12-23",
+      "duelo": "Georgetown Hoyas @ UConn Huskies",
+      "pick_principal": "Moneyline (Ganador): UConn Huskies ML",
+      "cuota": 1.25,
+      "estado": "Ganado",
+      "ganancia": 0.25
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-23",
+      "duelo": "Idaho Vandals @ Arizona State Sun Devils",
+      "pick_principal": "Hándicap (Spread): Idaho Vandals +21.5",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-23",
+      "duelo": "SE Louisiana Lions @ Dayton Flyers",
+      "pick_principal": "Hándicap (Spread): SE Louisiana Lions +16.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-23",
+      "duelo": "Santa Clara Broncos @ Oregon State Beavers",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 167.5 pts",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "Big East",
+      "fecha": "2026-12-23",
+      "duelo": "Marquette Golden Eagles @ Butler Bulldogs",
+      "pick_principal": "Hándicap (Spread): Marquette Golden Eagles -8.5",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "Big East",
+      "fecha": "2026-12-23",
+      "duelo": "St. John's Red Storm @ Seton Hall Pirates",
+      "pick_principal": "Totales (Altas/Bajas): Menos de 140.5 pts",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
       "deporte": "NBA",
       "liga": "NBA",
       "fecha": "2026-12-22",
@@ -1874,66 +1934,6 @@
       "cuota": 1.91,
       "estado": "Perdido",
       "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-21",
-      "duelo": "South Carolina State Bulldogs @ West Virginia Mountaineers",
-      "pick_principal": "Hándicap (Spread): South Carolina State Bulldogs +34.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-21",
-      "duelo": "Florida A&M Rattlers @ Florida Gators",
-      "pick_principal": "Hándicap (Spread): Florida A&M Rattlers +47.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-21",
-      "duelo": "Milwaukee Panthers @ Vanderbilt Commodores",
-      "pick_principal": "Moneyline (Ganador): Vanderbilt Commodores ML",
-      "cuota": 1.12,
-      "estado": "Ganado",
-      "ganancia": 0.12
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-20",
-      "duelo": "Indiana Pacers @ LA Clippers",
-      "pick_principal": "Ganador: Indiana Pacers",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-20",
-      "duelo": "Golden State Warriors @ Milwaukee Bucks",
-      "pick_principal": "Ganador: Golden State Warriors",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NBA",
-      "liga": "NBA",
-      "fecha": "2026-12-20",
-      "duelo": "Detroit Pistons @ Boston Celtics",
-      "pick_principal": "Ganador: Boston Celtics",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
     }
   ]
 }
