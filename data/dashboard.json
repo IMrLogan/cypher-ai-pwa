@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-24 15:42 CST",
+  "updated_at": "2026-12-24 17:12 CST",
   "fecha_operativa": "2026-12-24",
   "kpis": {
-    "ganados": 770,
-    "perdidos": 546,
-    "total_auditados": 1316,
+    "ganados": 779,
+    "perdidos": 552,
+    "total_auditados": 1331,
     "win_rate": 58.5,
-    "unidades_netas": -80.84,
-    "roi_global": -6.1,
+    "unidades_netas": -78.65,
+    "roi_global": -5.9,
     "picks_hoy": 0,
     "aperturas_activas": 32,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
     "props_true_floor_soccer_hoy": 0,
-    "props_nba_hit_rate": 55.9,
-    "props_true_floor_hit_rate": 53.8,
+    "props_nba_hit_rate": 56.3,
+    "props_true_floor_hit_rate": 53.6,
     "props_nfl_hit_rate": 59.5,
     "props_nfl_true_floor_hit_rate": 83.3,
     "props_soccer_hit_rate": 46.4,
     "props_soccer_true_floor_hit_rate": 70.7
   },
   "props_calibracion_nba": {
-    "auditados": 531,
-    "ganados": 297,
-    "perdidos": 234,
+    "auditados": 590,
+    "ganados": 332,
+    "perdidos": 258,
     "push": 0,
-    "hit_rate_pct": 55.9,
-    "unidades": 21.47,
-    "roi_pct": 4.0,
+    "hit_rate_pct": 56.3,
+    "unidades": 27.92,
+    "roi_pct": 4.7,
     "true_floor": {
-      "auditados": 26,
-      "ganados": 14,
-      "perdidos": 12,
-      "hit_rate_pct": 53.8,
-      "unidades": -1.32,
-      "roi_pct": -5.1
+      "auditados": 28,
+      "ganados": 15,
+      "perdidos": 13,
+      "hit_rate_pct": 53.6,
+      "unidades": -1.45,
+      "roi_pct": -5.2
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 59,
-        "total": 97,
-        "pct": 60.8
+        "ganados": 64,
+        "total": 104,
+        "pct": 61.5
       },
       "75-79%": {
-        "ganados": 39,
-        "total": 78,
-        "pct": 50.0
+        "ganados": 43,
+        "total": 85,
+        "pct": 50.6
       },
       "80%+": {
-        "ganados": 35,
-        "total": 59,
-        "pct": 59.3
+        "ganados": 37,
+        "total": 63,
+        "pct": 58.7
       }
     }
   },
@@ -205,12 +205,12 @@
   ],
   "resumen_deportes": {
     "NBA": {
-      "ganados": 185,
-      "perdidos": 91,
-      "total": 276,
-      "win_rate": 67.0,
-      "unidades": 18.45,
-      "roi": 6.7
+      "ganados": 194,
+      "perdidos": 97,
+      "total": 291,
+      "win_rate": 66.7,
+      "unidades": 20.64,
+      "roi": 7.1
     },
     "NCAAB": {
       "ganados": 154,
@@ -388,7 +388,7 @@
     },
     {
       "fecha": "2026-12-23",
-      "unidades": 39.05
+      "unidades": 41.24
     }
   ],
   "diamantes": [],
@@ -1136,6 +1136,156 @@
   ],
   "historial": [
     {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Golden State Warriors @ LA Clippers",
+      "pick_principal": "Ganador: Golden State Warriors",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Dallas Mavericks @ Sacramento Kings",
+      "pick_principal": "Ganador: Dallas Mavericks",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Denver Nuggets @ Los Angeles Lakers",
+      "pick_principal": "Ganador: Los Angeles Lakers",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Indiana Pacers @ Phoenix Suns",
+      "pick_principal": "Ganador: Phoenix Suns",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Oklahoma City Thunder @ New Orleans Pelicans",
+      "pick_principal": "Ganador: Oklahoma City Thunder",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Minnesota Timberwolves @ Milwaukee Bucks",
+      "pick_principal": "Ganador: Minnesota Timberwolves",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Toronto Raptors @ Memphis Grizzlies",
+      "pick_principal": "Ganador: Memphis Grizzlies",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Houston Rockets @ Philadelphia 76ers",
+      "pick_principal": "Ganador: Houston Rockets",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Utah Jazz @ New York Knicks",
+      "pick_principal": "Ganador: New York Knicks",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Chicago Bulls @ Miami Heat",
+      "pick_principal": "Ganador: Miami Heat",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "San Antonio Spurs @ Brooklyn Nets",
+      "pick_principal": "Ganador: San Antonio Spurs",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Portland Trail Blazers @ Boston Celtics",
+      "pick_principal": "Ganador: Boston Celtics",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Cleveland Cavaliers @ Washington Wizards",
+      "pick_principal": "Ganador: Cleveland Cavaliers",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Charlotte Hornets @ Orlando Magic",
+      "pick_principal": "Ganador: Orlando Magic",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-23",
+      "duelo": "Detroit Pistons @ Atlanta Hawks",
+      "pick_principal": "Ganador: Atlanta Hawks",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
       "deporte": "NCAAB",
       "liga": "Big East",
       "fecha": "2026-12-23",
@@ -1781,156 +1931,6 @@
       "fecha": "2026-12-21",
       "duelo": "Tarleton State Texans @ Stetson Hatters",
       "pick_principal": "Hándicap (Spread): Stetson Hatters +1.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-21",
-      "duelo": "West Florida Argonauts @ North Alabama Lions",
-      "pick_principal": "Moneyline (Ganador): North Alabama Lions ML",
-      "cuota": 1.61,
-      "estado": "Ganado",
-      "ganancia": 0.61
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-21",
-      "duelo": "Cornell Big Red @ Monmouth Hawks",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 156.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-21",
-      "duelo": "Quinnipiac Bobcats @ Pepperdine Waves",
-      "pick_principal": "Totales (Altas/Bajas): Más de 146.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-21",
-      "duelo": "Bucknell Bison @ Hofstra Pride",
-      "pick_principal": "Totales (Altas/Bajas): Más de 130.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-21",
-      "duelo": "Northern Arizona Lumberjacks @ Iowa State Cyclones",
-      "pick_principal": "Hándicap (Spread): Northern Arizona Lumberjacks +27.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-21",
-      "duelo": "California Baptist Lancers @ Purdue Boilermakers",
-      "pick_principal": "Hándicap (Spread): California Baptist Lancers +22.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-21",
-      "duelo": "VMI Keydets @ Virginia Tech Hokies",
-      "pick_principal": "Hándicap (Spread): VMI Keydets +27.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "MVC",
-      "fecha": "2026-12-21",
-      "duelo": "Belmont Bruins @ Illinois State Redbirds",
-      "pick_principal": "Hándicap (Spread): Belmont Bruins +7.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Southland",
-      "fecha": "2026-12-21",
-      "duelo": "Stephen F. Austin Lumberjacks @ Texas A&M-Corpus Christi Islanders",
-      "pick_principal": "Hándicap (Spread): Texas A&M-Corpus Christi Islanders -1.5",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Southland",
-      "fecha": "2026-12-21",
-      "duelo": "SE Louisiana Lions @ Northwestern State Demons",
-      "pick_principal": "Totales (Altas/Bajas): Más de 133.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Southland",
-      "fecha": "2026-12-21",
-      "duelo": "McNeese Cowboys @ East Texas A&M Lions",
-      "pick_principal": "Hándicap (Spread): McNeese Cowboys -10.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "Southland",
-      "fecha": "2026-12-21",
-      "duelo": "Lamar Cardinals @ UT Rio Grande Valley Vaqueros",
-      "pick_principal": "Hándicap (Spread): UT Rio Grande Valley Vaqueros -1.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "MVC",
-      "fecha": "2026-12-21",
-      "duelo": "Bradley Braves @ Northern Iowa Panthers",
-      "pick_principal": "Totales (Altas/Bajas): Menos de 138.5 pts",
-      "cuota": 1.91,
-      "estado": "Ganado",
-      "ganancia": 0.91
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-21",
-      "duelo": "Northern Illinois Huskies @ Arizona Wildcats",
-      "pick_principal": "Hándicap (Spread): Northern Illinois Huskies +25.5",
-      "cuota": 1.91,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NCAAB",
-      "liga": "NCAA D1",
-      "fecha": "2026-12-21",
-      "duelo": "Prairie View A&M Panthers @ Texas Longhorns",
-      "pick_principal": "Hándicap (Spread): Prairie View A&M Panthers +38.5",
       "cuota": 1.91,
       "estado": "Perdido",
       "ganancia": -1.0
