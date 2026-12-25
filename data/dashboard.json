@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 17:12 CST",
+  "updated_at": "2026-12-24 18:12 CST",
   "fecha_operativa": "2026-12-24",
   "kpis": {
     "ganados": 779,
@@ -8,7 +8,7 @@
     "win_rate": 58.5,
     "unidades_netas": -78.65,
     "roi_global": -5.9,
-    "picks_hoy": 0,
+    "picks_hoy": 1,
     "aperturas_activas": 32,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
@@ -16,7 +16,7 @@
     "props_true_floor_soccer_hoy": 0,
     "props_nba_hit_rate": 56.3,
     "props_true_floor_hit_rate": 53.6,
-    "props_nfl_hit_rate": 59.5,
+    "props_nfl_hit_rate": 58.9,
     "props_nfl_true_floor_hit_rate": 83.3,
     "props_soccer_hit_rate": 46.4,
     "props_soccer_true_floor_hit_rate": 70.7
@@ -56,13 +56,13 @@
     }
   },
   "props_calibracion_nfl": {
-    "auditados": 210,
-    "ganados": 125,
-    "perdidos": 85,
+    "auditados": 214,
+    "ganados": 126,
+    "perdidos": 88,
     "push": 0,
-    "hit_rate_pct": 59.5,
-    "unidades": 24.79,
-    "roi_pct": 11.8,
+    "hit_rate_pct": 58.9,
+    "unidades": 22.66,
+    "roi_pct": 10.6,
     "true_floor": {
       "auditados": 12,
       "ganados": 10,
@@ -73,9 +73,9 @@
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 20,
-        "total": 31,
-        "pct": 64.5
+        "ganados": 21,
+        "total": 33,
+        "pct": 63.6
       },
       "75-79%": {
         "ganados": 11,
@@ -391,11 +391,244 @@
       "unidades": 41.24
     }
   ],
-  "diamantes": [],
-  "props": [],
-  "props_resumenes": [],
-  "guiones": [],
-  "picks_hoy": [],
+  "diamantes": [
+    {
+      "deporte": "NFL",
+      "titulo": "💎 NFL CYPHER AI: FILTRO MAESTRO 'PICKS DIAMANTE' (2026-12-24)",
+      "descripcion": "Selección institucional de **Francotirador V11.0 (Cero Relleno)**. Solo aparecen partidos que superaron **EPA Filtrado 60/40 SOS, Clima en Vivo, Árbitro, Regresos, Candado GTD y Escudo RLM Semanal**.",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 BALA DE PLATA ÚNICA: APUESTA DIRECTA BLINDADA (1 SELECCIÓN)",
+          "valor": "**1. HOU @ PHI** — `💎💎 DIAMANTE ÉLITE (Grado A)`\n> 🎯 **Pick Diamante:** `Gana HOU (ML)` (`61.0%` Prob Calibrada | Cuota: `1.91`)\n> 🛡️ **Auditoría 3 Compuertas:** Correlated MC `61.0%` | Titulares 100% Sanos\n> ⭐ **Prop Ancla del Juego:** `PHI: QB T.McKee UNDER 168.5 Yds Pase (Proy: 106.6 | Prob: 84.6%)`"
+        },
+        {
+          "titulo": "💰 Matemática del Boleto Diamante",
+          "valor": "> **Cuota Total:** `1.91x`\n> **Probabilidad Conjunta Real:** `61.0%`\n> **Stake Institucional Sugerido:** `3.3%` del Bankroll *(Se recomienda jugar también cada Bala de Plata en derecho)*"
+        },
+        {
+          "titulo": "📌 Radares Especiales de la Jornada (Líderes por Mercado)",
+          "valor": "• **Hándicap Más Sólido:** `HOU @ PHI` ➡️ **PHI +6.0** (`56.0%`)\n• **Total Más Sólido (O/U):** `HOU @ PHI` ➡️ **MENOS DE (Under) 35.5** (`55.9%`)"
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "deporte": "NFL",
+      "partido": "HOU @ PHI",
+      "equipo": "PHI",
+      "jugador": "QB T.McKee",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB T.McKee UNDER 168.5 Yds Pase",
+      "probabilidad": 84.6,
+      "racha_l5": "🔴🔴🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "2/5",
+      "badge_floor": "",
+      "pick_amigable": "QB T.McKee Menos de 168.5 Yds Pase"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "HOU @ PHI",
+      "equipo": "PHI",
+      "jugador": "WR D.Smith",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR D.Smith UNDER 83.5 Yds Rec",
+      "probabilidad": 64.9,
+      "racha_l5": "🟢🔴🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "WR D.Smith Menos de 83.5 Yds Rec"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "HOU @ PHI",
+      "equipo": "HOU",
+      "jugador": "QB C.Stroud",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB C.Stroud UNDER 262.5 Yds Pase",
+      "probabilidad": 64.3,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "QB C.Stroud Menos de 262.5 Yds Pase"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "HOU @ PHI",
+      "equipo": "HOU",
+      "jugador": "RB W.Marks",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB W.Marks OVER 33.5 Yds Tierra",
+      "probabilidad": 58.7,
+      "racha_l5": "🟢🔴🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "RB W.Marks Más de 33.5 Yds Tierra"
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "NFL",
+      "texto": "**1. [PHI]** `QB T.McKee UNDER 168.5 Yds Pase` (`🛡️ SÓLIDO`) ➡️ **Prob: `84.6%`** (`@1.87` | Proy: `106.6` | 🔴🔴🔴🟢🟢)\n**2. [PHI]** `WR D.Smith UNDER 83.5 Yds Rec` (`🛡️ SÓLIDO`) ➡️ **Prob: `64.9%`** (`@1.87` | Proy: `70.2` | 🟢🔴🟢🟢🔴)\n**3. [HOU]** `QB C.Stroud UNDER 262.5 Yds Pase` (`🛡️ SÓLIDO`) ➡️ **Prob: `64.3%`** (`@1.87` | Proy: `242.9` | 🟢🔴🟢🟢🟢)\n**4. [HOU]** `RB W.Marks OVER 33.5 Yds Tierra` (`🛡️ SÓLIDO`) ➡️ **Prob: `58.7%`** (`@1.87` | Proy: `37.7` | 🟢🔴🟢🟢🔴)\n\n> 💰 **Cuota Real Combinada:** `12.23x` | **Prob. Conjunta Calibrada:** `20.7%` | **Stake:** `2.1%`"
+    }
+  ],
+  "guiones": [
+    {
+      "titulo": "🏈 #1 HOU @ PHI — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **HOU** toma el control del marcador (`61.0%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB W.Marks** (`DvP Tierra #29`) $\\rightarrow$ **PHI** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR M.Lemon** [🦓 Ref Over (Carl Cheffers)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana HOU (ML)` (`61.0%`)\n  • 🏃 **Suceso 2 (Reloj `HOU`):** `RB W.Marks OVER 33.5 Yds Tierra` (Proy: `37.7` | `58.7%`)\n  • 🎯 **Suceso 3 (Aire `HOU`):** `WR N.Collins OVER 4.5 Recepciones` (Proy: `5.5` | `64.6%`)\n  • 📡 **Suceso 4 (Persecución `PHI`):** `WR M.Lemon OVER 3.5 Recepciones` (Proy: `3.8` | `52.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`21.7%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [HOU @ PHI]** `Gana HOU + RB W.Marks OVER 33.5 Yds Tierra (HOU) + WR M.Lemon OVER 3.5 Recepciones (PHI)`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.7%` | **Stake Sugerido:** `0.8%`",
+      "deporte": "NFL"
+    }
+  ],
+  "picks_hoy": [
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-24",
+      "duelo": "HOU @ PHI",
+      "pick_principal": "Ganador: HOU",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "aff4675ec177",
+      "equipo_a": "HOU",
+      "equipo_b": "PHI",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (35.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`55.9%` | Cuota: `1.91`) *(Ap: `41.5`)*\n> **Proyección V11.0:** `34.6` pts (`HOU: 19.4` - `PHI: 15.2`)\n> 📈 **Hit Rate Over 35.5 (L5):** `50%` (`HOU:` 🔴🟢🔴🟢🔴 | `PHI:` 🔴🟢🟢🔴🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "HOU",
+        "prob": 61.0
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "PHI +6.0",
+        "prob": 56.0
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 35.5 pts",
+        "prob": 55.9
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ PHI",
+          "equipo": "PHI",
+          "jugador": "QB T.McKee",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB T.McKee UNDER 168.5 Yds Pase",
+          "probabilidad": 84.6,
+          "racha_l5": "🔴🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/5",
+          "badge_floor": "",
+          "pick_amigable": "QB T.McKee Menos de 168.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ PHI",
+          "equipo": "PHI",
+          "jugador": "WR D.Smith",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR D.Smith UNDER 83.5 Yds Rec",
+          "probabilidad": 64.9,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR D.Smith Menos de 83.5 Yds Rec",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ PHI",
+          "equipo": "HOU",
+          "jugador": "QB C.Stroud",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB C.Stroud UNDER 262.5 Yds Pase",
+          "probabilidad": 64.3,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "QB C.Stroud Menos de 262.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ PHI",
+          "equipo": "HOU",
+          "jugador": "RB W.Marks",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB W.Marks OVER 33.5 Yds Tierra",
+          "probabilidad": 58.7,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "RB W.Marks Más de 33.5 Yds Tierra",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 HOU @ PHI — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **HOU** toma el control del marcador (`61.0%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB W.Marks** (`DvP Tierra #29`) $\\rightarrow$ **PHI** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR M.Lemon** [🦓 Ref Over (Carl Cheffers)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana HOU (ML)` (`61.0%`)\n  • 🏃 **Suceso 2 (Reloj `HOU`):** `RB W.Marks OVER 33.5 Yds Tierra` (Proy: `37.7` | `58.7%`)\n  • 🎯 **Suceso 3 (Aire `HOU`):** `WR N.Collins OVER 4.5 Recepciones` (Proy: `5.5` | `64.6%`)\n  • 📡 **Suceso 4 (Persecución `PHI`):** `WR M.Lemon OVER 3.5 Recepciones` (Proy: `3.8` | `52.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`21.7%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [HOU @ PHI]** `Gana HOU + RB W.Marks OVER 33.5 Yds Tierra (HOU) + WR M.Lemon OVER 3.5 Recepciones (PHI)`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.7%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap PHI: +6.5 pts",
+        "linea_2": "Altas / Bajas: 41.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-16 10:00:10"
+      },
+      "fecha_corta": "24 Dic",
+      "hora_partido": "7:15 PM CST",
+      "fecha_hora": "24 Dic • 7:15 PM CST",
+      "commence_utc": "2026-12-25T01:15:00Z"
+    }
+  ],
   "aperturas": [
     {
       "id": "5ceb1006db9d",
@@ -412,8 +645,88 @@
       "linea_2": "Altas / Bajas: 41.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-16 10:00:10",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ PHI",
+          "equipo": "PHI",
+          "jugador": "QB T.McKee",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB T.McKee UNDER 168.5 Yds Pase",
+          "probabilidad": 84.6,
+          "racha_l5": "🔴🔴🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/5",
+          "badge_floor": "",
+          "pick_amigable": "QB T.McKee Menos de 168.5 Yds Pase",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ PHI",
+          "equipo": "PHI",
+          "jugador": "WR D.Smith",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR D.Smith UNDER 83.5 Yds Rec",
+          "probabilidad": 64.9,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "WR D.Smith Menos de 83.5 Yds Rec",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ PHI",
+          "equipo": "HOU",
+          "jugador": "QB C.Stroud",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB C.Stroud UNDER 262.5 Yds Pase",
+          "probabilidad": 64.3,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "QB C.Stroud Menos de 262.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "HOU @ PHI",
+          "equipo": "HOU",
+          "jugador": "RB W.Marks",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB W.Marks OVER 33.5 Yds Tierra",
+          "probabilidad": 58.7,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "RB W.Marks Más de 33.5 Yds Tierra",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 HOU @ PHI — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **HOU** toma el control del marcador (`61.0%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB W.Marks** (`DvP Tierra #29`) $\\rightarrow$ **PHI** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **WR M.Lemon** [🦓 Ref Over (Carl Cheffers)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana HOU (ML)` (`61.0%`)\n  • 🏃 **Suceso 2 (Reloj `HOU`):** `RB W.Marks OVER 33.5 Yds Tierra` (Proy: `37.7` | `58.7%`)\n  • 🎯 **Suceso 3 (Aire `HOU`):** `WR N.Collins OVER 4.5 Recepciones` (Proy: `5.5` | `64.6%`)\n  • 📡 **Suceso 4 (Persecución `PHI`):** `WR M.Lemon OVER 3.5 Recepciones` (Proy: `3.8` | `52.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`21.7%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [HOU @ PHI]** `Gana HOU + RB W.Marks OVER 33.5 Yds Tierra (HOU) + WR M.Lemon OVER 3.5 Recepciones (PHI)`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.7%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "24 Dic",
       "hora_partido": "7:15 PM CST",
