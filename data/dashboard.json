@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 01:12 CST",
+  "updated_at": "2026-12-27 04:42 CST",
   "fecha_operativa": "2026-12-27",
   "kpis": {
     "ganados": 771,
@@ -10,16 +10,16 @@
     "roi_global": -6.1,
     "picks_hoy": 0,
     "aperturas_activas": 29,
-    "props_true_floor_hoy": 0,
+    "props_true_floor_hoy": 1,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
-    "props_true_floor_soccer_hoy": 0,
+    "props_true_floor_soccer_hoy": 1,
     "props_nba_hit_rate": 56.4,
     "props_true_floor_hit_rate": 55.2,
     "props_nfl_hit_rate": 60.0,
     "props_nfl_true_floor_hit_rate": 78.6,
     "props_soccer_hit_rate": 46.4,
-    "props_soccer_true_floor_hit_rate": 70.7
+    "props_soccer_true_floor_hit_rate": 71.2
   },
   "props_calibracion_nba": {
     "auditados": 610,
@@ -90,28 +90,28 @@
     }
   },
   "props_calibracion_soccer": {
-    "auditados": 334,
-    "ganados": 155,
-    "perdidos": 179,
+    "auditados": 347,
+    "ganados": 161,
+    "perdidos": 186,
     "push": 22,
     "hit_rate_pct": 46.4,
-    "unidades": -102.47,
-    "roi_pct": -30.7,
+    "unidades": -106.07,
+    "roi_pct": -30.6,
     "true_floor": {
-      "auditados": 58,
-      "ganados": 41,
+      "auditados": 59,
+      "ganados": 42,
       "perdidos": 17,
-      "hit_rate_pct": 70.7,
-      "unidades": -7.41,
-      "roi_pct": -12.8
+      "hit_rate_pct": 71.2,
+      "unidades": -7.19,
+      "roi_pct": -12.2
     },
     "mercados": {
       "sot_05": {
         "label": "🎯 Tiros al Arco 0.5+",
-        "ganados": 131,
-        "total": 229,
-        "pct": 57.2,
-        "unidades": -55.01
+        "ganados": 135,
+        "total": 237,
+        "pct": 57.0,
+        "unidades": -57.48
       },
       "sot_15": {
         "label": "🎯 Tiros al Arco 1.5+",
@@ -122,24 +122,24 @@
       },
       "goal_or_assist": {
         "label": "🤝 Anota o Asiste",
-        "ganados": 9,
-        "total": 36,
-        "pct": 25.0,
-        "unidades": -18.15
+        "ganados": 11,
+        "total": 38,
+        "pct": 28.9,
+        "unidades": -16.28
       },
       "anytime_goal": {
         "label": "⚽ Anota Gol",
         "ganados": 15,
-        "total": 69,
-        "pct": 21.7,
-        "unidades": -29.31
+        "total": 72,
+        "pct": 20.8,
+        "unidades": -32.31
       }
     },
     "cubetas": {
       "70-74%": {
         "ganados": 28,
-        "total": 54,
-        "pct": 51.9
+        "total": 56,
+        "pct": 50.0
       },
       "75-79%": {
         "ganados": 23,
@@ -147,9 +147,9 @@
         "pct": 82.1
       },
       "80%+": {
-        "ganados": 25,
-        "total": 37,
-        "pct": 67.6
+        "ganados": 26,
+        "total": 38,
+        "pct": 68.4
       }
     }
   },
@@ -391,10 +391,242 @@
       "unidades": 44.57
     }
   ],
-  "diamantes": [],
-  "props": [],
-  "props_resumenes": [],
-  "guiones": [],
+  "diamantes": [
+    {
+      "deporte": "SOCCER",
+      "titulo": "🛡️ CYPHER AI SOCCER: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-27)",
+      "descripcion": "El **Filtro Maestro de Francotirador V11.1** bloqueó el Boleto Diamante de hoy: ningún partido combinó **cuota >= `1.55`, `+EV` real, piernas frescas y sin RLM en contra**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay Principal hoy. Revisa los **Player Props (Tiros al Arco / G+A / Gol)** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radar Informativo (Solo Referencia Estadística)",
+          "valor": "• **Mejor Ambos Anotan:** `Manchester United vs Nottingham Forest` ➡️ **SÍ** (`59.0%`)\n• **Mejor Línea de Goles:** `Crystal Palace vs Arsenal` ➡️ **Más de 1.5 Goles** (`76.4%`)"
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "deporte": "SOCCER",
+      "partido": "Manchester United vs Nottingham Forest",
+      "equipo": "Manchester United",
+      "jugador": "Erling Haaland",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+      "pick": "Erling Haaland OVER 0.5 Tiros al Arco",
+      "probabilidad": 82.3,
+      "racha_l5": "16G/1A/30SOT",
+      "es_true_floor": true,
+      "cuota_real": 1.22,
+      "badge_floor": "🔒 TRUE FLOOR",
+      "pick_amigable": "Erling Haaland Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.73
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Coventry vs Chelsea",
+      "equipo": "Coventry",
+      "jugador": "Coventry",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Coventry OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Coventry Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Coventry vs Chelsea",
+      "equipo": "Coventry",
+      "jugador": "Coventry",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Coventry OVER 3.5 Remates a Puerta",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Coventry Más de 3.5 Remates a Puerta"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Manchester United vs Nottingham Forest",
+      "equipo": "Nottingham Forest",
+      "jugador": "Nottingham Forest",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Nottingham Forest OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Nottingham Forest Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Crystal Palace vs Arsenal",
+      "equipo": "Crystal Palace",
+      "jugador": "Crystal Palace",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Crystal Palace OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Crystal Palace Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Crystal Palace vs Arsenal",
+      "equipo": "Arsenal",
+      "jugador": "Arsenal",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Arsenal OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Arsenal Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Crystal Palace vs Arsenal",
+      "equipo": "Arsenal",
+      "jugador": "Arsenal",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Arsenal OVER 2.5 Remates a Puerta",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Arsenal Más de 2.5 Remates a Puerta"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Crystal Palace vs Arsenal",
+      "equipo": "Crystal Palace",
+      "jugador": "Crystal Palace",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Crystal Palace OVER 4.5 Córners del Equipo",
+      "probabilidad": 85.3,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Crystal Palace Más de 4.5 Córners del Equipo"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Manchester United vs Nottingham Forest",
+      "equipo": "Nottingham Forest",
+      "jugador": "Nottingham Forest",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Nottingham Forest OVER 2.5 Remates a Puerta",
+      "probabilidad": 84.3,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Nottingham Forest Más de 2.5 Remates a Puerta"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Coventry vs Chelsea",
+      "equipo": "Chelsea",
+      "jugador": "João Pedro",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/284960.png",
+      "pick": "João Pedro OVER 0.5 Tiros al Arco",
+      "probabilidad": 66.9,
+      "racha_l5": "5G/3A/8SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.41,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "João Pedro Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.11
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Coventry vs Chelsea",
+      "equipo": "Chelsea",
+      "jugador": "Estêvão",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/376481.png",
+      "pick": "Estêvão OVER 0.5 Tiros al Arco",
+      "probabilidad": 66.5,
+      "racha_l5": "2G/0A/10SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.41,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Estêvão Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.09
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Manchester United vs Nottingham Forest",
+      "equipo": "Manchester United",
+      "jugador": "Erling Haaland",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+      "pick": "Erling Haaland Anota o Asiste",
+      "probabilidad": 57.1,
+      "racha_l5": "16G/1A/30SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.65,
+      "badge_floor": "🔥 G+A",
+      "pick_amigable": "Erling Haaland Anota o Asiste",
+      "proyeccion": 0.85
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "SOCCER",
+      "texto": "**1. [Manchester United vs Nottingham Forest]** `Erling Haaland OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `82.3%`** (`@1.22` | Proy: `1.73`)\n**2. [Coventry vs Chelsea]** `João Pedro OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `66.9%`** (`@1.41` | Proy: `1.11`)\n**3. [Coventry vs Chelsea]** `Estêvão OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `66.5%`** (`@1.41` | Proy: `1.09`)\n**4. [Manchester United vs Nottingham Forest]** `Erling Haaland Anota o Asiste` (`🎯 TOP PROP`) ➡️ **Prob: `57.1%`** (`@1.65` | Proy: `0.85`)\n\n> 💰 **Cuota Combinada:** `4.00x` | **Prob. Conjunta:** `20.9%` | **Stake:** `1.0%`"
+    }
+  ],
+  "guiones": [
+    {
+      "titulo": "⚽ #1 Coventry vs Chelsea — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Chelsea** monopoliza la posesión y el ritmo (`1.30 xG`) $\\rightarrow$ Genera volumen directo para **João Pedro** $\\rightarrow$ Rompe el cerrojo mientras **Coventry** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Chelsea o Empate)` (`69.6%`)\n  • 🎯 **Suceso 2 (Punta `Chelsea`):** `João Pedro OVER 0.5 Tiros al Arco` (`66.9%`)\n  • ⚽ **Suceso 3 (Pegada `Chelsea`):** `João Pedro Anota o Asiste` (`58.7%`)\n  • 🟨 **Suceso 4 (Desgaste `Coventry`):** `Coventry OVER 1.5 Tarjetas del Equipo` (`87.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`31.4%`** | Cuota Est: `5.10x` | Stake: `1.8%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #2 Manchester United vs Nottingham Forest — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Manchester United** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Erling Haaland** $\\rightarrow$ Rompe el cerrojo mientras **Nottingham Forest** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Manchester United o Empate)` (`71.7%`)\n  • 🎯 **Suceso 2 (Punta `Manchester United`):** `Erling Haaland OVER 0.5 Tiros al Arco` (`82.3%`)\n  • ⚽ **Suceso 3 (Pegada `Manchester United`):** `Erling Haaland Anota o Asiste` (`57.1%`)\n  • 🟨 **Suceso 4 (Desgaste `Nottingham Forest`):** `Nottingham Forest OVER 2.5 Tarjetas del Equipo` (`68.9%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`38.8%`** | Cuota Est: `5.10x` | Stake: `2.9%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #3 Crystal Palace vs Arsenal — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Arsenal** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Arsenal** $\\rightarrow$ Rompe el cerrojo mientras **Crystal Palace** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Arsenal o Empate)` (`74.4%`)\n  • 🎯 **Suceso 2 (Punta `Arsenal`):** `Arsenal OVER 2.5 Remates a Puerta` (`87.0%`)\n  • ⚽ **Suceso 3 (Pegada `Arsenal`):** `Arsenal OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Crystal Palace`):** `Crystal Palace OVER 2.5 Tarjetas del Equipo` (`69.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`55.0%`** | Cuota Est: `5.10x` | Stake: `5.0%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+      "valor": "**1. [Crystal Palace vs Arsenal]** `X2 (Arsenal o Empate) + Arsenal OVER 2.5 Remates a Puerta + Arsenal OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Manchester United vs Nottingham Forest]** `1X (Manchester United o Empate) + Erling Haaland OVER 0.5 Tiros al Arco + Erling Haaland Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.8%` | **Stake Sugerido:** `2.9%`\n**3. [Coventry vs Chelsea]** `X2 (Chelsea o Empate) + João Pedro OVER 0.5 Tiros al Arco + João Pedro Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `31.4%` | **Stake Sugerido:** `1.8%`",
+      "deporte": "SOCCER"
+    }
+  ],
   "picks_hoy": [],
   "aperturas": [
     {
@@ -1010,8 +1242,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.64 / 2.46",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-27 01:00:18",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Coventry vs Chelsea",
+          "equipo": "Coventry",
+          "jugador": "Coventry",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Coventry OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Coventry Más de 0.5 Goles (Anota Gol)",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Coventry vs Chelsea",
+          "equipo": "Coventry",
+          "jugador": "Coventry",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Coventry OVER 3.5 Remates a Puerta",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Coventry Más de 3.5 Remates a Puerta",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Coventry vs Chelsea",
+          "equipo": "Chelsea",
+          "jugador": "João Pedro",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/284960.png",
+          "pick": "João Pedro OVER 0.5 Tiros al Arco",
+          "probabilidad": 66.9,
+          "racha_l5": "5G/3A/8SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.41,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "João Pedro Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.11,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Coventry vs Chelsea",
+          "equipo": "Chelsea",
+          "jugador": "Estêvão",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/376481.png",
+          "pick": "Estêvão OVER 0.5 Tiros al Arco",
+          "probabilidad": 66.5,
+          "racha_l5": "2G/0A/10SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.41,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Estêvão Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.09,
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #1 Coventry vs Chelsea — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Chelsea** monopoliza la posesión y el ritmo (`1.30 xG`) $\\rightarrow$ Genera volumen directo para **João Pedro** $\\rightarrow$ Rompe el cerrojo mientras **Coventry** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Chelsea o Empate)` (`69.6%`)\n  • 🎯 **Suceso 2 (Punta `Chelsea`):** `João Pedro OVER 0.5 Tiros al Arco` (`66.9%`)\n  • ⚽ **Suceso 3 (Pegada `Chelsea`):** `João Pedro Anota o Asiste` (`58.7%`)\n  • 🟨 **Suceso 4 (Desgaste `Coventry`):** `Coventry OVER 1.5 Tarjetas del Equipo` (`87.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`31.4%`** | Cuota Est: `5.10x` | Stake: `1.8%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Crystal Palace vs Arsenal]** `X2 (Arsenal o Empate) + Arsenal OVER 2.5 Remates a Puerta + Arsenal OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Manchester United vs Nottingham Forest]** `1X (Manchester United o Empate) + Erling Haaland OVER 0.5 Tiros al Arco + Erling Haaland Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.8%` | **Stake Sugerido:** `2.9%`\n**3. [Coventry vs Chelsea]** `X2 (Chelsea o Empate) + João Pedro OVER 0.5 Tiros al Arco + João Pedro Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `31.4%` | **Stake Sugerido:** `1.8%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "27 Dic",
       "hora_partido": "8:00 AM CST",
@@ -1033,8 +1345,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.66 / 2.42",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-27 01:00:24",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Manchester United vs Nottingham Forest",
+          "equipo": "Manchester United",
+          "jugador": "Erling Haaland",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+          "pick": "Erling Haaland OVER 0.5 Tiros al Arco",
+          "probabilidad": 82.3,
+          "racha_l5": "16G/1A/30SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Erling Haaland Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.73,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Manchester United vs Nottingham Forest",
+          "equipo": "Nottingham Forest",
+          "jugador": "Nottingham Forest",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Nottingham Forest OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Nottingham Forest Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Manchester United vs Nottingham Forest",
+          "equipo": "Nottingham Forest",
+          "jugador": "Nottingham Forest",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Nottingham Forest OVER 2.5 Remates a Puerta",
+          "probabilidad": 84.3,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Nottingham Forest Más de 2.5 Remates a Puerta",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Manchester United vs Nottingham Forest",
+          "equipo": "Manchester United",
+          "jugador": "Erling Haaland",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+          "pick": "Erling Haaland Anota o Asiste",
+          "probabilidad": 57.1,
+          "racha_l5": "16G/1A/30SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.65,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Erling Haaland Anota o Asiste",
+          "proyeccion": 0.85,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #2 Manchester United vs Nottingham Forest — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Manchester United** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Erling Haaland** $\\rightarrow$ Rompe el cerrojo mientras **Nottingham Forest** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Manchester United o Empate)` (`71.7%`)\n  • 🎯 **Suceso 2 (Punta `Manchester United`):** `Erling Haaland OVER 0.5 Tiros al Arco` (`82.3%`)\n  • ⚽ **Suceso 3 (Pegada `Manchester United`):** `Erling Haaland Anota o Asiste` (`57.1%`)\n  • 🟨 **Suceso 4 (Desgaste `Nottingham Forest`):** `Nottingham Forest OVER 2.5 Tarjetas del Equipo` (`68.9%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`38.8%`** | Cuota Est: `5.10x` | Stake: `2.9%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Crystal Palace vs Arsenal]** `X2 (Arsenal o Empate) + Arsenal OVER 2.5 Remates a Puerta + Arsenal OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Manchester United vs Nottingham Forest]** `1X (Manchester United o Empate) + Erling Haaland OVER 0.5 Tiros al Arco + Erling Haaland Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.8%` | **Stake Sugerido:** `2.9%`\n**3. [Coventry vs Chelsea]** `X2 (Chelsea o Empate) + João Pedro OVER 0.5 Tiros al Arco + João Pedro Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `31.4%` | **Stake Sugerido:** `1.8%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "27 Dic",
       "hora_partido": "10:30 AM CST",
@@ -1056,8 +1448,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.64 / 2.46",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-27 01:00:30",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Crystal Palace vs Arsenal",
+          "equipo": "Crystal Palace",
+          "jugador": "Crystal Palace",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Crystal Palace OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Crystal Palace Más de 0.5 Goles (Anota Gol)",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Crystal Palace vs Arsenal",
+          "equipo": "Arsenal",
+          "jugador": "Arsenal",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Arsenal OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Arsenal Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Crystal Palace vs Arsenal",
+          "equipo": "Arsenal",
+          "jugador": "Arsenal",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Arsenal OVER 2.5 Remates a Puerta",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Arsenal Más de 2.5 Remates a Puerta",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Crystal Palace vs Arsenal",
+          "equipo": "Crystal Palace",
+          "jugador": "Crystal Palace",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Crystal Palace OVER 4.5 Córners del Equipo",
+          "probabilidad": 85.3,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Crystal Palace Más de 4.5 Córners del Equipo",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #3 Crystal Palace vs Arsenal — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Arsenal** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Arsenal** $\\rightarrow$ Rompe el cerrojo mientras **Crystal Palace** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Arsenal o Empate)` (`74.4%`)\n  • 🎯 **Suceso 2 (Punta `Arsenal`):** `Arsenal OVER 2.5 Remates a Puerta` (`87.0%`)\n  • ⚽ **Suceso 3 (Pegada `Arsenal`):** `Arsenal OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Crystal Palace`):** `Crystal Palace OVER 2.5 Tarjetas del Equipo` (`69.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`55.0%`** | Cuota Est: `5.10x` | Stake: `5.0%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Crystal Palace vs Arsenal]** `X2 (Arsenal o Empate) + Arsenal OVER 2.5 Remates a Puerta + Arsenal OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`\n**2. [Manchester United vs Nottingham Forest]** `1X (Manchester United o Empate) + Erling Haaland OVER 0.5 Tiros al Arco + Erling Haaland Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.8%` | **Stake Sugerido:** `2.9%`\n**3. [Coventry vs Chelsea]** `X2 (Chelsea o Empate) + João Pedro OVER 0.5 Tiros al Arco + João Pedro Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `31.4%` | **Stake Sugerido:** `1.8%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "27 Dic",
       "hora_partido": "1:00 PM CST",
