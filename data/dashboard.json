@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27 11:12 CST",
+  "updated_at": "2026-12-27 15:42 CST",
   "fecha_operativa": "2026-12-27",
   "kpis": {
-    "ganados": 767,
-    "perdidos": 553,
-    "total_auditados": 1320,
+    "ganados": 765,
+    "perdidos": 552,
+    "total_auditados": 1317,
     "win_rate": 58.1,
-    "unidades_netas": -79.73,
-    "roi_global": -6.0,
-    "picks_hoy": 35,
+    "unidades_netas": -80.55,
+    "roi_global": -6.1,
+    "picks_hoy": 38,
     "aperturas_activas": 48,
     "props_true_floor_hoy": 4,
     "props_true_floor_nba_hoy": 0,
@@ -213,12 +213,12 @@
       "roi": 7.0
     },
     "NCAAB": {
-      "ganados": 154,
-      "perdidos": 137,
-      "total": 291,
-      "win_rate": 52.9,
-      "unidades": -7.09,
-      "roi": -2.4
+      "ganados": 152,
+      "perdidos": 136,
+      "total": 288,
+      "win_rate": 52.8,
+      "unidades": -7.91,
+      "roi": -2.7
     },
     "NFL": {
       "ganados": 90,
@@ -324,71 +324,71 @@
     },
     {
       "fecha": "2026-12-09",
-      "unidades": 3.87
+      "unidades": 3.05
     },
     {
       "fecha": "2026-12-10",
-      "unidades": 5.11
+      "unidades": 4.29
     },
     {
       "fecha": "2026-12-11",
-      "unidades": -1.19
+      "unidades": -2.01
     },
     {
       "fecha": "2026-12-12",
-      "unidades": -6.55
+      "unidades": -7.37
     },
     {
       "fecha": "2026-12-13",
-      "unidades": -5.85
+      "unidades": -6.67
     },
     {
       "fecha": "2026-12-14",
-      "unidades": 0.13
+      "unidades": -0.69
     },
     {
       "fecha": "2026-12-15",
-      "unidades": 2.55
+      "unidades": 1.73
     },
     {
       "fecha": "2026-12-16",
-      "unidades": 7.34
+      "unidades": 6.52
     },
     {
       "fecha": "2026-12-17",
-      "unidades": 1.88
+      "unidades": 1.06
     },
     {
       "fecha": "2026-12-18",
-      "unidades": 9.75
+      "unidades": 8.93
     },
     {
       "fecha": "2026-12-19",
-      "unidades": 20.2
+      "unidades": 19.38
     },
     {
       "fecha": "2026-12-20",
-      "unidades": 25.0
+      "unidades": 24.18
     },
     {
       "fecha": "2026-12-21",
-      "unidades": 31.1
+      "unidades": 30.28
     },
     {
       "fecha": "2026-12-22",
-      "unidades": 41.97
+      "unidades": 41.15
     },
     {
       "fecha": "2026-12-23",
-      "unidades": 41.32
+      "unidades": 40.5
     },
     {
       "fecha": "2026-12-25",
-      "unidades": 42.05
+      "unidades": 41.23
     },
     {
       "fecha": "2026-12-26",
-      "unidades": 43.6
+      "unidades": 42.78
     }
   ],
   "diamantes": [
@@ -403,6 +403,13 @@
           "valor": "• **Hándicap con mayor cobertura:** `Brooklyn Nets @ New York Knicks` ➡️ **Brooklyn Nets +11.5** (`69.0%`)\n• **Total con mayor proyección:** `Indiana Pacers @ Denver Nuggets` ➡️ **MENOS DE (Under) 232.5** (`67.3%`)"
         }
       ]
+    },
+    {
+      "deporte": "NCAAB",
+      "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NCAAB — CAPITAL PROTEGIDO",
+      "descripcion": "Ningún duelo superó el filtro estricto de +3.8% Edge limpio hoy.",
+      "es_no_bet": true,
+      "campos": []
     },
     {
       "deporte": "NFL",
@@ -4793,6 +4800,129 @@
       "hora_partido": "12:00 PM CST",
       "fecha_hora": "27 Dic • 12:00 PM CST",
       "commence_utc": "2026-12-27T18:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-27",
+      "duelo": "McDaniel Green Terror @ George Mason Patriots",
+      "pick_principal": "Moneyline (Ganador): George Mason Patriots ML",
+      "cuota": 1.48,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "5a22580f57b6",
+      "equipo_a": "McDaniel Green Terror",
+      "equipo_b": "George Mason Patriots",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
+      "contexto": [
+        {
+          "titulo": "🥉 Opción #3 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 143.6 pts` ➡️ **Prob:** `50.7%` | **Cuota:** `1.91` (`-1.6% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `McDaniel Green Terror 69.2` - `74.4 George Mason Patriots`\n• **Línea Mercado:** `George Mason Patriots -5.2` | **Total:** `143.6`\n• **Promedios Temporada:** `McDaniel Green Terror 72.5 PF / 72.5 PA` vs `George Mason Patriots 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Moneyline (Ganador)",
+        "texto": "George Mason Patriots ML",
+        "prob": 64.3
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "27 Dic",
+      "hora_partido": "3:00 PM CST",
+      "fecha_hora": "27 Dic • 3:00 PM CST",
+      "commence_utc": "2026-12-27T21:00:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-27",
+      "duelo": "Our Lady of the Lake Saints @ Sam Houston Bearkats",
+      "pick_principal": "Moneyline (Ganador): Sam Houston Bearkats ML",
+      "cuota": 1.48,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "cc580faefbca",
+      "equipo_a": "Our Lady of the Lake Saints",
+      "equipo_b": "Sam Houston Bearkats",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/3158.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Menos de 143.6 pts` ➡️ **Prob:** `50.5%` | **Cuota:** `1.91` (`-1.8% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Our Lady of the Lake Saints 69.2` - `74.4 Sam Houston Bearkats`\n• **Línea Mercado:** `Sam Houston Bearkats -5.2` | **Total:** `143.6`\n• **Promedios Temporada:** `Our Lady of the Lake Saints 72.5 PF / 72.5 PA` vs `Sam Houston Bearkats 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Moneyline (Ganador)",
+        "texto": "Sam Houston Bearkats ML",
+        "prob": 64.3
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "27 Dic",
+      "hora_partido": "2:30 PM CST",
+      "fecha_hora": "27 Dic • 2:30 PM CST",
+      "commence_utc": "2026-12-27T20:30:00Z"
+    },
+    {
+      "deporte": "NCAAB",
+      "liga": "NCAA D1",
+      "fecha": "2026-12-27",
+      "duelo": "Missouri Baptist Spartans @ Saint Louis Billikens",
+      "pick_principal": "Moneyline (Ganador): Saint Louis Billikens ML",
+      "cuota": 1.47,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "fe21274ec9f7",
+      "equipo_a": "Missouri Baptist Spartans",
+      "equipo_b": "Saint Louis Billikens",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/ncaa/500/2880.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png",
+      "contexto": [
+        {
+          "titulo": "🥈 Pick #2 • Totales (Altas/Bajas)",
+          "valor": "`Más de 143.6 pts` ➡️ **Prob:** `50.4%` | **Cuota:** `1.91` (`-2.0% Edge`)"
+        },
+        {
+          "titulo": "📋 Factores Clave y Simulación Monte Carlo",
+          "valor": "• **Proyección Tempo-Free:** `Missouri Baptist Spartans 69.2` - `74.4 Saint Louis Billikens`\n• **Línea Mercado:** `Saint Louis Billikens -5.2` | **Total:** `143.6`\n• **Promedios Temporada:** `Missouri Baptist Spartans 72.5 PF / 72.5 PA` vs `Saint Louis Billikens 73.5 PF / 71.5 PA`"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Moneyline (Ganador)",
+        "texto": "Saint Louis Billikens ML",
+        "prob": 64.8
+      },
+      "pick_2": null,
+      "pick_3": null,
+      "rankeado_real": false,
+      "props_partido": [],
+      "guiones_partido": [],
+      "apertura_ref": null,
+      "fecha_corta": "27 Dic",
+      "hora_partido": "2:00 PM CST",
+      "fecha_hora": "27 Dic • 2:00 PM CST",
+      "commence_utc": "2026-12-27T20:00:00Z"
     },
     {
       "deporte": "UFC",
