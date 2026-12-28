@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 01:12 CST",
+  "updated_at": "2026-12-28 04:42 CST",
   "fecha_operativa": "2026-12-28",
   "kpis": {
     "ganados": 769,
@@ -9,7 +9,7 @@
     "unidades_netas": -78.14,
     "roi_global": -5.9,
     "picks_hoy": 0,
-    "aperturas_activas": 17,
+    "aperturas_activas": 18,
     "props_true_floor_hoy": 0,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
@@ -18,7 +18,7 @@
     "props_true_floor_hit_rate": 55.2,
     "props_nfl_hit_rate": 58.0,
     "props_nfl_true_floor_hit_rate": 73.3,
-    "props_soccer_hit_rate": 46.4,
+    "props_soccer_hit_rate": 46.6,
     "props_soccer_true_floor_hit_rate": 71.2
   },
   "props_calibracion_nba": {
@@ -90,13 +90,13 @@
     }
   },
   "props_calibracion_soccer": {
-    "auditados": 347,
-    "ganados": 161,
+    "auditados": 348,
+    "ganados": 162,
     "perdidos": 186,
-    "push": 22,
-    "hit_rate_pct": 46.4,
-    "unidades": -106.07,
-    "roi_pct": -30.6,
+    "push": 23,
+    "hit_rate_pct": 46.6,
+    "unidades": -105.66,
+    "roi_pct": -30.4,
     "true_floor": {
       "auditados": 59,
       "ganados": 42,
@@ -108,10 +108,10 @@
     "mercados": {
       "sot_05": {
         "label": "🎯 Tiros al Arco 0.5+",
-        "ganados": 135,
-        "total": 237,
-        "pct": 57.0,
-        "unidades": -57.48
+        "ganados": 136,
+        "total": 238,
+        "pct": 57.1,
+        "unidades": -57.07
       },
       "sot_15": {
         "label": "🎯 Tiros al Arco 1.5+",
@@ -391,10 +391,104 @@
       "unidades": 45.19
     }
   ],
-  "diamantes": [],
-  "props": [],
-  "props_resumenes": [],
-  "guiones": [],
+  "diamantes": [
+    {
+      "deporte": "SOCCER",
+      "titulo": "🛡️ CYPHER AI SOCCER: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-28)",
+      "descripcion": "El **Filtro Maestro de Francotirador V11.1** bloqueó el Boleto Diamante de hoy: ningún partido combinó **cuota >= `1.55`, `+EV` real, piernas frescas y sin RLM en contra**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay Principal hoy. Revisa los **Player Props (Tiros al Arco / G+A / Gol)** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radar Informativo (Solo Referencia Estadística)",
+          "valor": "• **Mejor Ambos Anotan:** `Iraq U20 vs Iran U20` ➡️ **SÍ** (`54.8%`)\n• **Mejor Línea de Goles:** `Iraq U20 vs Iran U20` ➡️ **Más de 1.5 Goles** (`71.8%`)"
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "deporte": "SOCCER",
+      "partido": "Iraq U20 vs Iran U20",
+      "equipo": "Iraq U20",
+      "jugador": "Iraq U20",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Iraq U20 OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Iraq U20 Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Iraq U20 vs Iran U20",
+      "equipo": "Iraq U20",
+      "jugador": "Iraq U20",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Iraq U20 OVER 4.5 Córners del Equipo",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Iraq U20 Más de 4.5 Córners del Equipo"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Iraq U20 vs Iran U20",
+      "equipo": "Iran U20",
+      "jugador": "Iran U20",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Iran U20 OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Iran U20 Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Iraq U20 vs Iran U20",
+      "equipo": "Iran U20",
+      "jugador": "Iran U20",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Iran U20 OVER 2.5 Remates a Puerta",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Iran U20 Más de 2.5 Remates a Puerta"
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "SOCCER",
+      "texto": "**1. [Iraq U20 vs Iran U20]** `Iraq U20 OVER 0.5 Goles (Anota Gol)` (`🎯 TOP PROP`) ➡️ **Prob: `87.0%`** (`@1.83` | Proy: `1.41`)\n**2. [Iraq U20 vs Iran U20]** `Iraq U20 OVER 4.5 Córners del Equipo` (`🎯 TOP PROP`) ➡️ **Prob: `87.0%`** (`@1.83` | Proy: `5.77`)\n**3. [Iraq U20 vs Iran U20]** `Iran U20 OVER 0.5 Goles (Anota Gol)` (`🎯 TOP PROP`) ➡️ **Prob: `87.0%`** (`@1.83` | Proy: `1.11`)\n**4. [Iraq U20 vs Iran U20]** `Iran U20 OVER 2.5 Remates a Puerta` (`🎯 TOP PROP`) ➡️ **Prob: `87.0%`** (`@1.83` | Proy: `3.49`)\n\n> 💰 **Cuota Combinada:** `11.22x` | **Prob. Conjunta:** `57.3%` | **Stake:** `5.0%`"
+    }
+  ],
+  "guiones": [
+    {
+      "titulo": "⚽ #1 Iraq U20 vs Iran U20 — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Iraq U20** monopoliza la posesión y el ritmo (`1.41 xG`) $\\rightarrow$ Genera volumen directo para **Iraq U20** $\\rightarrow$ Rompe el cerrojo mientras **Iran U20** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Iraq U20 o Empate)` (`71.5%`)\n  • 🎯 **Suceso 2 (Punta `Iraq U20`):** `Iraq U20 OVER 4.5 Córners del Equipo` (`87.0%`)\n  • ⚽ **Suceso 3 (Pegada `Iraq U20`):** `Iraq U20 OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Iran U20`):** `Iran U20 OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`55.0%`** | Cuota Est: `5.10x` | Stake: `5.0%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+      "valor": "**1. [Iraq U20 vs Iran U20]** `1X (Iraq U20 o Empate) + Iraq U20 OVER 4.5 Córners del Equipo + Iraq U20 OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`",
+      "deporte": "SOCCER"
+    }
+  ],
   "picks_hoy": [],
   "aperturas": [
     {
@@ -787,6 +881,109 @@
       "hora_partido": "7:15 PM CST",
       "fecha_hora": "04 Ene • 7:15 PM CST",
       "commence_utc": "2027-01-05T01:15:00Z"
+    },
+    {
+      "id": "21cc9a4dee47",
+      "deporte": "SOCCER",
+      "liga": "Friendlies",
+      "fecha": "2026-12-28",
+      "duelo": "Iraq U20 vs Iran U20",
+      "equipo_a": "Iraq U20",
+      "equipo_b": "Iran U20",
+      "separador": "vs",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/countries/500/irq.png",
+      "logo_b": "",
+      "linea_1": "Ganador (Local / Empate / Visita): 1.00 / 1.00 / 1.00",
+      "linea_2": "Altas / Bajas 2.5 goles: 1.00 / 1.00",
+      "casino": "Pinnacle / Consenso",
+      "captura": "2026-12-28 04:30:53",
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Iraq U20 vs Iran U20",
+          "equipo": "Iraq U20",
+          "jugador": "Iraq U20",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Iraq U20 OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Iraq U20 Más de 0.5 Goles (Anota Gol)",
+          "lado": "ALL"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Iraq U20 vs Iran U20",
+          "equipo": "Iraq U20",
+          "jugador": "Iraq U20",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Iraq U20 OVER 4.5 Córners del Equipo",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Iraq U20 Más de 4.5 Córners del Equipo",
+          "lado": "ALL"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Iraq U20 vs Iran U20",
+          "equipo": "Iran U20",
+          "jugador": "Iran U20",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Iran U20 OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Iran U20 Más de 0.5 Goles (Anota Gol)",
+          "lado": "ALL"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Iraq U20 vs Iran U20",
+          "equipo": "Iran U20",
+          "jugador": "Iran U20",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Iran U20 OVER 2.5 Remates a Puerta",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Iran U20 Más de 2.5 Remates a Puerta",
+          "lado": "ALL"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #1 Iraq U20 vs Iran U20 — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Iraq U20** monopoliza la posesión y el ritmo (`1.41 xG`) $\\rightarrow$ Genera volumen directo para **Iraq U20** $\\rightarrow$ Rompe el cerrojo mientras **Iran U20** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Iraq U20 o Empate)` (`71.5%`)\n  • 🎯 **Suceso 2 (Punta `Iraq U20`):** `Iraq U20 OVER 4.5 Córners del Equipo` (`87.0%`)\n  • ⚽ **Suceso 3 (Pegada `Iraq U20`):** `Iraq U20 OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Iran U20`):** `Iran U20 OVER 2.5 Tarjetas del Equipo` (`69.4%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`55.0%`** | Cuota Est: `5.10x` | Stake: `5.0%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Iraq U20 vs Iran U20]** `1X (Iraq U20 o Empate) + Iraq U20 OVER 4.5 Córners del Equipo + Iraq U20 OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `55.0%` | **Stake Sugerido:** `5.0%`",
+          "deporte": "SOCCER"
+        }
+      ],
+      "apertura_ref": null,
+      "fecha_corta": "28 Dic",
+      "hora_partido": "",
+      "fecha_hora": "28 Dic",
+      "commence_utc": ""
     }
   ],
   "historial": [
