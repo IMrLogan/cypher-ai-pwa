@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 17:12 CST",
+  "updated_at": "2026-12-28 18:12 CST",
   "fecha_operativa": "2026-12-28",
   "kpis": {
     "ganados": 778,
@@ -8,16 +8,16 @@
     "win_rate": 58.7,
     "unidades_netas": -66.92,
     "roi_global": -5.0,
-    "picks_hoy": 21,
+    "picks_hoy": 22,
     "aperturas_activas": 40,
-    "props_true_floor_hoy": 0,
+    "props_true_floor_hoy": 1,
     "props_true_floor_nba_hoy": 0,
-    "props_true_floor_nfl_hoy": 0,
+    "props_true_floor_nfl_hoy": 1,
     "props_true_floor_soccer_hoy": 0,
     "props_nba_hit_rate": 56.3,
     "props_true_floor_hit_rate": 55.2,
-    "props_nfl_hit_rate": 58.0,
-    "props_nfl_true_floor_hit_rate": 73.3,
+    "props_nfl_hit_rate": 57.9,
+    "props_nfl_true_floor_hit_rate": 72.2,
     "props_soccer_hit_rate": 46.6,
     "props_soccer_true_floor_hit_rate": 71.2
   },
@@ -56,36 +56,36 @@
     }
   },
   "props_calibracion_nfl": {
-    "auditados": 238,
-    "ganados": 138,
-    "perdidos": 100,
+    "auditados": 271,
+    "ganados": 157,
+    "perdidos": 114,
     "push": 0,
-    "hit_rate_pct": 58.0,
-    "unidades": 21.1,
-    "roi_pct": 8.9,
+    "hit_rate_pct": 57.9,
+    "unidades": 23.63,
+    "roi_pct": 8.7,
     "true_floor": {
-      "auditados": 15,
-      "ganados": 11,
-      "perdidos": 4,
-      "hit_rate_pct": 73.3,
-      "unidades": 5.57,
-      "roi_pct": 37.1
+      "auditados": 18,
+      "ganados": 13,
+      "perdidos": 5,
+      "hit_rate_pct": 72.2,
+      "unidades": 6.31,
+      "roi_pct": 35.1
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 22,
-        "total": 37,
-        "pct": 59.5
+        "ganados": 26,
+        "total": 41,
+        "pct": 63.4
       },
       "75-79%": {
-        "ganados": 12,
-        "total": 20,
-        "pct": 60.0
+        "ganados": 13,
+        "total": 24,
+        "pct": 54.2
       },
       "80%+": {
-        "ganados": 17,
-        "total": 25,
-        "pct": 68.0
+        "ganados": 20,
+        "total": 29,
+        "pct": 69.0
       }
     }
   },
@@ -429,6 +429,26 @@
       ]
     },
     {
+      "deporte": "NFL",
+      "titulo": "💎 NFL CYPHER AI: FILTRO MAESTRO 'PICKS DIAMANTE' (2026-12-28)",
+      "descripcion": "Selección institucional de **Francotirador V11.0 (Cero Relleno)**. Solo aparecen partidos que superaron **EPA Filtrado 60/40 SOS, Clima en Vivo, Árbitro, Regresos, Candado GTD y Escudo RLM Semanal**.",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 BALA DE PLATA ÚNICA: APUESTA DIRECTA BLINDADA (1 SELECCIÓN)",
+          "valor": "**1. NYG @ DET** — `💎💎 DIAMANTE ÉLITE (Grado A)`\n> 🎯 **Pick Diamante:** `Gana DET (ML)` (`61.8%` Prob Calibrada | Cuota: `1.91`)\n> 🛡️ **Auditoría 3 Compuertas:** Correlated MC `61.8%` | Trincheras Estables\n> ⭐ **Prop Ancla del Juego:** `NYG: QB J.McCarthy OVER 184.5 Yds Pase (Proy: 261.4 | Prob: 88.5%)`"
+        },
+        {
+          "titulo": "💰 Matemática del Boleto Diamante",
+          "valor": "> **Cuota Total:** `1.91x`\n> **Probabilidad Conjunta Real:** `61.8%`\n> **Stake Institucional Sugerido:** `3.6%` del Bankroll *(Se recomienda jugar también cada Bala de Plata en derecho)*"
+        },
+        {
+          "titulo": "📌 Radares Especiales de la Jornada (Líderes por Mercado)",
+          "valor": "• **Hándicap Más Sólido:** `NYG @ DET` ➡️ **NYG +7.0** (`55.5%`)\n• **Total Más Sólido (O/U):** `NYG @ DET` ➡️ **MENOS DE (Under) 50.5** (`54.5%`)"
+        }
+      ]
+    },
+    {
       "deporte": "NHL",
       "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NHL — 2026-12-28",
       "descripcion": "Selección de máxima ventaja matemática en mercados **Draftea** (2 jugada(s) élite).",
@@ -458,6 +478,38 @@
     }
   ],
   "props": [
+    {
+      "deporte": "NFL",
+      "partido": "NYG @ DET",
+      "equipo": "NYG",
+      "jugador": "WR M.Nabers",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "WR M.Nabers OVER 4.5 Recepciones",
+      "probabilidad": 75.9,
+      "racha_l5": "🟢🔴🔴🟢🟢",
+      "es_true_floor": true,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🔒 TRUE FLOOR 6/8",
+      "pick_amigable": "WR M.Nabers Más de 4.5 Recepciones"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "NYG @ DET",
+      "equipo": "NYG",
+      "jugador": "QB J.McCarthy",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB J.McCarthy OVER 184.5 Yds Pase",
+      "probabilidad": 88.5,
+      "racha_l5": "🔴🟢🟢🔴🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/8",
+      "badge_floor": "",
+      "pick_amigable": "QB J.McCarthy Más de 184.5 Yds Pase"
+    },
     {
       "deporte": "SOCCER",
       "partido": "Iraq U20 vs Iran U20",
@@ -553,6 +605,22 @@
       "ratio_l10": "6/9",
       "badge_floor": "",
       "pick_amigable": "Devin Booker Más de 29.5 Puntos"
+    },
+    {
+      "deporte": "NFL",
+      "partido": "NYG @ DET",
+      "equipo": "DET",
+      "jugador": "RB J.Gibbs",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "RB J.Gibbs OVER 103.5 Yds Tierra",
+      "probabilidad": 80.8,
+      "racha_l5": "🟢🔴🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "RB J.Gibbs Más de 103.5 Yds Tierra"
     },
     {
       "deporte": "NBA",
@@ -715,6 +783,22 @@
       "pick_amigable": "RJ Barrett Más de 16.5 Puntos"
     },
     {
+      "deporte": "NFL",
+      "partido": "NYG @ DET",
+      "equipo": "DET",
+      "jugador": "QB J.Goff",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "QB J.Goff OVER 234.5 Yds Pase",
+      "probabilidad": 61.4,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "QB J.Goff Más de 234.5 Yds Pase"
+    },
+    {
       "deporte": "NBA",
       "partido": "Golden State Warriors @ Phoenix Suns",
       "equipo": "Golden State Warriors",
@@ -785,6 +869,10 @@
       "texto": "**1. [Boston Celtics]** `Jayson Tatum OVER 41.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `81.9%`** (`@1.87` | Proy: `46.4` | 🟢🟢🟢🔴🟢)\n**2. [Phoenix Suns]** `Devin Booker OVER 29.5 Puntos` (`🛡️ SÓLIDO`) ➡️ **Prob: `81.6%`** (`@1.87` | Proy: `34.5` | 🟢🟢🟢🔴🟢)\n**3. [Golden State Warriors]** `Brandin Podziemski OVER 25.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `76.6%`** (`@1.87` | Proy: `30.4` | 🔴🟢🟢🔴🔴)\n**4. [Phoenix Suns]** `Miles Bridges OVER 22.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `73.1%`** (`@1.87` | Proy: `26.2` | 🟢🟢🟢🔴🟢)\n\n> 💰 **Cuota Real Combinada:** `12.23x` | **Prob. Conjunta Calibrada:** `37.4%` | **Stake:** `4.8%`"
     },
     {
+      "deporte": "NFL",
+      "texto": "**1. [NYG]** `WR M.Nabers OVER 4.5 Recepciones` (`🔒 TRUE FLOOR`) ➡️ **Prob: `75.9%`** (`@1.87` | Proy: `6.3` | 🟢🔴🔴🟢🟢)\n**2. [NYG]** `QB J.McCarthy OVER 184.5 Yds Pase` (`🛡️ SÓLIDO`) ➡️ **Prob: `88.5%`** (`@1.87` | Proy: `261.4` | 🔴🟢🟢🔴🔴)\n**3. [DET]** `RB J.Gibbs OVER 103.5 Yds Tierra` (`🛡️ SÓLIDO`) ➡️ **Prob: `80.8%`** (`@1.87` | Proy: `131.3` | 🟢🔴🟢🔴🟢)\n**4. [DET]** `QB J.Goff OVER 234.5 Yds Pase` (`🛡️ SÓLIDO`) ➡️ **Prob: `61.4%`** (`@1.87` | Proy: `248.2` | 🟢🟢🟢🟢🔴)\n\n> 💰 **Cuota Real Combinada:** `12.23x` | **Prob. Conjunta Calibrada:** `33.3%` | **Stake:** `4.1%`"
+    },
+    {
       "deporte": "SOCCER",
       "texto": "**1. [Iraq U20 vs Iran U20]** `Iraq U20 OVER 0.5 Goles (Anota Gol)` (`🎯 TOP PROP`) ➡️ **Prob: `87.0%`** (`@1.83` | Proy: `1.41`)\n**2. [Iraq U20 vs Iran U20]** `Iraq U20 OVER 4.5 Córners del Equipo` (`🎯 TOP PROP`) ➡️ **Prob: `87.0%`** (`@1.83` | Proy: `5.77`)\n**3. [Iraq U20 vs Iran U20]** `Iran U20 OVER 0.5 Goles (Anota Gol)` (`🎯 TOP PROP`) ➡️ **Prob: `87.0%`** (`@1.83` | Proy: `1.11`)\n**4. [Iraq U20 vs Iran U20]** `Iran U20 OVER 2.5 Remates a Puerta` (`🎯 TOP PROP`) ➡️ **Prob: `87.0%`** (`@1.83` | Proy: `3.49`)\n\n> 💰 **Cuota Combinada:** `11.22x` | **Prob. Conjunta:** `57.3%` | **Stake:** `5.0%`"
     }
@@ -839,6 +927,16 @@
       "titulo": "🎬 Guion Dominio NCAAB: Charleston Southern Buccaneers @ Old Dominion Monarchs",
       "valor": "1️⃣ **Hándicap:** `Old Dominion Monarchs -11.5` (`55.9%`)\n2️⃣ **Totales:** `Más de 145.5 pts` (`58.9%`)\n📊 *Proyección Tempo-Free:* `Charleston Southern Buccaneers 69.8 - 79.1 Old Dominion Monarchs`",
       "deporte": "NCAAB"
+    },
+    {
+      "titulo": "🏈 #1 NYG @ DET — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **DET** toma el control del marcador (`61.8%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB J.Gibbs** (`DvP Tierra #24`) $\\rightarrow$ **NYG** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB J.McCarthy** [🦓 Ref Over (Scott Novak)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana DET (ML)` (`61.8%`)\n  • 🏃 **Suceso 2 (Reloj `DET`):** `RB J.Gibbs OVER 103.5 Yds Tierra` (Proy: `131.3` | `80.8%`)\n  • 🎯 **Suceso 3 (Aire `DET`):** `QB J.Goff OVER 234.5 Yds Pase` (Proy: `248.2` | `61.4%`)\n  • 📡 **Suceso 4 (Persecución `NYG`):** `QB J.McCarthy OVER 184.5 Yds Pase` (Proy: `261.4` | `88.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`50.8%`** | Cuota Est: `5.50x` | Stake: `4.9%`*",
+      "deporte": "NFL"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [NYG @ DET]** `Gana DET + RB J.Gibbs OVER 103.5 Yds Tierra (DET) + QB J.McCarthy OVER 184.5 Yds Pase (NYG)`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.8%` | **Stake Sugerido:** `4.9%`",
+      "deporte": "NFL"
     },
     {
       "titulo": "🎬 Guion Lluvia de Goles Draftea: DET @ BUF",
@@ -1391,6 +1489,136 @@
       "hora_partido": "6:30 PM CST",
       "fecha_hora": "28 Dic • 6:30 PM CST",
       "commence_utc": "2026-12-29T00:30:00Z"
+    },
+    {
+      "deporte": "NFL",
+      "liga": "NFL",
+      "fecha": "2026-12-28",
+      "duelo": "NYG @ DET",
+      "pick_principal": "Ganador: DET",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "ebab05661244",
+      "equipo_a": "NYG",
+      "equipo_b": "DET",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+      "contexto": [
+        {
+          "titulo": "📊 Totales (50.5) • EPA Filtrado, Clima Vivo & L5",
+          "valor": "> **Pick Sugerido:** `MENOS DE (Under)` (`54.5%` | Cuota: `1.91`) *(Ap: `49.5`)*\n> **Proyección V11.0:** `50.2` pts (`NYG: 22.6` - `DET: 27.6`)\n> 📈 **Hit Rate Over 50.5 (L5):** `60%` (`NYG:` 🔴🟢🟢🔴🔴 | `DET:` 🟢🟢🔴🟢🟢)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "DET",
+        "prob": 61.8
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "NYG +7.0",
+        "prob": 55.5
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 50.5 pts",
+        "prob": 54.5
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ DET",
+          "equipo": "NYG",
+          "jugador": "WR M.Nabers",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR M.Nabers OVER 4.5 Recepciones",
+          "probabilidad": 75.9,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🔒 TRUE FLOOR 6/8",
+          "pick_amigable": "WR M.Nabers Más de 4.5 Recepciones",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ DET",
+          "equipo": "NYG",
+          "jugador": "QB J.McCarthy",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.McCarthy OVER 184.5 Yds Pase",
+          "probabilidad": 88.5,
+          "racha_l5": "🔴🟢🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/8",
+          "badge_floor": "",
+          "pick_amigable": "QB J.McCarthy Más de 184.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ DET",
+          "equipo": "DET",
+          "jugador": "RB J.Gibbs",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB J.Gibbs OVER 103.5 Yds Tierra",
+          "probabilidad": 80.8,
+          "racha_l5": "🟢🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB J.Gibbs Más de 103.5 Yds Tierra",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ DET",
+          "equipo": "DET",
+          "jugador": "QB J.Goff",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Goff OVER 234.5 Yds Pase",
+          "probabilidad": 61.4,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB J.Goff Más de 234.5 Yds Pase",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 NYG @ DET — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **DET** toma el control del marcador (`61.8%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB J.Gibbs** (`DvP Tierra #24`) $\\rightarrow$ **NYG** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB J.McCarthy** [🦓 Ref Over (Scott Novak)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana DET (ML)` (`61.8%`)\n  • 🏃 **Suceso 2 (Reloj `DET`):** `RB J.Gibbs OVER 103.5 Yds Tierra` (Proy: `131.3` | `80.8%`)\n  • 🎯 **Suceso 3 (Aire `DET`):** `QB J.Goff OVER 234.5 Yds Pase` (Proy: `248.2` | `61.4%`)\n  • 📡 **Suceso 4 (Persecución `NYG`):** `QB J.McCarthy OVER 184.5 Yds Pase` (Proy: `261.4` | `88.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`50.8%`** | Cuota Est: `5.50x` | Stake: `4.9%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [NYG @ DET]** `Gana DET + RB J.Gibbs OVER 103.5 Yds Tierra (DET) + QB J.McCarthy OVER 184.5 Yds Pase (NYG)`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.8%` | **Stake Sugerido:** `4.9%`",
+          "deporte": "NFL"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap DET: -6.5 pts",
+        "linea_2": "Altas / Bajas: 49.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-16 10:00:10"
+      },
+      "fecha_corta": "28 Dic",
+      "hora_partido": "7:15 PM CST",
+      "fecha_hora": "28 Dic • 7:15 PM CST",
+      "commence_utc": "2026-12-29T01:15:00Z"
     },
     {
       "deporte": "NHL",
@@ -2615,8 +2843,88 @@
       "linea_2": "Altas / Bajas: 49.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-16 10:00:10",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ DET",
+          "equipo": "NYG",
+          "jugador": "WR M.Nabers",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "WR M.Nabers OVER 4.5 Recepciones",
+          "probabilidad": 75.9,
+          "racha_l5": "🟢🔴🔴🟢🟢",
+          "es_true_floor": true,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🔒 TRUE FLOOR 6/8",
+          "pick_amigable": "WR M.Nabers Más de 4.5 Recepciones",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ DET",
+          "equipo": "NYG",
+          "jugador": "QB J.McCarthy",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.McCarthy OVER 184.5 Yds Pase",
+          "probabilidad": 88.5,
+          "racha_l5": "🔴🟢🟢🔴🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/8",
+          "badge_floor": "",
+          "pick_amigable": "QB J.McCarthy Más de 184.5 Yds Pase",
+          "lado": "A"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ DET",
+          "equipo": "DET",
+          "jugador": "RB J.Gibbs",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "RB J.Gibbs OVER 103.5 Yds Tierra",
+          "probabilidad": 80.8,
+          "racha_l5": "🟢🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "RB J.Gibbs Más de 103.5 Yds Tierra",
+          "lado": "B"
+        },
+        {
+          "deporte": "NFL",
+          "partido": "NYG @ DET",
+          "equipo": "DET",
+          "jugador": "QB J.Goff",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "QB J.Goff OVER 234.5 Yds Pase",
+          "probabilidad": 61.4,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "QB J.Goff Más de 234.5 Yds Pase",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏈 #1 NYG @ DET — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **DET** toma el control del marcador (`61.8%` Prob Calibrada) $\\rightarrow$ En la 2da mitad quema el reloj por tierra con **RB J.Gibbs** (`DvP Tierra #24`) $\\rightarrow$ **NYG** se ve obligado a abandonar el acarreo y lanzar a la desesperada con **QB J.McCarthy** [🦓 Ref Over (Scott Novak)].\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana DET (ML)` (`61.8%`)\n  • 🏃 **Suceso 2 (Reloj `DET`):** `RB J.Gibbs OVER 103.5 Yds Tierra` (Proy: `131.3` | `80.8%`)\n  • 🎯 **Suceso 3 (Aire `DET`):** `QB J.Goff OVER 234.5 Yds Pase` (Proy: `248.2` | `61.4%`)\n  • 📡 **Suceso 4 (Persecución `NYG`):** `QB J.McCarthy OVER 184.5 Yds Pase` (Proy: `261.4` | `88.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`50.8%`** | Cuota Est: `5.50x` | Stake: `4.9%`*",
+          "deporte": "NFL"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [NYG @ DET]** `Gana DET + RB J.Gibbs OVER 103.5 Yds Tierra (DET) + QB J.McCarthy OVER 184.5 Yds Pase (NYG)`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.8%` | **Stake Sugerido:** `4.9%`",
+          "deporte": "NFL"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "28 Dic",
       "hora_partido": "7:15 PM CST",
