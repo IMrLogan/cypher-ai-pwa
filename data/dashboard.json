@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-29 16:42 CST",
+  "updated_at": "2026-12-29 17:12 CST",
   "fecha_operativa": "2026-12-29",
   "kpis": {
-    "ganados": 769,
+    "ganados": 765,
     "perdidos": 544,
-    "total_auditados": 1313,
-    "win_rate": 58.6,
-    "unidades_netas": -70.22,
+    "total_auditados": 1309,
+    "win_rate": 58.4,
+    "unidades_netas": -69.92,
     "roi_global": -5.3,
-    "picks_hoy": 39,
+    "picks_hoy": 48,
     "aperturas_activas": 94,
     "props_true_floor_hoy": 1,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
     "props_true_floor_soccer_hoy": 1,
-    "props_nba_hit_rate": 56.3,
+    "props_nba_hit_rate": 56.6,
     "props_true_floor_hit_rate": 55.2,
     "props_nfl_hit_rate": 57.9,
     "props_nfl_true_floor_hit_rate": 72.2,
@@ -22,13 +22,13 @@
     "props_soccer_true_floor_hit_rate": 71.2
   },
   "props_calibracion_nba": {
-    "auditados": 684,
-    "ganados": 385,
-    "perdidos": 299,
+    "auditados": 700,
+    "ganados": 396,
+    "perdidos": 304,
     "push": 0,
-    "hit_rate_pct": 56.3,
-    "unidades": 33.03,
-    "roi_pct": 4.8,
+    "hit_rate_pct": 56.6,
+    "unidades": 37.6,
+    "roi_pct": 5.4,
     "true_floor": {
       "auditados": 29,
       "ganados": 16,
@@ -39,19 +39,19 @@
     },
     "cubetas": {
       "70-74%": {
-        "ganados": 73,
-        "total": 120,
-        "pct": 60.8
+        "ganados": 74,
+        "total": 122,
+        "pct": 60.7
       },
       "75-79%": {
         "ganados": 50,
-        "total": 95,
-        "pct": 52.6
+        "total": 96,
+        "pct": 52.1
       },
       "80%+": {
-        "ganados": 46,
-        "total": 76,
-        "pct": 60.5
+        "ganados": 47,
+        "total": 78,
+        "pct": 60.3
       }
     }
   },
@@ -205,12 +205,12 @@
   ],
   "resumen_deportes": {
     "NBA": {
-      "ganados": 188,
+      "ganados": 184,
       "perdidos": 100,
-      "total": 288,
-      "win_rate": 65.3,
-      "unidades": 24.0,
-      "roi": 8.3
+      "total": 284,
+      "win_rate": 64.8,
+      "unidades": 24.3,
+      "roi": 8.6
     },
     "NCAAB": {
       "ganados": 141,
@@ -388,10 +388,30 @@
     },
     {
       "fecha": "2026-12-28",
-      "unidades": 48.45
+      "unidades": 50.18
     }
   ],
   "diamantes": [
+    {
+      "deporte": "NBA",
+      "titulo": "💎 CYPHER AI: FILTRO MAESTRO 'PICKS DIAMANTE' (2026-12-29)",
+      "descripcion": "Selección institucional de **Francotirador V14.0 (Cero Relleno)**. Solo aparecen los partidos que superaron las **3 Compuertas de Convergencia** (Híbrido 60/40 SOS, Four Factors, Zonas, Árbitros, Regresos y Escudo RLM).",
+      "es_no_bet": false,
+      "campos": [
+        {
+          "titulo": "💎 BALA DE PLATA ÚNICA: APUESTA DIRECTA BLINDADA (1 SELECCIÓN)",
+          "valor": "**1. Chicago Bulls @ Atlanta Hawks** — `💎💎💎 DIAMANTE PURO (Grado A+)`\n> 🎯 **Pick Diamante:** `MENOS DE (Under) 233.5 Pts` (`59.2%` Prob Calibrada | Cuota: `1.91`)\n> 🛡️ **Auditoría 3 Compuertas:** Proy V14 `229.0p` | Hit L5 `70%`\n> ⭐ **Prop Ancla del Juego:** `Onyeka Okongwu OVER 17.5 Puntos (Proy: 22.3 | Prob: 82.4%)`"
+        },
+        {
+          "titulo": "💰 Matemática del Boleto Diamante",
+          "valor": "> **Cuota Total:** `1.91x`\n> **Probabilidad Conjunta Real:** `59.2%`\n> **Stake Institucional Sugerido:** `2.6%` del Bankroll *(Se recomienda jugar también cada Bala de Plata en derecho)*"
+        },
+        {
+          "titulo": "📌 Radares Especiales de la Jornada (Líderes por Mercado)",
+          "valor": "• **Hándicap Más Sólido:** `Miami Heat @ Dallas Mavericks` ➡️ **Dallas Mavericks +2.5** (`71.2%`)\n• **Total Más Sólido (O/U):** `Brooklyn Nets @ Portland Trail Blazers` ➡️ **MENOS DE (Under) 223.5** (`64.3%`)"
+        }
+      ]
+    },
     {
       "deporte": "NCAAB",
       "titulo": "💎 TICKET MAESTRO 'PICKS DIAMANTE' NCAAB — 2026-12-29",
@@ -453,6 +473,22 @@
       "badge_floor": "🔒 TRUE FLOOR",
       "pick_amigable": "Erling Haaland Más de 0.5 Tiros al Arco",
       "proyeccion": 1.75
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Miami Heat @ Dallas Mavericks",
+      "equipo": "Dallas Mavericks",
+      "jugador": "Cooper Flagg",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
+      "pick": "Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 88.5,
+      "racha_l5": "🔴🟢🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "Cooper Flagg Más de 49.5 Pts+Reb+Ast (PRA)"
     },
     {
       "deporte": "SOCCER",
@@ -551,6 +587,294 @@
       "pick_amigable": "Everton Más de 0.5 Goles (Anota Gol)"
     },
     {
+      "deporte": "NBA",
+      "partido": "Milwaukee Bucks @ Oklahoma City Thunder",
+      "equipo": "Oklahoma City Thunder",
+      "jugador": "Shai Gilgeous-Alexander",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+      "pick": "Shai Gilgeous-Alexander OVER 25.5 Puntos",
+      "probabilidad": 84.5,
+      "racha_l5": "🔴🟢🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/8",
+      "badge_floor": "",
+      "pick_amigable": "Shai Gilgeous-Alexander Más de 25.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Chicago Bulls @ Atlanta Hawks",
+      "equipo": "Atlanta Hawks",
+      "jugador": "Onyeka Okongwu",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431680.png",
+      "pick": "Onyeka Okongwu OVER 17.5 Puntos",
+      "probabilidad": 82.4,
+      "racha_l5": "🔴🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/9",
+      "badge_floor": "",
+      "pick_amigable": "Onyeka Okongwu Más de 17.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Brooklyn Nets @ Portland Trail Blazers",
+      "equipo": "Brooklyn Nets",
+      "jugador": "Julius Randle",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3064514.png",
+      "pick": "Julius Randle UNDER 32.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 80.2,
+      "racha_l5": "🟢🟢🔴🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/10",
+      "badge_floor": "",
+      "pick_amigable": "Julius Randle Menos de 32.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Chicago Bulls @ Atlanta Hawks",
+      "equipo": "Atlanta Hawks",
+      "jugador": "Jalen Wilson",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431714.png",
+      "pick": "Jalen Wilson OVER 20.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 75.2,
+      "racha_l5": "",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "1/1",
+      "badge_floor": "🛡️ SÓLIDO 1/1",
+      "pick_amigable": "Jalen Wilson Más de 20.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Orlando Magic @ Charlotte Hornets",
+      "equipo": "Orlando Magic",
+      "jugador": "Desmond Bane",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
+      "pick": "Desmond Bane OVER 27.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 73.9,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/10",
+      "badge_floor": "",
+      "pick_amigable": "Desmond Bane Más de 27.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "San Antonio Spurs @ Memphis Grizzlies",
+      "equipo": "Memphis Grizzlies",
+      "jugador": "Cameron Boozer",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5041935.png",
+      "pick": "Cameron Boozer UNDER 11.5 Puntos",
+      "probabilidad": 73.6,
+      "racha_l5": "🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/4",
+      "badge_floor": "🛡️ SÓLIDO 3/4",
+      "pick_amigable": "Cameron Boozer Menos de 11.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Orlando Magic @ Charlotte Hornets",
+      "equipo": "Charlotte Hornets",
+      "jugador": "Grant Williams",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066218.png",
+      "pick": "Grant Williams UNDER 16.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 72.5,
+      "racha_l5": "🟢🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Grant Williams Menos de 16.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Houston Rockets @ Los Angeles Lakers",
+      "equipo": "Houston Rockets",
+      "jugador": "Alperen Sengun",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png",
+      "pick": "Alperen Sengun OVER 37.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 71.9,
+      "racha_l5": "🔴🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/7",
+      "badge_floor": "",
+      "pick_amigable": "Alperen Sengun Más de 37.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Brooklyn Nets @ Portland Trail Blazers",
+      "equipo": "Portland Trail Blazers",
+      "jugador": "Toumani Camara",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png",
+      "pick": "Toumani Camara UNDER 27.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 71.7,
+      "racha_l5": "🔴🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/9",
+      "badge_floor": "",
+      "pick_amigable": "Toumani Camara Menos de 27.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Brooklyn Nets @ Portland Trail Blazers",
+      "equipo": "Portland Trail Blazers",
+      "jugador": "Ja Morant",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
+      "pick": "Ja Morant UNDER 21.5 Puntos",
+      "probabilidad": 71.0,
+      "racha_l5": "🟢🔴🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Ja Morant Menos de 21.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "LA Clippers @ Indiana Pacers",
+      "equipo": "Indiana Pacers",
+      "jugador": "Aaron Nesmith",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4396909.png",
+      "pick": "Aaron Nesmith OVER 2.5 Triples (3PM)",
+      "probabilidad": 70.6,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/8",
+      "badge_floor": "🛡️ SÓLIDO 7/8",
+      "pick_amigable": "Aaron Nesmith Más de 2.5 Triples (3PM)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Philadelphia 76ers @ Sacramento Kings",
+      "equipo": "Philadelphia 76ers",
+      "jugador": "Anfernee Simons",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4351851.png",
+      "pick": "Anfernee Simons UNDER 16.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 70.3,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/6",
+      "badge_floor": "🛡️ SÓLIDO 5/6",
+      "pick_amigable": "Anfernee Simons Menos de 16.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Orlando Magic @ Charlotte Hornets",
+      "equipo": "Orlando Magic",
+      "jugador": "Tristan da Silva",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png",
+      "pick": "Tristan da Silva OVER 17.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 70.2,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/10",
+      "badge_floor": "",
+      "pick_amigable": "Tristan da Silva Más de 17.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Orlando Magic @ Charlotte Hornets",
+      "equipo": "Charlotte Hornets",
+      "jugador": "Brandon Miller",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4433287.png",
+      "pick": "Brandon Miller UNDER 4.5 Asistencias",
+      "probabilidad": 70.0,
+      "racha_l5": "🟢🟢🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "8/10",
+      "badge_floor": "🛡️ SÓLIDO 8/10",
+      "pick_amigable": "Brandon Miller Menos de 4.5 Asistencias"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Miami Heat @ Dallas Mavericks",
+      "equipo": "Miami Heat",
+      "jugador": "Giannis Antetokounmpo",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png",
+      "pick": "Giannis Antetokounmpo UNDER 39.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 69.4,
+      "racha_l5": "🔴🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/10",
+      "badge_floor": "",
+      "pick_amigable": "Giannis Antetokounmpo Menos de 39.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Miami Heat @ Dallas Mavericks",
+      "equipo": "Dallas Mavericks",
+      "jugador": "Morez Johnson Jr.",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4873153.png",
+      "pick": "Morez Johnson Jr. OVER 7.5 Rebotes",
+      "probabilidad": 69.1,
+      "racha_l5": "🟢🟢🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/7",
+      "badge_floor": "",
+      "pick_amigable": "Morez Johnson Jr. Más de 7.5 Rebotes"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Houston Rockets @ Los Angeles Lakers",
+      "equipo": "Los Angeles Lakers",
+      "jugador": "Austin Reaves",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066457.png",
+      "pick": "Austin Reaves UNDER 2.5 Triples (3PM)",
+      "probabilidad": 68.6,
+      "racha_l5": "🔴🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "5/9",
+      "badge_floor": "",
+      "pick_amigable": "Austin Reaves Menos de 2.5 Triples (3PM)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Philadelphia 76ers @ Sacramento Kings",
+      "equipo": "Sacramento Kings",
+      "jugador": "Darius Acuff Jr.",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5142620.png",
+      "pick": "Darius Acuff Jr. OVER 33.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 68.1,
+      "racha_l5": "🟢🟢🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Darius Acuff Jr. Más de 33.5 Pts+Reb+Ast (PRA)"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Hull City vs Leeds",
       "equipo": "Leeds",
@@ -565,6 +889,118 @@
       "badge_floor": "🎯 Tiros al Arco",
       "pick_amigable": "Dominic Calvert-Lewin Más de 0.5 Tiros al Arco",
       "proyeccion": 1.14
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Milwaukee Bucks @ Oklahoma City Thunder",
+      "equipo": "Milwaukee Bucks",
+      "jugador": "Gary Trent Jr.",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4277843.png",
+      "pick": "Gary Trent Jr. UNDER 3.5 Triples (3PM)",
+      "probabilidad": 67.3,
+      "racha_l5": "🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "2/3",
+      "badge_floor": "",
+      "pick_amigable": "Gary Trent Jr. Menos de 3.5 Triples (3PM)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "San Antonio Spurs @ Memphis Grizzlies",
+      "equipo": "San Antonio Spurs",
+      "jugador": "Dylan Harper",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
+      "pick": "Dylan Harper UNDER 5.5 Rebotes",
+      "probabilidad": 66.2,
+      "racha_l5": "🔴🟢🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Dylan Harper Menos de 5.5 Rebotes"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Houston Rockets @ Los Angeles Lakers",
+      "equipo": "Houston Rockets",
+      "jugador": "Kevin Durant",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3202.png",
+      "pick": "Kevin Durant OVER 19.5 Puntos",
+      "probabilidad": 64.9,
+      "racha_l5": "🟢🔴🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "Kevin Durant Más de 19.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Chicago Bulls @ Atlanta Hawks",
+      "equipo": "Chicago Bulls",
+      "jugador": "Matas Buzelis",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4711294.png",
+      "pick": "Matas Buzelis OVER 1.5 Triples (3PM)",
+      "probabilidad": 64.7,
+      "racha_l5": "🟢🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/9",
+      "badge_floor": "🛡️ SÓLIDO 7/9",
+      "pick_amigable": "Matas Buzelis Más de 1.5 Triples (3PM)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Milwaukee Bucks @ Oklahoma City Thunder",
+      "equipo": "Oklahoma City Thunder",
+      "jugador": "Jared McCain",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png",
+      "pick": "Jared McCain OVER 3.5 Triples (3PM)",
+      "probabilidad": 63.8,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/9",
+      "badge_floor": "",
+      "pick_amigable": "Jared McCain Más de 3.5 Triples (3PM)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Milwaukee Bucks @ Oklahoma City Thunder",
+      "equipo": "Milwaukee Bucks",
+      "jugador": "Tyler Herro",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4395725.png",
+      "pick": "Tyler Herro OVER 2.5 Triples (3PM)",
+      "probabilidad": 63.6,
+      "racha_l5": "🟢🟢🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/5",
+      "badge_floor": "🛡️ SÓLIDO 4/5",
+      "pick_amigable": "Tyler Herro Más de 2.5 Triples (3PM)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Philadelphia 76ers @ Sacramento Kings",
+      "equipo": "Sacramento Kings",
+      "jugador": "De'Andre Hunter",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png",
+      "pick": "De'Andre Hunter OVER 18.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 63.1,
+      "racha_l5": "🟢🟢🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "De'Andre Hunter Más de 18.5 Pts+Reb+Ast (PRA)"
     },
     {
       "deporte": "SOCCER",
@@ -583,6 +1019,86 @@
       "proyeccion": 1.0
     },
     {
+      "deporte": "NBA",
+      "partido": "LA Clippers @ Indiana Pacers",
+      "equipo": "LA Clippers",
+      "jugador": "Aaron Gordon",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png",
+      "pick": "Aaron Gordon UNDER 13.5 Puntos",
+      "probabilidad": 63.0,
+      "racha_l5": "🟢🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "3/4",
+      "badge_floor": "🛡️ SÓLIDO 3/4",
+      "pick_amigable": "Aaron Gordon Menos de 13.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "San Antonio Spurs @ Memphis Grizzlies",
+      "equipo": "San Antonio Spurs",
+      "jugador": "Julian Champagnie",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4592479.png",
+      "pick": "Julian Champagnie UNDER 19.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 62.3,
+      "racha_l5": "🔴🟢🟢🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "8/10",
+      "badge_floor": "🛡️ SÓLIDO 8/10",
+      "pick_amigable": "Julian Champagnie Menos de 19.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "LA Clippers @ Indiana Pacers",
+      "equipo": "Indiana Pacers",
+      "jugador": "Jay Huff",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065731.png",
+      "pick": "Jay Huff OVER 2.5 Triples (3PM)",
+      "probabilidad": 61.7,
+      "racha_l5": "",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "2/2",
+      "badge_floor": "🛡️ SÓLIDO 2/2",
+      "pick_amigable": "Jay Huff Más de 2.5 Triples (3PM)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "San Antonio Spurs @ Memphis Grizzlies",
+      "equipo": "Memphis Grizzlies",
+      "jugador": "Taylor Hendricks",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4684806.png",
+      "pick": "Taylor Hendricks UNDER 11.5 Puntos",
+      "probabilidad": 60.9,
+      "racha_l5": "🟢🔴🟢🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "4/6",
+      "badge_floor": "",
+      "pick_amigable": "Taylor Hendricks Menos de 11.5 Puntos"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "LA Clippers @ Indiana Pacers",
+      "equipo": "LA Clippers",
+      "jugador": "Max Strus",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065778.png",
+      "pick": "Max Strus UNDER 2.5 Triples (3PM)",
+      "probabilidad": 60.5,
+      "racha_l5": "🔴🟢🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/9",
+      "badge_floor": "🛡️ SÓLIDO 7/9",
+      "pick_amigable": "Max Strus Menos de 2.5 Triples (3PM)"
+    },
+    {
       "deporte": "SOCCER",
       "partido": "Everton vs Manchester City",
       "equipo": "Manchester City",
@@ -597,6 +1113,86 @@
       "badge_floor": "🔥 G+A",
       "pick_amigable": "Erling Haaland Anota o Asiste",
       "proyeccion": 0.89
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Chicago Bulls @ Atlanta Hawks",
+      "equipo": "Chicago Bulls",
+      "jugador": "Josh Giddey",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png",
+      "pick": "Josh Giddey OVER 6.5 Rebotes",
+      "probabilidad": 59.7,
+      "racha_l5": "🟢🔴🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/9",
+      "badge_floor": "🛡️ SÓLIDO 7/9",
+      "pick_amigable": "Josh Giddey Más de 6.5 Rebotes"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Miami Heat @ Dallas Mavericks",
+      "equipo": "Miami Heat",
+      "jugador": "Bam Adebayo",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066261.png",
+      "pick": "Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 59.7,
+      "racha_l5": "🟢🟢🔴🔴🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/10",
+      "badge_floor": "",
+      "pick_amigable": "Bam Adebayo Más de 28.5 Pts+Reb+Ast (PRA)"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Brooklyn Nets @ Portland Trail Blazers",
+      "equipo": "Brooklyn Nets",
+      "jugador": "Michael Porter Jr.",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278104.png",
+      "pick": "Michael Porter Jr. OVER 11.5 Rebotes",
+      "probabilidad": 58.8,
+      "racha_l5": "",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "1/1",
+      "badge_floor": "🛡️ SÓLIDO 1/1",
+      "pick_amigable": "Michael Porter Jr. Más de 11.5 Rebotes"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Philadelphia 76ers @ Sacramento Kings",
+      "equipo": "Philadelphia 76ers",
+      "jugador": "VJ Edgecombe",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5124612.png",
+      "pick": "VJ Edgecombe OVER 3.5 Asistencias",
+      "probabilidad": 54.1,
+      "racha_l5": "🟢🟢🔴🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "6/8",
+      "badge_floor": "🛡️ SÓLIDO 6/8",
+      "pick_amigable": "VJ Edgecombe Más de 3.5 Asistencias"
+    },
+    {
+      "deporte": "NBA",
+      "partido": "Houston Rockets @ Los Angeles Lakers",
+      "equipo": "Los Angeles Lakers",
+      "jugador": "Walker Kessler",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4433136.png",
+      "pick": "Walker Kessler OVER 21.5 Pts+Reb+Ast (PRA)",
+      "probabilidad": 53.6,
+      "racha_l5": "🟢🟢🔴🟢🔴",
+      "es_true_floor": false,
+      "cuota_real": 1.87,
+      "ratio_l10": "7/9",
+      "badge_floor": "🛡️ SÓLIDO 7/9",
+      "pick_amigable": "Walker Kessler Más de 21.5 Pts+Reb+Ast (PRA)"
     },
     {
       "deporte": "SOCCER",
@@ -633,11 +1229,65 @@
   ],
   "props_resumenes": [
     {
+      "deporte": "NBA",
+      "texto": "**1. [Dallas Mavericks]** `Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `88.5%`** (`@1.87` | Proy: `60.0` | 🔴🟢🔴🟢🟢)\n**2. [Oklahoma City Thunder]** `Shai Gilgeous-Alexander OVER 25.5 Puntos` (`🛡️ SÓLIDO`) ➡️ **Prob: `84.5%`** (`@1.87` | Proy: `30.8` | 🔴🟢🟢🔴🟢)\n**3. [Atlanta Hawks]** `Onyeka Okongwu OVER 17.5 Puntos` (`🛡️ SÓLIDO`) ➡️ **Prob: `82.4%`** (`@1.87` | Proy: `22.3` | 🔴🟢🟢🟢🔴)\n**4. [Brooklyn Nets]** `Julius Randle UNDER 32.5 Pts+Reb+Ast (PRA)` (`🛡️ SÓLIDO`) ➡️ **Prob: `80.2%`** (`@1.87` | Proy: `27.2` | 🟢🟢🔴🔴🟢)\n\n> 💰 **Cuota Real Combinada:** `12.23x` | **Prob. Conjunta Calibrada:** `49.4%` | **Stake:** `5.0%`"
+    },
+    {
       "deporte": "SOCCER",
       "texto": "**1. [Everton vs Manchester City]** `Erling Haaland OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `82.6%`** (`@1.22` | Proy: `1.75`)\n**2. [Hull City vs Leeds]** `Dominic Calvert-Lewin OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `68.1%`** (`@1.38` | Proy: `1.14`)\n**3. [Everton vs Manchester City]** `Thierno Barry OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `63.1%`** (`@1.49` | Proy: `1.00`)\n**4. [Everton vs Manchester City]** `Erling Haaland Anota o Asiste` (`🎯 TOP PROP`) ➡️ **Prob: `60.2%`** (`@1.50` | Proy: `0.89`)\n\n> 💰 **Cuota Combinada:** `3.76x` | **Prob. Conjunta:** `21.4%` | **Stake:** `1.0%`"
     }
   ],
   "guiones": [
+    {
+      "titulo": "🏀 #1 Chicago Bulls @ Atlanta Hawks — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Atlanta Hawks** toma el mando del partido (`56.0%` Prob Calibrada vs `🟢 DvP #40 Defensa Vulnerable (117.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Onyeka Okongwu** y el soporte en tableros/creación de **Jalen Wilson** $\\rightarrow$ **Chicago Bulls** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Matas Buzelis**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Atlanta Hawks (ML)` (`56.0%`)\n  • 🔥 **Suceso 2 (Eje `Atlanta Hawks`):** `Onyeka Okongwu OVER 17.5 Puntos` (Proy: `22.3` | `82.4%`)\n  • 🤝 **Suceso 3 (Sinergia `Atlanta Hawks`):** `Jalen Wilson OVER 20.5 Pts+Reb+Ast (PRA)` (Proy: `24.0` | `75.2%`)\n  • 📡 **Suceso 4 (Persecución `Chicago Bulls`):** `Matas Buzelis OVER 1.5 Triples (3PM)` (Proy: `2.2` | `64.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`34.0%`** | Cuota Est: `5.50x` | Stake: `2.4%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #2 Orlando Magic @ Charlotte Hornets — 🧱 Guion de Cerrojo y Reloj Lento (Posesiones Largas)",
+      "valor": "📖 **Cadena Causal:** Duelo físico de media cancha (`204.6` pts proyectados) $\\rightarrow$ Posesiones largas agotando los 24 segundos generan menor porcentaje de acierto, más rebotes en disputa para **Jalen Suggs** y control de línea en **Anthony Black**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MÁS DE (Over) 204.5 Pts` (`50.3%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `Orlando Magic +1.5` (`56.5%`)\n  • 💪 **Suceso 3 (Cosecha Tableros):** `Jalen Suggs OVER 4.5 Rebotes` (Proy: `5.6` | `65.7%`)\n  • 🔒 **Suceso 4 (Control Reloj):** `Anthony Black UNDER 4.5 Asistencias` (Proy: `4.4` | `55.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`18.0%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #3 LA Clippers @ Indiana Pacers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Indiana Pacers** toma el mando del partido (`73.7%` Prob Calibrada vs `🟢 DvP #38 Defensa Vulnerable (117.6 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Aaron Nesmith** y el soporte en tableros/creación de **Ivica Zubac** $\\rightarrow$ **LA Clippers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Brook Lopez**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Indiana Pacers (ML)` (`73.7%`)\n  • 🔥 **Suceso 2 (Eje `Indiana Pacers`):** `Aaron Nesmith OVER 2.5 Triples (3PM)` (Proy: `3.6` | `70.6%`)\n  • 🤝 **Suceso 3 (Sinergia `Indiana Pacers`):** `Ivica Zubac OVER 23.5 Pts+Reb+Ast (PRA)` (Proy: `25.7` | `63.2%`)\n  • 📡 **Suceso 4 (Persecución `LA Clippers`):** `Brook Lopez OVER 2.5 Triples (3PM)` (Proy: `3.2` | `61.8%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`36.6%`** | Cuota Est: `5.50x` | Stake: `2.7%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #4 Miami Heat @ Dallas Mavericks — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Dallas Mavericks** toma el mando del partido (`64.5%` Prob Calibrada vs `🟢 DvP #43 Defensa Vulnerable (120.0 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Cooper Flagg** y el soporte en tableros/creación de **Daniel Gafford** $\\rightarrow$ **Miami Heat** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Bam Adebayo**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Dallas Mavericks (ML)` (`64.5%`)\n  • 🔥 **Suceso 2 (Eje `Dallas Mavericks`):** `Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA)` (Proy: `60.0` | `88.5%`)\n  • 🤝 **Suceso 3 (Sinergia `Dallas Mavericks`):** `Daniel Gafford OVER 20.5 Pts+Reb+Ast (PRA)` (Proy: `24.4` | `74.7%`)\n  • 📡 **Suceso 4 (Persecución `Miami Heat`):** `Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA)` (Proy: `30.2` | `59.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`38.9%`** | Cuota Est: `5.50x` | Stake: `3.1%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #5 San Antonio Spurs @ Memphis Grizzlies — 🧱 Guion de Cerrojo y Reloj Lento (Posesiones Largas)",
+      "valor": "📖 **Cadena Causal:** Duelo físico de media cancha (`212.9` pts proyectados) $\\rightarrow$ Posesiones largas agotando los 24 segundos generan menor porcentaje de acierto, más rebotes en disputa para **Cedric Coward** y control de línea en **Dylan Harper**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MENOS DE (Under) 218.5 Pts` (`61.9%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `Memphis Grizzlies +3.5` (`54.2%`)\n  • 💪 **Suceso 3 (Cosecha Tableros):** `Cedric Coward OVER 5.5 Rebotes` (Proy: `5.8` | `52.2%`)\n  • 🔒 **Suceso 4 (Control Reloj):** `Dylan Harper UNDER 5.5 Rebotes` (Proy: `4.7` | `66.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`25.3%`** | Cuota Est: `5.50x` | Stake: `1.1%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #6 Milwaukee Bucks @ Oklahoma City Thunder — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Oklahoma City Thunder** toma el mando del partido (`81.4%` Prob Calibrada vs `🟢 DvP #37 Defensa Vulnerable (117.3 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Shai Gilgeous-Alexander** y el soporte en tableros/creación de **Jared McCain** $\\rightarrow$ **Milwaukee Bucks** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Tyler Herro** *(Ajuste Blowout Tax activo en 4to cuarto)*.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Oklahoma City Thunder (ML)` (`81.4%`)\n  • 🔥 **Suceso 2 (Eje `Oklahoma City Thunder`):** `Shai Gilgeous-Alexander OVER 25.5 Puntos` (Proy: `30.8` | `84.5%`)\n  • 🤝 **Suceso 3 (Sinergia `Oklahoma City Thunder`):** `Jared McCain OVER 21.5 Puntos` (Proy: `25.4` | `79.1%`)\n  • 📡 **Suceso 4 (Persecución `Milwaukee Bucks`):** `Tyler Herro OVER 2.5 Triples (3PM)` (Proy: `3.3` | `63.6%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`50.0%`** | Cuota Est: `5.50x` | Stake: `4.7%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #7 Brooklyn Nets @ Portland Trail Blazers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Portland Trail Blazers** toma el mando del partido (`64.0%` Prob Calibrada vs `🔴 DvP #9 Muro Defensivo (109.9 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Ja Morant** y el soporte en tableros/creación de **Toumani Camara** $\\rightarrow$ **Brooklyn Nets** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Michael Porter Jr.**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Portland Trail Blazers (ML)` (`64.0%`)\n  • 🔥 **Suceso 2 (Eje `Portland Trail Blazers`):** `Ja Morant UNDER 21.5 Puntos` (Proy: `18.1` | `71.0%`)\n  • 🤝 **Suceso 3 (Sinergia `Portland Trail Blazers`):** `Toumani Camara UNDER 19.5 Puntos` (Proy: `16.3` | `76.6%`)\n  • 📡 **Suceso 4 (Persecución `Brooklyn Nets`):** `Michael Porter Jr. OVER 2.5 Triples (3PM)` (Proy: `2.8` | `54.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.0%`** | Cuota Est: `5.50x` | Stake: `1.5%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #8 Philadelphia 76ers @ Sacramento Kings — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Philadelphia 76ers** toma el mando del partido (`65.3%` Prob Calibrada vs `🟢 DvP #42 Defensa Vulnerable (119.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Tyrese Maxey** y el soporte en tableros/creación de **Anfernee Simons** $\\rightarrow$ **Sacramento Kings** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Darius Acuff Jr.**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Philadelphia 76ers (ML)` (`65.3%`)\n  • 🔥 **Suceso 2 (Eje `Philadelphia 76ers`):** `Tyrese Maxey OVER 23.5 Puntos` (Proy: `25.7` | `64.1%`)\n  • 🤝 **Suceso 3 (Sinergia `Philadelphia 76ers`):** `Anfernee Simons UNDER 16.5 Pts+Reb+Ast (PRA)` (Proy: `14.0` | `70.3%`)\n  • 📡 **Suceso 4 (Persecución `Sacramento Kings`):** `Darius Acuff Jr. OVER 33.5 Pts+Reb+Ast (PRA)` (Proy: `36.8` | `68.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`32.5%`** | Cuota Est: `5.50x` | Stake: `2.1%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "🏀 #9 Houston Rockets @ Los Angeles Lakers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Houston Rockets** toma el mando del partido (`64.1%` Prob Calibrada vs `🟢 DvP #32 Defensa Vulnerable (112.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Alperen Sengun** y el soporte en tableros/creación de **Kevin Durant** $\\rightarrow$ **Los Angeles Lakers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Walker Kessler**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Houston Rockets (ML)` (`64.1%`)\n  • 🔥 **Suceso 2 (Eje `Houston Rockets`):** `Alperen Sengun OVER 37.5 Pts+Reb+Ast (PRA)` (Proy: `41.5` | `71.9%`)\n  • 🤝 **Suceso 3 (Sinergia `Houston Rockets`):** `Kevin Durant OVER 19.5 Puntos` (Proy: `21.3` | `64.9%`)\n  • 📡 **Suceso 4 (Persecución `Los Angeles Lakers`):** `Walker Kessler OVER 21.5 Pts+Reb+Ast (PRA)` (Proy: `22.1` | `53.6%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.2%`** | Cuota Est: `5.50x` | Stake: `1.5%`*",
+      "deporte": "NBA"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+      "valor": "**1. [Milwaukee Bucks @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 25.5 Puntos (Oklahoma City Thunder) + Tyler Herro OVER 2.5 Triples (3PM) (Milwaukee Bucks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.0%` | **Stake Sugerido:** `4.7%`\n**2. [Miami Heat @ Dallas Mavericks]** `Gana Dallas Mavericks + Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA) (Dallas Mavericks) + Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA) (Miami Heat)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.9%` | **Stake Sugerido:** `3.1%`\n**3. [LA Clippers @ Indiana Pacers]** `Gana Indiana Pacers + Aaron Nesmith OVER 2.5 Triples (3PM) (Indiana Pacers) + Brook Lopez OVER 2.5 Triples (3PM) (LA Clippers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.6%` | **Stake Sugerido:** `2.7%`",
+      "deporte": "NBA"
+    },
     {
       "titulo": "🎬 Guion Dominio NCAAB: Long Island University Sharks @ Florida Gators",
       "valor": "1️⃣ **Hándicap:** `Florida Gators -40.5` (`97.2%`)\n2️⃣ **Totales:** `Menos de 147.5 pts` (`55.6%`)\n📊 *Proyección Tempo-Free:* `Long Island University Sharks 65.6 - 79.6 Florida Gators`",
@@ -710,6 +1360,1146 @@
     }
   ],
   "picks_hoy": [
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-29",
+      "duelo": "Houston Rockets @ Los Angeles Lakers",
+      "pick_principal": "Ganador: Houston Rockets",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "598981edd613",
+      "equipo_a": "Houston Rockets",
+      "equipo_b": "Los Angeles Lakers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Los Angeles Lakers:** `🟢 DvP #32 Defensa Vulnerable (112.7 PA)` | eFG `52.6%` • 3PAr `44%` • Pintura `46p` (`🎯 Lluvia 3PT Abierta`)\n> **Houston Rockets:** `🔴 DvP #6 Muro Defensivo (108.4 PA)` | eFG `55.2%` • 3PAr `37%` • Pintura `52p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "Houston Rockets",
+        "prob": 64.1
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "Houston Rockets -1.5",
+        "prob": 59.7
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 224.5 pts",
+        "prob": 50.4
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Houston Rockets @ Los Angeles Lakers",
+          "equipo": "Houston Rockets",
+          "jugador": "Alperen Sengun",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png",
+          "pick": "Alperen Sengun OVER 37.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 71.9,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/7",
+          "badge_floor": "",
+          "pick_amigable": "Alperen Sengun Más de 37.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Houston Rockets @ Los Angeles Lakers",
+          "equipo": "Los Angeles Lakers",
+          "jugador": "Austin Reaves",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066457.png",
+          "pick": "Austin Reaves UNDER 2.5 Triples (3PM)",
+          "probabilidad": 68.6,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/9",
+          "badge_floor": "",
+          "pick_amigable": "Austin Reaves Menos de 2.5 Triples (3PM)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Houston Rockets @ Los Angeles Lakers",
+          "equipo": "Houston Rockets",
+          "jugador": "Kevin Durant",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3202.png",
+          "pick": "Kevin Durant OVER 19.5 Puntos",
+          "probabilidad": 64.9,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Kevin Durant Más de 19.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Houston Rockets @ Los Angeles Lakers",
+          "equipo": "Los Angeles Lakers",
+          "jugador": "Walker Kessler",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4433136.png",
+          "pick": "Walker Kessler OVER 21.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 53.6,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/9",
+          "badge_floor": "🛡️ SÓLIDO 7/9",
+          "pick_amigable": "Walker Kessler Más de 21.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #9 Houston Rockets @ Los Angeles Lakers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Houston Rockets** toma el mando del partido (`64.1%` Prob Calibrada vs `🟢 DvP #32 Defensa Vulnerable (112.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Alperen Sengun** y el soporte en tableros/creación de **Kevin Durant** $\\rightarrow$ **Los Angeles Lakers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Walker Kessler**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Houston Rockets (ML)` (`64.1%`)\n  • 🔥 **Suceso 2 (Eje `Houston Rockets`):** `Alperen Sengun OVER 37.5 Pts+Reb+Ast (PRA)` (Proy: `41.5` | `71.9%`)\n  • 🤝 **Suceso 3 (Sinergia `Houston Rockets`):** `Kevin Durant OVER 19.5 Puntos` (Proy: `21.3` | `64.9%`)\n  • 📡 **Suceso 4 (Persecución `Los Angeles Lakers`):** `Walker Kessler OVER 21.5 Pts+Reb+Ast (PRA)` (Proy: `22.1` | `53.6%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.2%`** | Cuota Est: `5.50x` | Stake: `1.5%`*",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Los Angeles Lakers: +3.5 pts",
+        "linea_2": "Altas / Bajas: 226.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-29 08:00:06"
+      },
+      "fecha_corta": "29 Dic",
+      "hora_partido": "9:30 PM CST",
+      "fecha_hora": "29 Dic • 9:30 PM CST",
+      "commence_utc": "2026-12-30T03:30:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-29",
+      "duelo": "Philadelphia 76ers @ Sacramento Kings",
+      "pick_principal": "Ganador: Philadelphia 76ers",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "53a57e0e50b4",
+      "equipo_a": "Philadelphia 76ers",
+      "equipo_b": "Sacramento Kings",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Sacramento Kings:** `🟢 DvP #42 Defensa Vulnerable (119.7 PA)` | eFG `52.9%` • 3PAr `34%` • Pintura `54p` (`🧱 Muro en Aro Rival`)\n> **Philadelphia 76ers:** `🟡 DvP #18 Defensa Media (112.1 PA)` | eFG `54.8%` • 3PAr `41%` • Pintura `45p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "Philadelphia 76ers",
+        "prob": 65.3
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "Sacramento Kings +8.5",
+        "prob": 59.9
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 227.5 pts",
+        "prob": 52.4
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Philadelphia 76ers @ Sacramento Kings",
+          "equipo": "Philadelphia 76ers",
+          "jugador": "Anfernee Simons",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4351851.png",
+          "pick": "Anfernee Simons UNDER 16.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 70.3,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/6",
+          "badge_floor": "🛡️ SÓLIDO 5/6",
+          "pick_amigable": "Anfernee Simons Menos de 16.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Philadelphia 76ers @ Sacramento Kings",
+          "equipo": "Sacramento Kings",
+          "jugador": "Darius Acuff Jr.",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5142620.png",
+          "pick": "Darius Acuff Jr. OVER 33.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 68.1,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Darius Acuff Jr. Más de 33.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Philadelphia 76ers @ Sacramento Kings",
+          "equipo": "Sacramento Kings",
+          "jugador": "De'Andre Hunter",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png",
+          "pick": "De'Andre Hunter OVER 18.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 63.1,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "De'Andre Hunter Más de 18.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Philadelphia 76ers @ Sacramento Kings",
+          "equipo": "Philadelphia 76ers",
+          "jugador": "VJ Edgecombe",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5124612.png",
+          "pick": "VJ Edgecombe OVER 3.5 Asistencias",
+          "probabilidad": 54.1,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "VJ Edgecombe Más de 3.5 Asistencias",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #8 Philadelphia 76ers @ Sacramento Kings — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Philadelphia 76ers** toma el mando del partido (`65.3%` Prob Calibrada vs `🟢 DvP #42 Defensa Vulnerable (119.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Tyrese Maxey** y el soporte en tableros/creación de **Anfernee Simons** $\\rightarrow$ **Sacramento Kings** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Darius Acuff Jr.**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Philadelphia 76ers (ML)` (`65.3%`)\n  • 🔥 **Suceso 2 (Eje `Philadelphia 76ers`):** `Tyrese Maxey OVER 23.5 Puntos` (Proy: `25.7` | `64.1%`)\n  • 🤝 **Suceso 3 (Sinergia `Philadelphia 76ers`):** `Anfernee Simons UNDER 16.5 Pts+Reb+Ast (PRA)` (Proy: `14.0` | `70.3%`)\n  • 📡 **Suceso 4 (Persecución `Sacramento Kings`):** `Darius Acuff Jr. OVER 33.5 Pts+Reb+Ast (PRA)` (Proy: `36.8` | `68.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`32.5%`** | Cuota Est: `5.50x` | Stake: `2.1%`*",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Sacramento Kings: +9.5 pts",
+        "linea_2": "Altas / Bajas: 228.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-29 08:00:06"
+      },
+      "fecha_corta": "29 Dic",
+      "hora_partido": "9:00 PM CST",
+      "fecha_hora": "29 Dic • 9:00 PM CST",
+      "commence_utc": "2026-12-30T03:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-29",
+      "duelo": "Brooklyn Nets @ Portland Trail Blazers",
+      "pick_principal": "Ganador: Portland Trail Blazers",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "a4600bb350c0",
+      "equipo_a": "Brooklyn Nets",
+      "equipo_b": "Portland Trail Blazers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Portland Trail Blazers:** `🔴 DvP #11 Muro Defensivo (110.3 PA)` | eFG `48.6%` • 3PAr `49%` • Pintura `46p` (`⚖️ Zonas Balanceadas`)\n> **Brooklyn Nets:** `🔴 DvP #9 Muro Defensivo (109.9 PA)` | eFG `51.1%` • 3PAr `53%` • Pintura `29p` (`🎯 Lluvia 3PT Abierta`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "Brooklyn Nets +9.5",
+        "prob": 64.5
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 223.5 pts",
+        "prob": 64.3
+      },
+      "pick_3": {
+        "etiqueta": "Ganador",
+        "texto": "Portland Trail Blazers",
+        "prob": 64.0
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Brooklyn Nets @ Portland Trail Blazers",
+          "equipo": "Brooklyn Nets",
+          "jugador": "Julius Randle",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3064514.png",
+          "pick": "Julius Randle UNDER 32.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 80.2,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/10",
+          "badge_floor": "",
+          "pick_amigable": "Julius Randle Menos de 32.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Brooklyn Nets @ Portland Trail Blazers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Toumani Camara",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png",
+          "pick": "Toumani Camara UNDER 27.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 71.7,
+          "racha_l5": "🔴🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/9",
+          "badge_floor": "",
+          "pick_amigable": "Toumani Camara Menos de 27.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Brooklyn Nets @ Portland Trail Blazers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Ja Morant",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
+          "pick": "Ja Morant UNDER 21.5 Puntos",
+          "probabilidad": 71.0,
+          "racha_l5": "🟢🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Ja Morant Menos de 21.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Brooklyn Nets @ Portland Trail Blazers",
+          "equipo": "Brooklyn Nets",
+          "jugador": "Michael Porter Jr.",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278104.png",
+          "pick": "Michael Porter Jr. OVER 11.5 Rebotes",
+          "probabilidad": 58.8,
+          "racha_l5": "",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "1/1",
+          "badge_floor": "🛡️ SÓLIDO 1/1",
+          "pick_amigable": "Michael Porter Jr. Más de 11.5 Rebotes",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #7 Brooklyn Nets @ Portland Trail Blazers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Portland Trail Blazers** toma el mando del partido (`64.0%` Prob Calibrada vs `🔴 DvP #9 Muro Defensivo (109.9 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Ja Morant** y el soporte en tableros/creación de **Toumani Camara** $\\rightarrow$ **Brooklyn Nets** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Michael Porter Jr.**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Portland Trail Blazers (ML)` (`64.0%`)\n  • 🔥 **Suceso 2 (Eje `Portland Trail Blazers`):** `Ja Morant UNDER 21.5 Puntos` (Proy: `18.1` | `71.0%`)\n  • 🤝 **Suceso 3 (Sinergia `Portland Trail Blazers`):** `Toumani Camara UNDER 19.5 Puntos` (Proy: `16.3` | `76.6%`)\n  • 📡 **Suceso 4 (Persecución `Brooklyn Nets`):** `Michael Porter Jr. OVER 2.5 Triples (3PM)` (Proy: `2.8` | `54.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.0%`** | Cuota Est: `5.50x` | Stake: `1.5%`*",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Portland Trail Blazers: -7.5 pts",
+        "linea_2": "Altas / Bajas: 221.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-29 08:00:05"
+      },
+      "fecha_corta": "29 Dic",
+      "hora_partido": "9:00 PM CST",
+      "fecha_hora": "29 Dic • 9:00 PM CST",
+      "commence_utc": "2026-12-30T03:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-29",
+      "duelo": "Milwaukee Bucks @ Oklahoma City Thunder",
+      "pick_principal": "Ganador: Oklahoma City Thunder",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "0d476bbf08f8",
+      "equipo_a": "Milwaukee Bucks",
+      "equipo_b": "Oklahoma City Thunder",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Oklahoma City Thunder:** `🟡 DvP #13 Defensa Media (110.6 PA)` | eFG `58.4%` • 3PAr `34%` • Pintura `49p` (`⚖️ Zonas Balanceadas`)\n> **Milwaukee Bucks:** `🟢 DvP #37 Defensa Vulnerable (117.3 PA)` | eFG `47.7%` • 3PAr `44%` • Pintura `46p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "Oklahoma City Thunder",
+        "prob": 81.4
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 226.5 pts",
+        "prob": 60.8
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "Milwaukee Bucks +12.5",
+        "prob": 53.3
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Milwaukee Bucks @ Oklahoma City Thunder",
+          "equipo": "Oklahoma City Thunder",
+          "jugador": "Shai Gilgeous-Alexander",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+          "pick": "Shai Gilgeous-Alexander OVER 25.5 Puntos",
+          "probabilidad": 84.5,
+          "racha_l5": "🔴🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Shai Gilgeous-Alexander Más de 25.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Milwaukee Bucks @ Oklahoma City Thunder",
+          "equipo": "Milwaukee Bucks",
+          "jugador": "Gary Trent Jr.",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4277843.png",
+          "pick": "Gary Trent Jr. UNDER 3.5 Triples (3PM)",
+          "probabilidad": 67.3,
+          "racha_l5": "🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/3",
+          "badge_floor": "",
+          "pick_amigable": "Gary Trent Jr. Menos de 3.5 Triples (3PM)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Milwaukee Bucks @ Oklahoma City Thunder",
+          "equipo": "Oklahoma City Thunder",
+          "jugador": "Jared McCain",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png",
+          "pick": "Jared McCain OVER 3.5 Triples (3PM)",
+          "probabilidad": 63.8,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/9",
+          "badge_floor": "",
+          "pick_amigable": "Jared McCain Más de 3.5 Triples (3PM)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Milwaukee Bucks @ Oklahoma City Thunder",
+          "equipo": "Milwaukee Bucks",
+          "jugador": "Tyler Herro",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4395725.png",
+          "pick": "Tyler Herro OVER 2.5 Triples (3PM)",
+          "probabilidad": 63.6,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/5",
+          "badge_floor": "🛡️ SÓLIDO 4/5",
+          "pick_amigable": "Tyler Herro Más de 2.5 Triples (3PM)",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #6 Milwaukee Bucks @ Oklahoma City Thunder — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Oklahoma City Thunder** toma el mando del partido (`81.4%` Prob Calibrada vs `🟢 DvP #37 Defensa Vulnerable (117.3 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Shai Gilgeous-Alexander** y el soporte en tableros/creación de **Jared McCain** $\\rightarrow$ **Milwaukee Bucks** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Tyler Herro** *(Ajuste Blowout Tax activo en 4to cuarto)*.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Oklahoma City Thunder (ML)` (`81.4%`)\n  • 🔥 **Suceso 2 (Eje `Oklahoma City Thunder`):** `Shai Gilgeous-Alexander OVER 25.5 Puntos` (Proy: `30.8` | `84.5%`)\n  • 🤝 **Suceso 3 (Sinergia `Oklahoma City Thunder`):** `Jared McCain OVER 21.5 Puntos` (Proy: `25.4` | `79.1%`)\n  • 📡 **Suceso 4 (Persecución `Milwaukee Bucks`):** `Tyler Herro OVER 2.5 Triples (3PM)` (Proy: `3.3` | `63.6%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`50.0%`** | Cuota Est: `5.50x` | Stake: `4.7%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Milwaukee Bucks @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 25.5 Puntos (Oklahoma City Thunder) + Tyler Herro OVER 2.5 Triples (3PM) (Milwaukee Bucks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.0%` | **Stake Sugerido:** `4.7%`\n**2. [Miami Heat @ Dallas Mavericks]** `Gana Dallas Mavericks + Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA) (Dallas Mavericks) + Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA) (Miami Heat)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.9%` | **Stake Sugerido:** `3.1%`\n**3. [LA Clippers @ Indiana Pacers]** `Gana Indiana Pacers + Aaron Nesmith OVER 2.5 Triples (3PM) (Indiana Pacers) + Brook Lopez OVER 2.5 Triples (3PM) (LA Clippers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.6%` | **Stake Sugerido:** `2.7%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Oklahoma City Thunder: -12.5 pts",
+        "linea_2": "Altas / Bajas: 225.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-29 08:00:05"
+      },
+      "fecha_corta": "29 Dic",
+      "hora_partido": "7:00 PM CST",
+      "fecha_hora": "29 Dic • 7:00 PM CST",
+      "commence_utc": "2026-12-30T01:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-29",
+      "duelo": "San Antonio Spurs @ Memphis Grizzlies",
+      "pick_principal": "Ganador: San Antonio Spurs",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "ecc42552fb39",
+      "equipo_a": "San Antonio Spurs",
+      "equipo_b": "Memphis Grizzlies",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Memphis Grizzlies:** `🔴 DvP #5 Muro Defensivo (107.7 PA)` | eFG `56.3%` • 3PAr `46%` • Pintura `48p` (`🎯 Lluvia 3PT Abierta`)\n> **San Antonio Spurs:** `🔴 DvP #1 Muro Defensivo (102.3 PA)` | eFG `50.9%` • 3PAr `47%` • Pintura `38p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 218.5 pts",
+        "prob": 61.9
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "San Antonio Spurs",
+        "prob": 57.0
+      },
+      "pick_3": {
+        "etiqueta": "Hándicap",
+        "texto": "Memphis Grizzlies +3.5",
+        "prob": 54.2
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "Memphis Grizzlies",
+          "jugador": "Cameron Boozer",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5041935.png",
+          "pick": "Cameron Boozer UNDER 11.5 Puntos",
+          "probabilidad": 73.6,
+          "racha_l5": "🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/4",
+          "badge_floor": "🛡️ SÓLIDO 3/4",
+          "pick_amigable": "Cameron Boozer Menos de 11.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "San Antonio Spurs",
+          "jugador": "Dylan Harper",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
+          "pick": "Dylan Harper UNDER 5.5 Rebotes",
+          "probabilidad": 66.2,
+          "racha_l5": "🔴🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Dylan Harper Menos de 5.5 Rebotes",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "San Antonio Spurs",
+          "jugador": "Julian Champagnie",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4592479.png",
+          "pick": "Julian Champagnie UNDER 19.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 62.3,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "8/10",
+          "badge_floor": "🛡️ SÓLIDO 8/10",
+          "pick_amigable": "Julian Champagnie Menos de 19.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "Memphis Grizzlies",
+          "jugador": "Taylor Hendricks",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4684806.png",
+          "pick": "Taylor Hendricks UNDER 11.5 Puntos",
+          "probabilidad": 60.9,
+          "racha_l5": "🟢🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/6",
+          "badge_floor": "",
+          "pick_amigable": "Taylor Hendricks Menos de 11.5 Puntos",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #5 San Antonio Spurs @ Memphis Grizzlies — 🧱 Guion de Cerrojo y Reloj Lento (Posesiones Largas)",
+          "valor": "📖 **Cadena Causal:** Duelo físico de media cancha (`212.9` pts proyectados) $\\rightarrow$ Posesiones largas agotando los 24 segundos generan menor porcentaje de acierto, más rebotes en disputa para **Cedric Coward** y control de línea en **Dylan Harper**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MENOS DE (Under) 218.5 Pts` (`61.9%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `Memphis Grizzlies +3.5` (`54.2%`)\n  • 💪 **Suceso 3 (Cosecha Tableros):** `Cedric Coward OVER 5.5 Rebotes` (Proy: `5.8` | `52.2%`)\n  • 🔒 **Suceso 4 (Control Reloj):** `Dylan Harper UNDER 5.5 Rebotes` (Proy: `4.7` | `66.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`25.3%`** | Cuota Est: `5.50x` | Stake: `1.1%`*",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Memphis Grizzlies: +4.5 pts",
+        "linea_2": "Altas / Bajas: 217.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-29 08:00:05"
+      },
+      "fecha_corta": "29 Dic",
+      "hora_partido": "7:00 PM CST",
+      "fecha_hora": "29 Dic • 7:00 PM CST",
+      "commence_utc": "2026-12-30T01:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-29",
+      "duelo": "Miami Heat @ Dallas Mavericks",
+      "pick_principal": "Ganador: Dallas Mavericks",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "f35ca2d1f98a",
+      "equipo_a": "Miami Heat",
+      "equipo_b": "Dallas Mavericks",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Dallas Mavericks:** `🟡 DvP #15 Defensa Media (111.7 PA)` | eFG `59.3%` • 3PAr `36%` • Pintura `58p` (`⚖️ Zonas Balanceadas`)\n> **Miami Heat:** `🟢 DvP #43 Defensa Vulnerable (120.0 PA)` | eFG `53.0%` • 3PAr `48%` • Pintura `42p` (`🎯 Lluvia 3PT Abierta`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "Dallas Mavericks +2.5",
+        "prob": 71.2
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "Dallas Mavericks",
+        "prob": 64.5
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 230.5 pts",
+        "prob": 56.0
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Miami Heat @ Dallas Mavericks",
+          "equipo": "Dallas Mavericks",
+          "jugador": "Cooper Flagg",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
+          "pick": "Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 88.5,
+          "racha_l5": "🔴🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Cooper Flagg Más de 49.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Miami Heat @ Dallas Mavericks",
+          "equipo": "Miami Heat",
+          "jugador": "Giannis Antetokounmpo",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png",
+          "pick": "Giannis Antetokounmpo UNDER 39.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 69.4,
+          "racha_l5": "🔴🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/10",
+          "badge_floor": "",
+          "pick_amigable": "Giannis Antetokounmpo Menos de 39.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Miami Heat @ Dallas Mavericks",
+          "equipo": "Dallas Mavericks",
+          "jugador": "Morez Johnson Jr.",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4873153.png",
+          "pick": "Morez Johnson Jr. OVER 7.5 Rebotes",
+          "probabilidad": 69.1,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Morez Johnson Jr. Más de 7.5 Rebotes",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Miami Heat @ Dallas Mavericks",
+          "equipo": "Miami Heat",
+          "jugador": "Bam Adebayo",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066261.png",
+          "pick": "Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 59.7,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/10",
+          "badge_floor": "",
+          "pick_amigable": "Bam Adebayo Más de 28.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #4 Miami Heat @ Dallas Mavericks — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Dallas Mavericks** toma el mando del partido (`64.5%` Prob Calibrada vs `🟢 DvP #43 Defensa Vulnerable (120.0 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Cooper Flagg** y el soporte en tableros/creación de **Daniel Gafford** $\\rightarrow$ **Miami Heat** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Bam Adebayo**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Dallas Mavericks (ML)` (`64.5%`)\n  • 🔥 **Suceso 2 (Eje `Dallas Mavericks`):** `Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA)` (Proy: `60.0` | `88.5%`)\n  • 🤝 **Suceso 3 (Sinergia `Dallas Mavericks`):** `Daniel Gafford OVER 20.5 Pts+Reb+Ast (PRA)` (Proy: `24.4` | `74.7%`)\n  • 📡 **Suceso 4 (Persecución `Miami Heat`):** `Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA)` (Proy: `30.2` | `59.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`38.9%`** | Cuota Est: `5.50x` | Stake: `3.1%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Milwaukee Bucks @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 25.5 Puntos (Oklahoma City Thunder) + Tyler Herro OVER 2.5 Triples (3PM) (Milwaukee Bucks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.0%` | **Stake Sugerido:** `4.7%`\n**2. [Miami Heat @ Dallas Mavericks]** `Gana Dallas Mavericks + Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA) (Dallas Mavericks) + Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA) (Miami Heat)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.9%` | **Stake Sugerido:** `3.1%`\n**3. [LA Clippers @ Indiana Pacers]** `Gana Indiana Pacers + Aaron Nesmith OVER 2.5 Triples (3PM) (Indiana Pacers) + Brook Lopez OVER 2.5 Triples (3PM) (LA Clippers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.6%` | **Stake Sugerido:** `2.7%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Dallas Mavericks: +1.5 pts",
+        "linea_2": "Altas / Bajas: 233.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-29 08:00:05"
+      },
+      "fecha_corta": "29 Dic",
+      "hora_partido": "7:00 PM CST",
+      "fecha_hora": "29 Dic • 7:00 PM CST",
+      "commence_utc": "2026-12-30T01:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-29",
+      "duelo": "LA Clippers @ Indiana Pacers",
+      "pick_principal": "Ganador: Indiana Pacers",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "99582f9aef29",
+      "equipo_a": "LA Clippers",
+      "equipo_b": "Indiana Pacers",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Indiana Pacers:** `🟡 DvP #17 Defensa Media (111.9 PA)` | eFG `56.7%` • 3PAr `38%` • Pintura `48p` (`⚖️ Zonas Balanceadas`)\n> **LA Clippers:** `🟢 DvP #38 Defensa Vulnerable (117.6 PA)` | eFG `50.1%` • 3PAr `44%` • Pintura `39p` (`⚖️ Zonas Balanceadas`)\n> 🦓 Terna Neutral (`+0.6p`) | Curtis Blair, Sean Corbin, Evan Sc"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Ganador",
+        "texto": "Indiana Pacers",
+        "prob": 73.7
+      },
+      "pick_2": {
+        "etiqueta": "Hándicap",
+        "texto": "LA Clippers +9.5",
+        "prob": 52.3
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 220.5 pts",
+        "prob": 50.2
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "LA Clippers @ Indiana Pacers",
+          "equipo": "Indiana Pacers",
+          "jugador": "Aaron Nesmith",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4396909.png",
+          "pick": "Aaron Nesmith OVER 2.5 Triples (3PM)",
+          "probabilidad": 70.6,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/8",
+          "badge_floor": "🛡️ SÓLIDO 7/8",
+          "pick_amigable": "Aaron Nesmith Más de 2.5 Triples (3PM)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "LA Clippers @ Indiana Pacers",
+          "equipo": "LA Clippers",
+          "jugador": "Aaron Gordon",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png",
+          "pick": "Aaron Gordon UNDER 13.5 Puntos",
+          "probabilidad": 63.0,
+          "racha_l5": "🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/4",
+          "badge_floor": "🛡️ SÓLIDO 3/4",
+          "pick_amigable": "Aaron Gordon Menos de 13.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "LA Clippers @ Indiana Pacers",
+          "equipo": "Indiana Pacers",
+          "jugador": "Jay Huff",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065731.png",
+          "pick": "Jay Huff OVER 2.5 Triples (3PM)",
+          "probabilidad": 61.7,
+          "racha_l5": "",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/2",
+          "badge_floor": "🛡️ SÓLIDO 2/2",
+          "pick_amigable": "Jay Huff Más de 2.5 Triples (3PM)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "LA Clippers @ Indiana Pacers",
+          "equipo": "LA Clippers",
+          "jugador": "Max Strus",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065778.png",
+          "pick": "Max Strus UNDER 2.5 Triples (3PM)",
+          "probabilidad": 60.5,
+          "racha_l5": "🔴🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/9",
+          "badge_floor": "🛡️ SÓLIDO 7/9",
+          "pick_amigable": "Max Strus Menos de 2.5 Triples (3PM)",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #3 LA Clippers @ Indiana Pacers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Indiana Pacers** toma el mando del partido (`73.7%` Prob Calibrada vs `🟢 DvP #38 Defensa Vulnerable (117.6 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Aaron Nesmith** y el soporte en tableros/creación de **Ivica Zubac** $\\rightarrow$ **LA Clippers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Brook Lopez**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Indiana Pacers (ML)` (`73.7%`)\n  • 🔥 **Suceso 2 (Eje `Indiana Pacers`):** `Aaron Nesmith OVER 2.5 Triples (3PM)` (Proy: `3.6` | `70.6%`)\n  • 🤝 **Suceso 3 (Sinergia `Indiana Pacers`):** `Ivica Zubac OVER 23.5 Pts+Reb+Ast (PRA)` (Proy: `25.7` | `63.2%`)\n  • 📡 **Suceso 4 (Persecución `LA Clippers`):** `Brook Lopez OVER 2.5 Triples (3PM)` (Proy: `3.2` | `61.8%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`36.6%`** | Cuota Est: `5.50x` | Stake: `2.7%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Milwaukee Bucks @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 25.5 Puntos (Oklahoma City Thunder) + Tyler Herro OVER 2.5 Triples (3PM) (Milwaukee Bucks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.0%` | **Stake Sugerido:** `4.7%`\n**2. [Miami Heat @ Dallas Mavericks]** `Gana Dallas Mavericks + Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA) (Dallas Mavericks) + Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA) (Miami Heat)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.9%` | **Stake Sugerido:** `3.1%`\n**3. [LA Clippers @ Indiana Pacers]** `Gana Indiana Pacers + Aaron Nesmith OVER 2.5 Triples (3PM) (Indiana Pacers) + Brook Lopez OVER 2.5 Triples (3PM) (LA Clippers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.6%` | **Stake Sugerido:** `2.7%`",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Indiana Pacers: -7.5 pts",
+        "linea_2": "Altas / Bajas: 224.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-29 08:00:05"
+      },
+      "fecha_corta": "29 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "29 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-30T00:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-29",
+      "duelo": "Orlando Magic @ Charlotte Hornets",
+      "pick_principal": "Ganador: Orlando Magic",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "7f1c71068551",
+      "equipo_a": "Orlando Magic",
+      "equipo_b": "Charlotte Hornets",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Charlotte Hornets:** `🔴 DvP #10 Muro Defensivo (109.9 PA)` | eFG `59.4%` • 3PAr `45%` • Pintura `40p` (`⚖️ Zonas Balanceadas`)\n> **Orlando Magic:** `🔴 DvP #2 Muro Defensivo (105.7 PA)` | eFG `54.1%` • 3PAr `51%` • Pintura `40p` (`🎯 Lluvia 3PT Abierta`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "Orlando Magic +1.5",
+        "prob": 56.5
+      },
+      "pick_2": {
+        "etiqueta": "Ganador",
+        "texto": "Orlando Magic",
+        "prob": 52.3
+      },
+      "pick_3": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Más de 204.5 pts",
+        "prob": 50.3
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Orlando Magic @ Charlotte Hornets",
+          "equipo": "Orlando Magic",
+          "jugador": "Desmond Bane",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
+          "pick": "Desmond Bane OVER 27.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 73.9,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/10",
+          "badge_floor": "",
+          "pick_amigable": "Desmond Bane Más de 27.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Orlando Magic @ Charlotte Hornets",
+          "equipo": "Charlotte Hornets",
+          "jugador": "Grant Williams",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066218.png",
+          "pick": "Grant Williams UNDER 16.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 72.5,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Grant Williams Menos de 16.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Orlando Magic @ Charlotte Hornets",
+          "equipo": "Orlando Magic",
+          "jugador": "Tristan da Silva",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png",
+          "pick": "Tristan da Silva OVER 17.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 70.2,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/10",
+          "badge_floor": "",
+          "pick_amigable": "Tristan da Silva Más de 17.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Orlando Magic @ Charlotte Hornets",
+          "equipo": "Charlotte Hornets",
+          "jugador": "Brandon Miller",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4433287.png",
+          "pick": "Brandon Miller UNDER 4.5 Asistencias",
+          "probabilidad": 70.0,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "8/10",
+          "badge_floor": "🛡️ SÓLIDO 8/10",
+          "pick_amigable": "Brandon Miller Menos de 4.5 Asistencias",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #2 Orlando Magic @ Charlotte Hornets — 🧱 Guion de Cerrojo y Reloj Lento (Posesiones Largas)",
+          "valor": "📖 **Cadena Causal:** Duelo físico de media cancha (`204.6` pts proyectados) $\\rightarrow$ Posesiones largas agotando los 24 segundos generan menor porcentaje de acierto, más rebotes en disputa para **Jalen Suggs** y control de línea en **Anthony Black**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MÁS DE (Over) 204.5 Pts` (`50.3%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `Orlando Magic +1.5` (`56.5%`)\n  • 💪 **Suceso 3 (Cosecha Tableros):** `Jalen Suggs OVER 4.5 Rebotes` (Proy: `5.6` | `65.7%`)\n  • 🔒 **Suceso 4 (Control Reloj):** `Anthony Black UNDER 4.5 Asistencias` (Proy: `4.4` | `55.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`18.0%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Charlotte Hornets: -1.5 pts",
+        "linea_2": "Altas / Bajas: 204.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-29 08:00:05"
+      },
+      "fecha_corta": "29 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "29 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-30T00:00:00Z"
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-29",
+      "duelo": "Chicago Bulls @ Atlanta Hawks",
+      "pick_principal": "Ganador: Atlanta Hawks",
+      "cuota": 1.91,
+      "estado": "Pendiente",
+      "ganancia": 0.0,
+      "id": "2e60b35c1000",
+      "equipo_a": "Chicago Bulls",
+      "equipo_b": "Atlanta Hawks",
+      "separador": "@",
+      "logo_a": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+      "logo_b": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+      "contexto": [
+        {
+          "titulo": "🛡️ Four Factors, Zonas de Tiro & Terna Arbitral",
+          "valor": "> **Atlanta Hawks:** `🟡 DvP #19 Defensa Media (112.1 PA)` | eFG `52.2%` • 3PAr `44%` • Pintura `50p` (`⚖️ Zonas Balanceadas`)\n> **Chicago Bulls:** `🟢 DvP #40 Defensa Vulnerable (117.7 PA)` | eFG `56.5%` • 3PAr `38%` • Pintura `53p` (`🧱 Muro en Aro Rival`)\n> 🦓 Terna por confirmar (Estándar)"
+        }
+      ],
+      "pick_1": {
+        "etiqueta": "Hándicap",
+        "texto": "Chicago Bulls +5.5",
+        "prob": 60.6
+      },
+      "pick_2": {
+        "etiqueta": "Altas / Bajas",
+        "texto": "Menos de 233.5 pts",
+        "prob": 59.2
+      },
+      "pick_3": {
+        "etiqueta": "Ganador",
+        "texto": "Atlanta Hawks",
+        "prob": 56.0
+      },
+      "rankeado_real": true,
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Chicago Bulls @ Atlanta Hawks",
+          "equipo": "Atlanta Hawks",
+          "jugador": "Onyeka Okongwu",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431680.png",
+          "pick": "Onyeka Okongwu OVER 17.5 Puntos",
+          "probabilidad": 82.4,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/9",
+          "badge_floor": "",
+          "pick_amigable": "Onyeka Okongwu Más de 17.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Chicago Bulls @ Atlanta Hawks",
+          "equipo": "Atlanta Hawks",
+          "jugador": "Jalen Wilson",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431714.png",
+          "pick": "Jalen Wilson OVER 20.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 75.2,
+          "racha_l5": "",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "1/1",
+          "badge_floor": "🛡️ SÓLIDO 1/1",
+          "pick_amigable": "Jalen Wilson Más de 20.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Chicago Bulls @ Atlanta Hawks",
+          "equipo": "Chicago Bulls",
+          "jugador": "Matas Buzelis",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4711294.png",
+          "pick": "Matas Buzelis OVER 1.5 Triples (3PM)",
+          "probabilidad": 64.7,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/9",
+          "badge_floor": "🛡️ SÓLIDO 7/9",
+          "pick_amigable": "Matas Buzelis Más de 1.5 Triples (3PM)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Chicago Bulls @ Atlanta Hawks",
+          "equipo": "Chicago Bulls",
+          "jugador": "Josh Giddey",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png",
+          "pick": "Josh Giddey OVER 6.5 Rebotes",
+          "probabilidad": 59.7,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/9",
+          "badge_floor": "🛡️ SÓLIDO 7/9",
+          "pick_amigable": "Josh Giddey Más de 6.5 Rebotes",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #1 Chicago Bulls @ Atlanta Hawks — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Atlanta Hawks** toma el mando del partido (`56.0%` Prob Calibrada vs `🟢 DvP #40 Defensa Vulnerable (117.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Onyeka Okongwu** y el soporte en tableros/creación de **Jalen Wilson** $\\rightarrow$ **Chicago Bulls** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Matas Buzelis**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Atlanta Hawks (ML)` (`56.0%`)\n  • 🔥 **Suceso 2 (Eje `Atlanta Hawks`):** `Onyeka Okongwu OVER 17.5 Puntos` (Proy: `22.3` | `82.4%`)\n  • 🤝 **Suceso 3 (Sinergia `Atlanta Hawks`):** `Jalen Wilson OVER 20.5 Pts+Reb+Ast (PRA)` (Proy: `24.0` | `75.2%`)\n  • 📡 **Suceso 4 (Persecución `Chicago Bulls`):** `Matas Buzelis OVER 1.5 Triples (3PM)` (Proy: `2.2` | `64.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`34.0%`** | Cuota Est: `5.50x` | Stake: `2.4%`*",
+          "deporte": "NBA"
+        }
+      ],
+      "apertura_ref": {
+        "linea_1": "Hándicap Atlanta Hawks: -5.5 pts",
+        "linea_2": "Altas / Bajas: 233.5 pts",
+        "casino": "Draft Kings (Respaldo ESPN)",
+        "captura": "2026-12-29 08:00:05"
+      },
+      "fecha_corta": "29 Dic",
+      "hora_partido": "6:00 PM CST",
+      "fecha_hora": "29 Dic • 6:00 PM CST",
+      "commence_utc": "2026-12-30T00:00:00Z"
+    },
     {
       "deporte": "NHL",
       "liga": "NHL",
@@ -2507,8 +4297,83 @@
       "linea_2": "Altas / Bajas: 233.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-29 08:00:05",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Chicago Bulls @ Atlanta Hawks",
+          "equipo": "Atlanta Hawks",
+          "jugador": "Onyeka Okongwu",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431680.png",
+          "pick": "Onyeka Okongwu OVER 17.5 Puntos",
+          "probabilidad": 82.4,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/9",
+          "badge_floor": "",
+          "pick_amigable": "Onyeka Okongwu Más de 17.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Chicago Bulls @ Atlanta Hawks",
+          "equipo": "Atlanta Hawks",
+          "jugador": "Jalen Wilson",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431714.png",
+          "pick": "Jalen Wilson OVER 20.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 75.2,
+          "racha_l5": "",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "1/1",
+          "badge_floor": "🛡️ SÓLIDO 1/1",
+          "pick_amigable": "Jalen Wilson Más de 20.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Chicago Bulls @ Atlanta Hawks",
+          "equipo": "Chicago Bulls",
+          "jugador": "Matas Buzelis",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4711294.png",
+          "pick": "Matas Buzelis OVER 1.5 Triples (3PM)",
+          "probabilidad": 64.7,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/9",
+          "badge_floor": "🛡️ SÓLIDO 7/9",
+          "pick_amigable": "Matas Buzelis Más de 1.5 Triples (3PM)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Chicago Bulls @ Atlanta Hawks",
+          "equipo": "Chicago Bulls",
+          "jugador": "Josh Giddey",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png",
+          "pick": "Josh Giddey OVER 6.5 Rebotes",
+          "probabilidad": 59.7,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/9",
+          "badge_floor": "🛡️ SÓLIDO 7/9",
+          "pick_amigable": "Josh Giddey Más de 6.5 Rebotes",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #1 Chicago Bulls @ Atlanta Hawks — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Atlanta Hawks** toma el mando del partido (`56.0%` Prob Calibrada vs `🟢 DvP #40 Defensa Vulnerable (117.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Onyeka Okongwu** y el soporte en tableros/creación de **Jalen Wilson** $\\rightarrow$ **Chicago Bulls** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Matas Buzelis**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Atlanta Hawks (ML)` (`56.0%`)\n  • 🔥 **Suceso 2 (Eje `Atlanta Hawks`):** `Onyeka Okongwu OVER 17.5 Puntos` (Proy: `22.3` | `82.4%`)\n  • 🤝 **Suceso 3 (Sinergia `Atlanta Hawks`):** `Jalen Wilson OVER 20.5 Pts+Reb+Ast (PRA)` (Proy: `24.0` | `75.2%`)\n  • 📡 **Suceso 4 (Persecución `Chicago Bulls`):** `Matas Buzelis OVER 1.5 Triples (3PM)` (Proy: `2.2` | `64.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`34.0%`** | Cuota Est: `5.50x` | Stake: `2.4%`*",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "29 Dic",
       "hora_partido": "6:00 PM CST",
@@ -2530,8 +4395,83 @@
       "linea_2": "Altas / Bajas: 204.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-29 08:00:05",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Orlando Magic @ Charlotte Hornets",
+          "equipo": "Orlando Magic",
+          "jugador": "Desmond Bane",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
+          "pick": "Desmond Bane OVER 27.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 73.9,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/10",
+          "badge_floor": "",
+          "pick_amigable": "Desmond Bane Más de 27.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Orlando Magic @ Charlotte Hornets",
+          "equipo": "Charlotte Hornets",
+          "jugador": "Grant Williams",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066218.png",
+          "pick": "Grant Williams UNDER 16.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 72.5,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Grant Williams Menos de 16.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Orlando Magic @ Charlotte Hornets",
+          "equipo": "Orlando Magic",
+          "jugador": "Tristan da Silva",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png",
+          "pick": "Tristan da Silva OVER 17.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 70.2,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/10",
+          "badge_floor": "",
+          "pick_amigable": "Tristan da Silva Más de 17.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Orlando Magic @ Charlotte Hornets",
+          "equipo": "Charlotte Hornets",
+          "jugador": "Brandon Miller",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4433287.png",
+          "pick": "Brandon Miller UNDER 4.5 Asistencias",
+          "probabilidad": 70.0,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "8/10",
+          "badge_floor": "🛡️ SÓLIDO 8/10",
+          "pick_amigable": "Brandon Miller Menos de 4.5 Asistencias",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #2 Orlando Magic @ Charlotte Hornets — 🧱 Guion de Cerrojo y Reloj Lento (Posesiones Largas)",
+          "valor": "📖 **Cadena Causal:** Duelo físico de media cancha (`204.6` pts proyectados) $\\rightarrow$ Posesiones largas agotando los 24 segundos generan menor porcentaje de acierto, más rebotes en disputa para **Jalen Suggs** y control de línea en **Anthony Black**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MÁS DE (Over) 204.5 Pts` (`50.3%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `Orlando Magic +1.5` (`56.5%`)\n  • 💪 **Suceso 3 (Cosecha Tableros):** `Jalen Suggs OVER 4.5 Rebotes` (Proy: `5.6` | `65.7%`)\n  • 🔒 **Suceso 4 (Control Reloj):** `Anthony Black UNDER 4.5 Asistencias` (Proy: `4.4` | `55.5%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`18.0%`** | Cuota Est: `5.50x` | Stake: `0.8%`*",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "29 Dic",
       "hora_partido": "6:00 PM CST",
@@ -2553,8 +4493,88 @@
       "linea_2": "Altas / Bajas: 224.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-29 08:00:05",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "LA Clippers @ Indiana Pacers",
+          "equipo": "Indiana Pacers",
+          "jugador": "Aaron Nesmith",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4396909.png",
+          "pick": "Aaron Nesmith OVER 2.5 Triples (3PM)",
+          "probabilidad": 70.6,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/8",
+          "badge_floor": "🛡️ SÓLIDO 7/8",
+          "pick_amigable": "Aaron Nesmith Más de 2.5 Triples (3PM)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "LA Clippers @ Indiana Pacers",
+          "equipo": "LA Clippers",
+          "jugador": "Aaron Gordon",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png",
+          "pick": "Aaron Gordon UNDER 13.5 Puntos",
+          "probabilidad": 63.0,
+          "racha_l5": "🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/4",
+          "badge_floor": "🛡️ SÓLIDO 3/4",
+          "pick_amigable": "Aaron Gordon Menos de 13.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "LA Clippers @ Indiana Pacers",
+          "equipo": "Indiana Pacers",
+          "jugador": "Jay Huff",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065731.png",
+          "pick": "Jay Huff OVER 2.5 Triples (3PM)",
+          "probabilidad": 61.7,
+          "racha_l5": "",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/2",
+          "badge_floor": "🛡️ SÓLIDO 2/2",
+          "pick_amigable": "Jay Huff Más de 2.5 Triples (3PM)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "LA Clippers @ Indiana Pacers",
+          "equipo": "LA Clippers",
+          "jugador": "Max Strus",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065778.png",
+          "pick": "Max Strus UNDER 2.5 Triples (3PM)",
+          "probabilidad": 60.5,
+          "racha_l5": "🔴🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/9",
+          "badge_floor": "🛡️ SÓLIDO 7/9",
+          "pick_amigable": "Max Strus Menos de 2.5 Triples (3PM)",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #3 LA Clippers @ Indiana Pacers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Indiana Pacers** toma el mando del partido (`73.7%` Prob Calibrada vs `🟢 DvP #38 Defensa Vulnerable (117.6 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Aaron Nesmith** y el soporte en tableros/creación de **Ivica Zubac** $\\rightarrow$ **LA Clippers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Brook Lopez**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Indiana Pacers (ML)` (`73.7%`)\n  • 🔥 **Suceso 2 (Eje `Indiana Pacers`):** `Aaron Nesmith OVER 2.5 Triples (3PM)` (Proy: `3.6` | `70.6%`)\n  • 🤝 **Suceso 3 (Sinergia `Indiana Pacers`):** `Ivica Zubac OVER 23.5 Pts+Reb+Ast (PRA)` (Proy: `25.7` | `63.2%`)\n  • 📡 **Suceso 4 (Persecución `LA Clippers`):** `Brook Lopez OVER 2.5 Triples (3PM)` (Proy: `3.2` | `61.8%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`36.6%`** | Cuota Est: `5.50x` | Stake: `2.7%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Milwaukee Bucks @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 25.5 Puntos (Oklahoma City Thunder) + Tyler Herro OVER 2.5 Triples (3PM) (Milwaukee Bucks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.0%` | **Stake Sugerido:** `4.7%`\n**2. [Miami Heat @ Dallas Mavericks]** `Gana Dallas Mavericks + Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA) (Dallas Mavericks) + Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA) (Miami Heat)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.9%` | **Stake Sugerido:** `3.1%`\n**3. [LA Clippers @ Indiana Pacers]** `Gana Indiana Pacers + Aaron Nesmith OVER 2.5 Triples (3PM) (Indiana Pacers) + Brook Lopez OVER 2.5 Triples (3PM) (LA Clippers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.6%` | **Stake Sugerido:** `2.7%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "29 Dic",
       "hora_partido": "6:00 PM CST",
@@ -2576,8 +4596,88 @@
       "linea_2": "Altas / Bajas: 233.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-29 08:00:05",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Miami Heat @ Dallas Mavericks",
+          "equipo": "Dallas Mavericks",
+          "jugador": "Cooper Flagg",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
+          "pick": "Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 88.5,
+          "racha_l5": "🔴🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Cooper Flagg Más de 49.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Miami Heat @ Dallas Mavericks",
+          "equipo": "Miami Heat",
+          "jugador": "Giannis Antetokounmpo",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png",
+          "pick": "Giannis Antetokounmpo UNDER 39.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 69.4,
+          "racha_l5": "🔴🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/10",
+          "badge_floor": "",
+          "pick_amigable": "Giannis Antetokounmpo Menos de 39.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Miami Heat @ Dallas Mavericks",
+          "equipo": "Dallas Mavericks",
+          "jugador": "Morez Johnson Jr.",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4873153.png",
+          "pick": "Morez Johnson Jr. OVER 7.5 Rebotes",
+          "probabilidad": 69.1,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/7",
+          "badge_floor": "",
+          "pick_amigable": "Morez Johnson Jr. Más de 7.5 Rebotes",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Miami Heat @ Dallas Mavericks",
+          "equipo": "Miami Heat",
+          "jugador": "Bam Adebayo",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066261.png",
+          "pick": "Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 59.7,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/10",
+          "badge_floor": "",
+          "pick_amigable": "Bam Adebayo Más de 28.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #4 Miami Heat @ Dallas Mavericks — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Dallas Mavericks** toma el mando del partido (`64.5%` Prob Calibrada vs `🟢 DvP #43 Defensa Vulnerable (120.0 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Cooper Flagg** y el soporte en tableros/creación de **Daniel Gafford** $\\rightarrow$ **Miami Heat** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Bam Adebayo**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Dallas Mavericks (ML)` (`64.5%`)\n  • 🔥 **Suceso 2 (Eje `Dallas Mavericks`):** `Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA)` (Proy: `60.0` | `88.5%`)\n  • 🤝 **Suceso 3 (Sinergia `Dallas Mavericks`):** `Daniel Gafford OVER 20.5 Pts+Reb+Ast (PRA)` (Proy: `24.4` | `74.7%`)\n  • 📡 **Suceso 4 (Persecución `Miami Heat`):** `Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA)` (Proy: `30.2` | `59.7%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`38.9%`** | Cuota Est: `5.50x` | Stake: `3.1%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Milwaukee Bucks @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 25.5 Puntos (Oklahoma City Thunder) + Tyler Herro OVER 2.5 Triples (3PM) (Milwaukee Bucks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.0%` | **Stake Sugerido:** `4.7%`\n**2. [Miami Heat @ Dallas Mavericks]** `Gana Dallas Mavericks + Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA) (Dallas Mavericks) + Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA) (Miami Heat)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.9%` | **Stake Sugerido:** `3.1%`\n**3. [LA Clippers @ Indiana Pacers]** `Gana Indiana Pacers + Aaron Nesmith OVER 2.5 Triples (3PM) (Indiana Pacers) + Brook Lopez OVER 2.5 Triples (3PM) (LA Clippers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.6%` | **Stake Sugerido:** `2.7%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "29 Dic",
       "hora_partido": "7:00 PM CST",
@@ -2599,8 +4699,83 @@
       "linea_2": "Altas / Bajas: 217.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-29 08:00:05",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "Memphis Grizzlies",
+          "jugador": "Cameron Boozer",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5041935.png",
+          "pick": "Cameron Boozer UNDER 11.5 Puntos",
+          "probabilidad": 73.6,
+          "racha_l5": "🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/4",
+          "badge_floor": "🛡️ SÓLIDO 3/4",
+          "pick_amigable": "Cameron Boozer Menos de 11.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "San Antonio Spurs",
+          "jugador": "Dylan Harper",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
+          "pick": "Dylan Harper UNDER 5.5 Rebotes",
+          "probabilidad": 66.2,
+          "racha_l5": "🔴🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Dylan Harper Menos de 5.5 Rebotes",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "San Antonio Spurs",
+          "jugador": "Julian Champagnie",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4592479.png",
+          "pick": "Julian Champagnie UNDER 19.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 62.3,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "8/10",
+          "badge_floor": "🛡️ SÓLIDO 8/10",
+          "pick_amigable": "Julian Champagnie Menos de 19.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "San Antonio Spurs @ Memphis Grizzlies",
+          "equipo": "Memphis Grizzlies",
+          "jugador": "Taylor Hendricks",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4684806.png",
+          "pick": "Taylor Hendricks UNDER 11.5 Puntos",
+          "probabilidad": 60.9,
+          "racha_l5": "🟢🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/6",
+          "badge_floor": "",
+          "pick_amigable": "Taylor Hendricks Menos de 11.5 Puntos",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #5 San Antonio Spurs @ Memphis Grizzlies — 🧱 Guion de Cerrojo y Reloj Lento (Posesiones Largas)",
+          "valor": "📖 **Cadena Causal:** Duelo físico de media cancha (`212.9` pts proyectados) $\\rightarrow$ Posesiones largas agotando los 24 segundos generan menor porcentaje de acierto, más rebotes en disputa para **Cedric Coward** y control de línea en **Dylan Harper**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🛡️ **Suceso 1 (Cerrojo):** `MENOS DE (Under) 218.5 Pts` (`61.9%`)\n  • ⚖️ **Suceso 2 (Trinchera):** `Memphis Grizzlies +3.5` (`54.2%`)\n  • 💪 **Suceso 3 (Cosecha Tableros):** `Cedric Coward OVER 5.5 Rebotes` (Proy: `5.8` | `52.2%`)\n  • 🔒 **Suceso 4 (Control Reloj):** `Dylan Harper UNDER 5.5 Rebotes` (Proy: `4.7` | `66.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`25.3%`** | Cuota Est: `5.50x` | Stake: `1.1%`*",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "29 Dic",
       "hora_partido": "7:00 PM CST",
@@ -2622,8 +4797,88 @@
       "linea_2": "Altas / Bajas: 225.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-29 08:00:05",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Milwaukee Bucks @ Oklahoma City Thunder",
+          "equipo": "Oklahoma City Thunder",
+          "jugador": "Shai Gilgeous-Alexander",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+          "pick": "Shai Gilgeous-Alexander OVER 25.5 Puntos",
+          "probabilidad": 84.5,
+          "racha_l5": "🔴🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/8",
+          "badge_floor": "",
+          "pick_amigable": "Shai Gilgeous-Alexander Más de 25.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Milwaukee Bucks @ Oklahoma City Thunder",
+          "equipo": "Milwaukee Bucks",
+          "jugador": "Gary Trent Jr.",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4277843.png",
+          "pick": "Gary Trent Jr. UNDER 3.5 Triples (3PM)",
+          "probabilidad": 67.3,
+          "racha_l5": "🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "2/3",
+          "badge_floor": "",
+          "pick_amigable": "Gary Trent Jr. Menos de 3.5 Triples (3PM)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Milwaukee Bucks @ Oklahoma City Thunder",
+          "equipo": "Oklahoma City Thunder",
+          "jugador": "Jared McCain",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png",
+          "pick": "Jared McCain OVER 3.5 Triples (3PM)",
+          "probabilidad": 63.8,
+          "racha_l5": "🟢🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/9",
+          "badge_floor": "",
+          "pick_amigable": "Jared McCain Más de 3.5 Triples (3PM)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Milwaukee Bucks @ Oklahoma City Thunder",
+          "equipo": "Milwaukee Bucks",
+          "jugador": "Tyler Herro",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4395725.png",
+          "pick": "Tyler Herro OVER 2.5 Triples (3PM)",
+          "probabilidad": 63.6,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/5",
+          "badge_floor": "🛡️ SÓLIDO 4/5",
+          "pick_amigable": "Tyler Herro Más de 2.5 Triples (3PM)",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #6 Milwaukee Bucks @ Oklahoma City Thunder — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Oklahoma City Thunder** toma el mando del partido (`81.4%` Prob Calibrada vs `🟢 DvP #37 Defensa Vulnerable (117.3 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Shai Gilgeous-Alexander** y el soporte en tableros/creación de **Jared McCain** $\\rightarrow$ **Milwaukee Bucks** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Tyler Herro** *(Ajuste Blowout Tax activo en 4to cuarto)*.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Oklahoma City Thunder (ML)` (`81.4%`)\n  • 🔥 **Suceso 2 (Eje `Oklahoma City Thunder`):** `Shai Gilgeous-Alexander OVER 25.5 Puntos` (Proy: `30.8` | `84.5%`)\n  • 🤝 **Suceso 3 (Sinergia `Oklahoma City Thunder`):** `Jared McCain OVER 21.5 Puntos` (Proy: `25.4` | `79.1%`)\n  • 📡 **Suceso 4 (Persecución `Milwaukee Bucks`):** `Tyler Herro OVER 2.5 Triples (3PM)` (Proy: `3.3` | `63.6%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`50.0%`** | Cuota Est: `5.50x` | Stake: `4.7%`*",
+          "deporte": "NBA"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DE LA NOCHE (SWEET SPOT DRAFTEA / SGP)",
+          "valor": "**1. [Milwaukee Bucks @ Oklahoma City Thunder]** `Gana Oklahoma City Thunder + Shai Gilgeous-Alexander OVER 25.5 Puntos (Oklahoma City Thunder) + Tyler Herro OVER 2.5 Triples (3PM) (Milwaukee Bucks)`\n   └ 🎯 **Prob. SGP Correlacionada:** `50.0%` | **Stake Sugerido:** `4.7%`\n**2. [Miami Heat @ Dallas Mavericks]** `Gana Dallas Mavericks + Cooper Flagg OVER 49.5 Pts+Reb+Ast (PRA) (Dallas Mavericks) + Bam Adebayo OVER 28.5 Pts+Reb+Ast (PRA) (Miami Heat)`\n   └ 🎯 **Prob. SGP Correlacionada:** `38.9%` | **Stake Sugerido:** `3.1%`\n**3. [LA Clippers @ Indiana Pacers]** `Gana Indiana Pacers + Aaron Nesmith OVER 2.5 Triples (3PM) (Indiana Pacers) + Brook Lopez OVER 2.5 Triples (3PM) (LA Clippers)`\n   └ 🎯 **Prob. SGP Correlacionada:** `36.6%` | **Stake Sugerido:** `2.7%`",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "29 Dic",
       "hora_partido": "7:00 PM CST",
@@ -2645,8 +4900,83 @@
       "linea_2": "Altas / Bajas: 221.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-29 08:00:05",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Brooklyn Nets @ Portland Trail Blazers",
+          "equipo": "Brooklyn Nets",
+          "jugador": "Julius Randle",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3064514.png",
+          "pick": "Julius Randle UNDER 32.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 80.2,
+          "racha_l5": "🟢🟢🔴🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "3/10",
+          "badge_floor": "",
+          "pick_amigable": "Julius Randle Menos de 32.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Brooklyn Nets @ Portland Trail Blazers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Toumani Camara",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png",
+          "pick": "Toumani Camara UNDER 27.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 71.7,
+          "racha_l5": "🔴🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/9",
+          "badge_floor": "",
+          "pick_amigable": "Toumani Camara Menos de 27.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Brooklyn Nets @ Portland Trail Blazers",
+          "equipo": "Portland Trail Blazers",
+          "jugador": "Ja Morant",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
+          "pick": "Ja Morant UNDER 21.5 Puntos",
+          "probabilidad": 71.0,
+          "racha_l5": "🟢🔴🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Ja Morant Menos de 21.5 Puntos",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Brooklyn Nets @ Portland Trail Blazers",
+          "equipo": "Brooklyn Nets",
+          "jugador": "Michael Porter Jr.",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4278104.png",
+          "pick": "Michael Porter Jr. OVER 11.5 Rebotes",
+          "probabilidad": 58.8,
+          "racha_l5": "",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "1/1",
+          "badge_floor": "🛡️ SÓLIDO 1/1",
+          "pick_amigable": "Michael Porter Jr. Más de 11.5 Rebotes",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #7 Brooklyn Nets @ Portland Trail Blazers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Portland Trail Blazers** toma el mando del partido (`64.0%` Prob Calibrada vs `🔴 DvP #9 Muro Defensivo (109.9 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Ja Morant** y el soporte en tableros/creación de **Toumani Camara** $\\rightarrow$ **Brooklyn Nets** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Michael Porter Jr.**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Portland Trail Blazers (ML)` (`64.0%`)\n  • 🔥 **Suceso 2 (Eje `Portland Trail Blazers`):** `Ja Morant UNDER 21.5 Puntos` (Proy: `18.1` | `71.0%`)\n  • 🤝 **Suceso 3 (Sinergia `Portland Trail Blazers`):** `Toumani Camara UNDER 19.5 Puntos` (Proy: `16.3` | `76.6%`)\n  • 📡 **Suceso 4 (Persecución `Brooklyn Nets`):** `Michael Porter Jr. OVER 2.5 Triples (3PM)` (Proy: `2.8` | `54.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.0%`** | Cuota Est: `5.50x` | Stake: `1.5%`*",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "29 Dic",
       "hora_partido": "9:00 PM CST",
@@ -2668,8 +4998,83 @@
       "linea_2": "Altas / Bajas: 228.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-29 08:00:06",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Philadelphia 76ers @ Sacramento Kings",
+          "equipo": "Philadelphia 76ers",
+          "jugador": "Anfernee Simons",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4351851.png",
+          "pick": "Anfernee Simons UNDER 16.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 70.3,
+          "racha_l5": "🟢🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/6",
+          "badge_floor": "🛡️ SÓLIDO 5/6",
+          "pick_amigable": "Anfernee Simons Menos de 16.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Philadelphia 76ers @ Sacramento Kings",
+          "equipo": "Sacramento Kings",
+          "jugador": "Darius Acuff Jr.",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5142620.png",
+          "pick": "Darius Acuff Jr. OVER 33.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 68.1,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Darius Acuff Jr. Más de 33.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Philadelphia 76ers @ Sacramento Kings",
+          "equipo": "Sacramento Kings",
+          "jugador": "De'Andre Hunter",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png",
+          "pick": "De'Andre Hunter OVER 18.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 63.1,
+          "racha_l5": "🟢🟢🟢🔴🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "De'Andre Hunter Más de 18.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Philadelphia 76ers @ Sacramento Kings",
+          "equipo": "Philadelphia 76ers",
+          "jugador": "VJ Edgecombe",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/5124612.png",
+          "pick": "VJ Edgecombe OVER 3.5 Asistencias",
+          "probabilidad": 54.1,
+          "racha_l5": "🟢🟢🔴🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "VJ Edgecombe Más de 3.5 Asistencias",
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #8 Philadelphia 76ers @ Sacramento Kings — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Philadelphia 76ers** toma el mando del partido (`65.3%` Prob Calibrada vs `🟢 DvP #42 Defensa Vulnerable (119.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Tyrese Maxey** y el soporte en tableros/creación de **Anfernee Simons** $\\rightarrow$ **Sacramento Kings** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Darius Acuff Jr.**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Philadelphia 76ers (ML)` (`65.3%`)\n  • 🔥 **Suceso 2 (Eje `Philadelphia 76ers`):** `Tyrese Maxey OVER 23.5 Puntos` (Proy: `25.7` | `64.1%`)\n  • 🤝 **Suceso 3 (Sinergia `Philadelphia 76ers`):** `Anfernee Simons UNDER 16.5 Pts+Reb+Ast (PRA)` (Proy: `14.0` | `70.3%`)\n  • 📡 **Suceso 4 (Persecución `Sacramento Kings`):** `Darius Acuff Jr. OVER 33.5 Pts+Reb+Ast (PRA)` (Proy: `36.8` | `68.1%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`32.5%`** | Cuota Est: `5.50x` | Stake: `2.1%`*",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "29 Dic",
       "hora_partido": "9:00 PM CST",
@@ -2691,8 +5096,83 @@
       "linea_2": "Altas / Bajas: 226.5 pts",
       "casino": "Draft Kings (Respaldo ESPN)",
       "captura": "2026-12-29 08:00:06",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "NBA",
+          "partido": "Houston Rockets @ Los Angeles Lakers",
+          "equipo": "Houston Rockets",
+          "jugador": "Alperen Sengun",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png",
+          "pick": "Alperen Sengun OVER 37.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 71.9,
+          "racha_l5": "🔴🔴🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "4/7",
+          "badge_floor": "",
+          "pick_amigable": "Alperen Sengun Más de 37.5 Pts+Reb+Ast (PRA)",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Houston Rockets @ Los Angeles Lakers",
+          "equipo": "Los Angeles Lakers",
+          "jugador": "Austin Reaves",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4066457.png",
+          "pick": "Austin Reaves UNDER 2.5 Triples (3PM)",
+          "probabilidad": 68.6,
+          "racha_l5": "🔴🟢🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "5/9",
+          "badge_floor": "",
+          "pick_amigable": "Austin Reaves Menos de 2.5 Triples (3PM)",
+          "lado": "B"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Houston Rockets @ Los Angeles Lakers",
+          "equipo": "Houston Rockets",
+          "jugador": "Kevin Durant",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/3202.png",
+          "pick": "Kevin Durant OVER 19.5 Puntos",
+          "probabilidad": 64.9,
+          "racha_l5": "🟢🔴🟢🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "6/8",
+          "badge_floor": "🛡️ SÓLIDO 6/8",
+          "pick_amigable": "Kevin Durant Más de 19.5 Puntos",
+          "lado": "A"
+        },
+        {
+          "deporte": "NBA",
+          "partido": "Houston Rockets @ Los Angeles Lakers",
+          "equipo": "Los Angeles Lakers",
+          "jugador": "Walker Kessler",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/nba/players/full/4433136.png",
+          "pick": "Walker Kessler OVER 21.5 Pts+Reb+Ast (PRA)",
+          "probabilidad": 53.6,
+          "racha_l5": "🟢🟢🔴🟢🔴",
+          "es_true_floor": false,
+          "cuota_real": 1.87,
+          "ratio_l10": "7/9",
+          "badge_floor": "🛡️ SÓLIDO 7/9",
+          "pick_amigable": "Walker Kessler Más de 21.5 Pts+Reb+Ast (PRA)",
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "🏀 #9 Houston Rockets @ Los Angeles Lakers — ⏱️ Guion de Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Houston Rockets** toma el mando del partido (`64.1%` Prob Calibrada vs `🟢 DvP #32 Defensa Vulnerable (112.7 PA)`) $\\rightarrow$ Capitaliza la ventaja con **Alperen Sengun** y el soporte en tableros/creación de **Kevin Durant** $\\rightarrow$ **Los Angeles Lakers** se ve obligado a acelerar el reloj de tiro perdiendo en la 2da mitad con **Walker Kessler**.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `Gana Houston Rockets (ML)` (`64.1%`)\n  • 🔥 **Suceso 2 (Eje `Houston Rockets`):** `Alperen Sengun OVER 37.5 Pts+Reb+Ast (PRA)` (Proy: `41.5` | `71.9%`)\n  • 🤝 **Suceso 3 (Sinergia `Houston Rockets`):** `Kevin Durant OVER 19.5 Puntos` (Proy: `21.3` | `64.9%`)\n  • 📡 **Suceso 4 (Persecución `Los Angeles Lakers`):** `Walker Kessler OVER 21.5 Pts+Reb+Ast (PRA)` (Proy: `22.1` | `53.6%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`28.2%`** | Cuota Est: `5.50x` | Stake: `1.5%`*",
+          "deporte": "NBA"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "29 Dic",
       "hora_partido": "9:30 PM CST",
@@ -4927,6 +7407,46 @@
   ],
   "historial": [
     {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-28",
+      "duelo": "Minnesota Timberwolves @ Denver Nuggets",
+      "pick_principal": "Ganador: Denver Nuggets",
+      "cuota": 1.91,
+      "estado": "Perdido",
+      "ganancia": -1.0
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-28",
+      "duelo": "Golden State Warriors @ Phoenix Suns",
+      "pick_principal": "Ganador: Phoenix Suns",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-28",
+      "duelo": "Cleveland Cavaliers @ Boston Celtics",
+      "pick_principal": "Ganador: Boston Celtics",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
+      "deporte": "NBA",
+      "liga": "NBA",
+      "fecha": "2026-12-28",
+      "duelo": "New Orleans Pelicans @ Toronto Raptors",
+      "pick_principal": "Ganador: Toronto Raptors",
+      "cuota": 1.91,
+      "estado": "Ganado",
+      "ganancia": 0.91
+    },
+    {
       "deporte": "NHL",
       "liga": "NHL",
       "fecha": "2026-12-28",
@@ -5685,46 +8205,6 @@
       "cuota": 1.62,
       "estado": "Perdido",
       "ganancia": -1.0
-    },
-    {
-      "deporte": "NHL",
-      "liga": "NHL",
-      "fecha": "2026-12-22",
-      "duelo": "Vegas Golden Knights @ Anaheim Ducks",
-      "pick_principal": "Handicap: Anaheim Ducks +1.5",
-      "cuota": 1.62,
-      "estado": "Ganado",
-      "ganancia": 0.62
-    },
-    {
-      "deporte": "NHL",
-      "liga": "NHL",
-      "fecha": "2026-12-22",
-      "duelo": "Los Angeles Kings @ Minnesota Wild",
-      "pick_principal": "Handicap: Minnesota Wild +1.5",
-      "cuota": 1.62,
-      "estado": "Perdido",
-      "ganancia": -1.0
-    },
-    {
-      "deporte": "NHL",
-      "liga": "NHL",
-      "fecha": "2026-12-22",
-      "duelo": "Calgary Flames @ Dallas Stars",
-      "pick_principal": "Handicap: Dallas Stars +1.5",
-      "cuota": 1.62,
-      "estado": "Ganado",
-      "ganancia": 0.62
-    },
-    {
-      "deporte": "NHL",
-      "liga": "NHL",
-      "fecha": "2026-12-22",
-      "duelo": "Toronto Maple Leafs @ Detroit Red Wings",
-      "pick_principal": "Handicap: Detroit Red Wings +1.5",
-      "cuota": 1.62,
-      "estado": "Ganado",
-      "ganancia": 0.62
     }
   ]
 }
