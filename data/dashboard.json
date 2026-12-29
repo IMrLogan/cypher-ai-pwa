@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 01:12 CST",
+  "updated_at": "2026-12-29 04:42 CST",
   "fecha_operativa": "2026-12-29",
   "kpis": {
     "ganados": 778,
@@ -10,10 +10,10 @@
     "roi_global": -5.0,
     "picks_hoy": 0,
     "aperturas_activas": 19,
-    "props_true_floor_hoy": 0,
+    "props_true_floor_hoy": 1,
     "props_true_floor_nba_hoy": 0,
     "props_true_floor_nfl_hoy": 0,
-    "props_true_floor_soccer_hoy": 0,
+    "props_true_floor_soccer_hoy": 1,
     "props_nba_hit_rate": 56.3,
     "props_true_floor_hit_rate": 55.2,
     "props_nfl_hit_rate": 57.9,
@@ -391,10 +391,242 @@
       "unidades": 54.7
     }
   ],
-  "diamantes": [],
-  "props": [],
-  "props_resumenes": [],
-  "guiones": [],
+  "diamantes": [
+    {
+      "deporte": "SOCCER",
+      "titulo": "🛡️ CYPHER AI SOCCER: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2026-12-29)",
+      "descripcion": "El **Filtro Maestro de Francotirador V11.1** bloqueó el Boleto Diamante de hoy: ningún partido combinó **cuota >= `1.55`, `+EV` real, piernas frescas y sin RLM en contra**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay Principal hoy. Revisa los **Player Props (Tiros al Arco / G+A / Gol)** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radar Informativo (Solo Referencia Estadística)",
+          "valor": "• **Mejor Ambos Anotan:** `Everton vs Manchester City` ➡️ **SÍ** (`56.9%`)\n• **Mejor Línea de Goles:** `Everton vs Manchester City` ➡️ **Más de 1.5 Goles** (`77.0%`)"
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "deporte": "SOCCER",
+      "partido": "Everton vs Manchester City",
+      "equipo": "Manchester City",
+      "jugador": "Erling Haaland",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+      "pick": "Erling Haaland OVER 0.5 Tiros al Arco",
+      "probabilidad": 82.6,
+      "racha_l5": "16G/1A/30SOT",
+      "es_true_floor": true,
+      "cuota_real": 1.22,
+      "badge_floor": "🔒 TRUE FLOOR",
+      "pick_amigable": "Erling Haaland Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.75
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Hull City vs Leeds",
+      "equipo": "Hull City",
+      "jugador": "Hull City",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Hull City OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Hull City Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Hull City vs Leeds",
+      "equipo": "Hull City",
+      "jugador": "Hull City",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Hull City OVER 4.5 Córners del Equipo",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Hull City Más de 4.5 Córners del Equipo"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Tottenham vs Brighton",
+      "equipo": "Tottenham",
+      "jugador": "Tottenham",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Tottenham OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Tottenham Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Tottenham vs Brighton",
+      "equipo": "Tottenham",
+      "jugador": "Tottenham",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Tottenham OVER 4.5 Córners del Equipo",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Tottenham Más de 4.5 Córners del Equipo"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Tottenham vs Brighton",
+      "equipo": "Brighton",
+      "jugador": "Brighton",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Brighton OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Brighton Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Everton vs Manchester City",
+      "equipo": "Everton",
+      "jugador": "Everton",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Everton OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Everton Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Hull City vs Leeds",
+      "equipo": "Leeds",
+      "jugador": "Dominic Calvert-Lewin",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/197717.png",
+      "pick": "Dominic Calvert-Lewin OVER 0.5 Tiros al Arco",
+      "probabilidad": 68.1,
+      "racha_l5": "9G/2A/20SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.38,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Dominic Calvert-Lewin Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.14
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Everton vs Manchester City",
+      "equipo": "Everton",
+      "jugador": "Thierno Barry",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/301166.png",
+      "pick": "Thierno Barry OVER 0.5 Tiros al Arco",
+      "probabilidad": 63.1,
+      "racha_l5": "7G/2A/17SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.49,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Thierno Barry Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.0
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Everton vs Manchester City",
+      "equipo": "Manchester City",
+      "jugador": "Erling Haaland",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+      "pick": "Erling Haaland Anota o Asiste",
+      "probabilidad": 60.2,
+      "racha_l5": "16G/1A/30SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.5,
+      "badge_floor": "🔥 G+A",
+      "pick_amigable": "Erling Haaland Anota o Asiste",
+      "proyeccion": 0.89
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Hull City vs Leeds",
+      "equipo": "Leeds",
+      "jugador": "Dominic Calvert-Lewin",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/197717.png",
+      "pick": "Dominic Calvert-Lewin Anota en Cualquier Momento",
+      "probabilidad": 40.1,
+      "racha_l5": "9G/2A/20SOT",
+      "es_true_floor": false,
+      "cuota_real": 2.1,
+      "badge_floor": "⚽ Goleador",
+      "pick_amigable": "Dominic Calvert-Lewin Anota en Cualquier Momento",
+      "proyeccion": 0.47
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Tottenham vs Brighton",
+      "equipo": "Brighton",
+      "jugador": "Jack Hinshelwood",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/328011.png",
+      "pick": "Jack Hinshelwood Anota en Cualquier Momento",
+      "probabilidad": 31.6,
+      "racha_l5": "5G/0A/9SOT",
+      "es_true_floor": false,
+      "cuota_real": 3.75,
+      "badge_floor": "⚽ Goleador",
+      "pick_amigable": "Jack Hinshelwood Anota en Cualquier Momento",
+      "proyeccion": 0.43
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "SOCCER",
+      "texto": "**1. [Everton vs Manchester City]** `Erling Haaland OVER 0.5 Tiros al Arco` (`🔒 TRUE FLOOR`) ➡️ **Prob: `82.6%`** (`@1.22` | Proy: `1.75`)\n**2. [Hull City vs Leeds]** `Dominic Calvert-Lewin OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `68.1%`** (`@1.38` | Proy: `1.14`)\n**3. [Everton vs Manchester City]** `Thierno Barry OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `63.1%`** (`@1.49` | Proy: `1.00`)\n**4. [Everton vs Manchester City]** `Erling Haaland Anota o Asiste` (`🎯 TOP PROP`) ➡️ **Prob: `60.2%`** (`@1.50` | Proy: `0.89`)\n\n> 💰 **Cuota Combinada:** `3.76x` | **Prob. Conjunta:** `21.4%` | **Stake:** `1.0%`"
+    }
+  ],
+  "guiones": [
+    {
+      "titulo": "⚽ #1 Hull City vs Leeds — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Leeds** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Dominic Calvert-Lewin** $\\rightarrow$ Rompe el cerrojo mientras **Hull City** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Leeds o Empate)` (`69.8%`)\n  • 🎯 **Suceso 2 (Punta `Leeds`):** `Dominic Calvert-Lewin OVER 0.5 Tiros al Arco` (`68.1%`)\n  • ⚽ **Suceso 3 (Pegada `Leeds`):** `Dominic Calvert-Lewin Anota en Cualquier Momento` (`40.1%`)\n  • 🟨 **Suceso 4 (Desgaste `Hull City`):** `Hull City UNDER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`21.9%`** | Cuota Est: `5.10x` | Stake: `0.8%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #2 Tottenham vs Brighton — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Brighton** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Jack Hinshelwood** $\\rightarrow$ Rompe el cerrojo mientras **Tottenham** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Brighton o Empate)` (`64.7%`)\n  • 🎯 **Suceso 2 (Punta `Brighton`):** `Jack Hinshelwood Anota en Cualquier Momento` (`31.6%`)\n  • ⚽ **Suceso 3 (Pegada `Brighton`):** `Brighton OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Tottenham`):** `Tottenham UNDER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`20.5%`** | Cuota Est: `5.10x` | Stake: `0.8%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "⚽ #3 Everton vs Manchester City — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Manchester City** monopoliza la posesión y el ritmo (`1.34 xG`) $\\rightarrow$ Genera volumen directo para **Erling Haaland** $\\rightarrow$ Rompe el cerrojo mientras **Everton** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Manchester City o Empate)` (`71.5%`)\n  • 🎯 **Suceso 2 (Punta `Manchester City`):** `Erling Haaland OVER 0.5 Tiros al Arco` (`82.6%`)\n  • ⚽ **Suceso 3 (Pegada `Manchester City`):** `Erling Haaland Anota o Asiste` (`60.2%`)\n  • 🟨 **Suceso 4 (Desgaste `Everton`):** `Everton UNDER 2.5 Tarjetas del Equipo` (`72.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`40.9%`** | Cuota Est: `5.10x` | Stake: `3.2%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+      "valor": "**1. [Everton vs Manchester City]** `X2 (Manchester City o Empate) + Erling Haaland OVER 0.5 Tiros al Arco + Erling Haaland Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `40.9%` | **Stake Sugerido:** `3.2%`\n**2. [Hull City vs Leeds]** `X2 (Leeds o Empate) + Dominic Calvert-Lewin OVER 0.5 Tiros al Arco + Dominic Calvert-Lewin Anota en Cualquier Momento`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.9%` | **Stake Sugerido:** `0.8%`\n**3. [Tottenham vs Brighton]** `X2 (Brighton o Empate) + Jack Hinshelwood Anota en Cualquier Momento + Brighton OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `20.5%` | **Stake Sugerido:** `0.8%`",
+      "deporte": "SOCCER"
+    }
+  ],
   "picks_hoy": [],
   "aperturas": [
     {
@@ -780,8 +1012,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 2.12 / 1.84",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-29 01:00:16",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Hull City vs Leeds",
+          "equipo": "Hull City",
+          "jugador": "Hull City",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Hull City OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Hull City Más de 0.5 Goles (Anota Gol)",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Hull City vs Leeds",
+          "equipo": "Hull City",
+          "jugador": "Hull City",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Hull City OVER 4.5 Córners del Equipo",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Hull City Más de 4.5 Córners del Equipo",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Hull City vs Leeds",
+          "equipo": "Leeds",
+          "jugador": "Dominic Calvert-Lewin",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/197717.png",
+          "pick": "Dominic Calvert-Lewin OVER 0.5 Tiros al Arco",
+          "probabilidad": 68.1,
+          "racha_l5": "9G/2A/20SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.38,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Dominic Calvert-Lewin Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.14,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Hull City vs Leeds",
+          "equipo": "Leeds",
+          "jugador": "Dominic Calvert-Lewin",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/197717.png",
+          "pick": "Dominic Calvert-Lewin Anota en Cualquier Momento",
+          "probabilidad": 40.1,
+          "racha_l5": "9G/2A/20SOT",
+          "es_true_floor": false,
+          "cuota_real": 2.1,
+          "badge_floor": "⚽ Goleador",
+          "pick_amigable": "Dominic Calvert-Lewin Anota en Cualquier Momento",
+          "proyeccion": 0.47,
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #1 Hull City vs Leeds — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Leeds** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Dominic Calvert-Lewin** $\\rightarrow$ Rompe el cerrojo mientras **Hull City** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Leeds o Empate)` (`69.8%`)\n  • 🎯 **Suceso 2 (Punta `Leeds`):** `Dominic Calvert-Lewin OVER 0.5 Tiros al Arco` (`68.1%`)\n  • ⚽ **Suceso 3 (Pegada `Leeds`):** `Dominic Calvert-Lewin Anota en Cualquier Momento` (`40.1%`)\n  • 🟨 **Suceso 4 (Desgaste `Hull City`):** `Hull City UNDER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`21.9%`** | Cuota Est: `5.10x` | Stake: `0.8%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Everton vs Manchester City]** `X2 (Manchester City o Empate) + Erling Haaland OVER 0.5 Tiros al Arco + Erling Haaland Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `40.9%` | **Stake Sugerido:** `3.2%`\n**2. [Hull City vs Leeds]** `X2 (Leeds o Empate) + Dominic Calvert-Lewin OVER 0.5 Tiros al Arco + Dominic Calvert-Lewin Anota en Cualquier Momento`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.9%` | **Stake Sugerido:** `0.8%`\n**3. [Tottenham vs Brighton]** `X2 (Brighton o Empate) + Jack Hinshelwood Anota en Cualquier Momento + Brighton OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `20.5%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "29 Dic",
       "hora_partido": "1:30 PM CST",
@@ -803,8 +1115,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.93 / 2.05",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-29 01:00:23",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Tottenham vs Brighton",
+          "equipo": "Tottenham",
+          "jugador": "Tottenham",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Tottenham OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Tottenham Más de 0.5 Goles (Anota Gol)",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Tottenham vs Brighton",
+          "equipo": "Tottenham",
+          "jugador": "Tottenham",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Tottenham OVER 4.5 Córners del Equipo",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Tottenham Más de 4.5 Córners del Equipo",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Tottenham vs Brighton",
+          "equipo": "Brighton",
+          "jugador": "Brighton",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Brighton OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Brighton Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Tottenham vs Brighton",
+          "equipo": "Brighton",
+          "jugador": "Jack Hinshelwood",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/328011.png",
+          "pick": "Jack Hinshelwood Anota en Cualquier Momento",
+          "probabilidad": 31.6,
+          "racha_l5": "5G/0A/9SOT",
+          "es_true_floor": false,
+          "cuota_real": 3.75,
+          "badge_floor": "⚽ Goleador",
+          "pick_amigable": "Jack Hinshelwood Anota en Cualquier Momento",
+          "proyeccion": 0.43,
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #2 Tottenham vs Brighton — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Brighton** monopoliza la posesión y el ritmo (`1.24 xG`) $\\rightarrow$ Genera volumen directo para **Jack Hinshelwood** $\\rightarrow$ Rompe el cerrojo mientras **Tottenham** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Brighton o Empate)` (`64.7%`)\n  • 🎯 **Suceso 2 (Punta `Brighton`):** `Jack Hinshelwood Anota en Cualquier Momento` (`31.6%`)\n  • ⚽ **Suceso 3 (Pegada `Brighton`):** `Brighton OVER 0.5 Goles (Anota Gol)` (`87.0%`)\n  • 🟨 **Suceso 4 (Desgaste `Tottenham`):** `Tottenham UNDER 2.5 Tarjetas del Equipo` (`51.0%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`20.5%`** | Cuota Est: `5.10x` | Stake: `0.8%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Everton vs Manchester City]** `X2 (Manchester City o Empate) + Erling Haaland OVER 0.5 Tiros al Arco + Erling Haaland Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `40.9%` | **Stake Sugerido:** `3.2%`\n**2. [Hull City vs Leeds]** `X2 (Leeds o Empate) + Dominic Calvert-Lewin OVER 0.5 Tiros al Arco + Dominic Calvert-Lewin Anota en Cualquier Momento`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.9%` | **Stake Sugerido:** `0.8%`\n**3. [Tottenham vs Brighton]** `X2 (Brighton o Empate) + Jack Hinshelwood Anota en Cualquier Momento + Brighton OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `20.5%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "29 Dic",
       "hora_partido": "1:30 PM CST",
@@ -826,8 +1218,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 1.65 / 2.45",
       "casino": "Pinnacle / Consenso",
       "captura": "2026-12-29 01:00:29",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Everton vs Manchester City",
+          "equipo": "Manchester City",
+          "jugador": "Erling Haaland",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+          "pick": "Erling Haaland OVER 0.5 Tiros al Arco",
+          "probabilidad": 82.6,
+          "racha_l5": "16G/1A/30SOT",
+          "es_true_floor": true,
+          "cuota_real": 1.22,
+          "badge_floor": "🔒 TRUE FLOOR",
+          "pick_amigable": "Erling Haaland Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.75,
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Everton vs Manchester City",
+          "equipo": "Everton",
+          "jugador": "Everton",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Everton OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Everton Más de 0.5 Goles (Anota Gol)",
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Everton vs Manchester City",
+          "equipo": "Everton",
+          "jugador": "Thierno Barry",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/301166.png",
+          "pick": "Thierno Barry OVER 0.5 Tiros al Arco",
+          "probabilidad": 63.1,
+          "racha_l5": "7G/2A/17SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.49,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Thierno Barry Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.0,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Everton vs Manchester City",
+          "equipo": "Manchester City",
+          "jugador": "Erling Haaland",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/253989.png",
+          "pick": "Erling Haaland Anota o Asiste",
+          "probabilidad": 60.2,
+          "racha_l5": "16G/1A/30SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.5,
+          "badge_floor": "🔥 G+A",
+          "pick_amigable": "Erling Haaland Anota o Asiste",
+          "proyeccion": 0.89,
+          "lado": "B"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #3 Everton vs Manchester City — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Manchester City** monopoliza la posesión y el ritmo (`1.34 xG`) $\\rightarrow$ Genera volumen directo para **Erling Haaland** $\\rightarrow$ Rompe el cerrojo mientras **Everton** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `X2 (Manchester City o Empate)` (`71.5%`)\n  • 🎯 **Suceso 2 (Punta `Manchester City`):** `Erling Haaland OVER 0.5 Tiros al Arco` (`82.6%`)\n  • ⚽ **Suceso 3 (Pegada `Manchester City`):** `Erling Haaland Anota o Asiste` (`60.2%`)\n  • 🟨 **Suceso 4 (Desgaste `Everton`):** `Everton UNDER 2.5 Tarjetas del Equipo` (`72.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`40.9%`** | Cuota Est: `5.10x` | Stake: `3.2%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Everton vs Manchester City]** `X2 (Manchester City o Empate) + Erling Haaland OVER 0.5 Tiros al Arco + Erling Haaland Anota o Asiste`\n   └ 🎯 **Prob. SGP Correlacionada:** `40.9%` | **Stake Sugerido:** `3.2%`\n**2. [Hull City vs Leeds]** `X2 (Leeds o Empate) + Dominic Calvert-Lewin OVER 0.5 Tiros al Arco + Dominic Calvert-Lewin Anota en Cualquier Momento`\n   └ 🎯 **Prob. SGP Correlacionada:** `21.9%` | **Stake Sugerido:** `0.8%`\n**3. [Tottenham vs Brighton]** `X2 (Brighton o Empate) + Jack Hinshelwood Anota en Cualquier Momento + Brighton OVER 0.5 Goles (Anota Gol)`\n   └ 🎯 **Prob. SGP Correlacionada:** `20.5%` | **Stake Sugerido:** `0.8%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "29 Dic",
       "hora_partido": "2:15 PM CST",
