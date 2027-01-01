@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 01:12 CST",
+  "updated_at": "2027-01-01 04:42 CST",
   "fecha_operativa": "2027-01-01",
   "kpis": {
     "ganados": 785,
@@ -391,10 +391,104 @@
       "unidades": 65.37
     }
   ],
-  "diamantes": [],
-  "props": [],
-  "props_resumenes": [],
-  "guiones": [],
+  "diamantes": [
+    {
+      "deporte": "SOCCER",
+      "titulo": "🛡️ CYPHER AI SOCCER: JORNADA SIN VALOR DIAMANTE — CAPITAL PROTEGIDO (2027-01-01)",
+      "descripcion": "El **Filtro Maestro de Francotirador V11.1** bloqueó el Boleto Diamante de hoy: ningún partido combinó **cuota >= `1.55`, `+EV` real, piernas frescas y sin RLM en contra**.\n\n> 💰 **Instrucción Institucional:** `0.0% Stake` en Parlay Principal hoy. Revisa los **Player Props (Tiros al Arco / G+A / Gol)** abajo.",
+      "es_no_bet": true,
+      "campos": [
+        {
+          "titulo": "📌 Radar Informativo (Solo Referencia Estadística)",
+          "valor": "• **Mejor Ambos Anotan:** `Leeds vs Everton` ➡️ **SÍ** (`50.6%`)\n• **Mejor Línea de Goles:** `Leeds vs Everton` ➡️ **Más de 1.5 Goles** (`70.5%`)"
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "deporte": "SOCCER",
+      "partido": "Leeds vs Everton",
+      "equipo": "Everton",
+      "jugador": "Everton",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Everton OVER 0.5 Goles (Anota Gol)",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Everton Más de 0.5 Goles (Anota Gol)"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Leeds vs Everton",
+      "equipo": "Everton",
+      "jugador": "Everton",
+      "es_equipo": false,
+      "foto": "",
+      "pick": "Everton OVER 2.5 Remates a Puerta",
+      "probabilidad": 87.0,
+      "racha_l5": "🟢🟢🟢🟢🟢",
+      "es_true_floor": false,
+      "cuota_real": 1.83,
+      "ratio_l10": "5/5",
+      "badge_floor": "🛡️ SÓLIDO 5/5",
+      "pick_amigable": "Everton Más de 2.5 Remates a Puerta"
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Leeds vs Everton",
+      "equipo": "Leeds",
+      "jugador": "Dominic Calvert-Lewin",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/197717.png",
+      "pick": "Dominic Calvert-Lewin OVER 0.5 Tiros al Arco",
+      "probabilidad": 68.8,
+      "racha_l5": "10G/2A/21SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.37,
+      "badge_floor": "🎯 Tiros al Arco",
+      "pick_amigable": "Dominic Calvert-Lewin Más de 0.5 Tiros al Arco",
+      "proyeccion": 1.16
+    },
+    {
+      "deporte": "SOCCER",
+      "partido": "Leeds vs Everton",
+      "equipo": "Leeds",
+      "jugador": "Dominic Calvert-Lewin",
+      "es_equipo": false,
+      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/197717.png",
+      "pick": "Dominic Calvert-Lewin Anota en Cualquier Momento",
+      "probabilidad": 44.4,
+      "racha_l5": "10G/2A/21SOT",
+      "es_true_floor": false,
+      "cuota_real": 1.95,
+      "badge_floor": "⚽ Goleador",
+      "pick_amigable": "Dominic Calvert-Lewin Anota en Cualquier Momento",
+      "proyeccion": 0.55
+    }
+  ],
+  "props_resumenes": [
+    {
+      "deporte": "SOCCER",
+      "texto": "**1. [Leeds vs Everton]** `Dominic Calvert-Lewin OVER 0.5 Tiros al Arco` (`🎯 TOP PROP`) ➡️ **Prob: `68.8%`** (`@1.37` | Proy: `1.16`)\n**2. [Leeds vs Everton]** `Dominic Calvert-Lewin Anota en Cualquier Momento` (`🎯 TOP PROP`) ➡️ **Prob: `44.4%`** (`@1.95` | Proy: `0.55`)\n\n> 💰 **Cuota Combinada:** `2.67x` | **Prob. Conjunta:** `30.5%` | **Stake:** `1.0%`"
+    }
+  ],
+  "guiones": [
+    {
+      "titulo": "⚽ #1 Leeds vs Everton — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+      "valor": "📖 **Cadena Causal:** **Leeds** monopoliza la posesión y el ritmo (`1.34 xG`) $\\rightarrow$ Genera volumen directo para **Dominic Calvert-Lewin** $\\rightarrow$ Rompe el cerrojo mientras **Everton** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Leeds o Empate)` (`75.0%`)\n  • 🎯 **Suceso 2 (Punta `Leeds`):** `Dominic Calvert-Lewin OVER 0.5 Tiros al Arco` (`68.8%`)\n  • ⚽ **Suceso 3 (Pegada `Leeds`):** `Dominic Calvert-Lewin Anota en Cualquier Momento` (`44.4%`)\n  • 🟨 **Suceso 4 (Desgaste `Everton`):** `Everton OVER 2.5 Tarjetas del Equipo` (`69.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`26.3%`** | Cuota Est: `5.10x` | Stake: `1.1%`*",
+      "deporte": "SOCCER"
+    },
+    {
+      "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+      "valor": "**1. [Leeds vs Everton]** `1X (Leeds o Empate) + Dominic Calvert-Lewin OVER 0.5 Tiros al Arco + Dominic Calvert-Lewin Anota en Cualquier Momento`\n   └ 🎯 **Prob. SGP Correlacionada:** `26.3%` | **Stake Sugerido:** `1.1%`",
+      "deporte": "SOCCER"
+    }
+  ],
   "picks_hoy": [],
   "aperturas": [
     {
@@ -1125,8 +1219,88 @@
       "linea_2": "Altas / Bajas 2.5 goles: 2.12 / 1.84",
       "casino": "Pinnacle / Consenso",
       "captura": "2027-01-01 01:00:17",
-      "props_partido": [],
-      "guiones_partido": [],
+      "props_partido": [
+        {
+          "deporte": "SOCCER",
+          "partido": "Leeds vs Everton",
+          "equipo": "Everton",
+          "jugador": "Everton",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Everton OVER 0.5 Goles (Anota Gol)",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Everton Más de 0.5 Goles (Anota Gol)",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Leeds vs Everton",
+          "equipo": "Everton",
+          "jugador": "Everton",
+          "es_equipo": false,
+          "foto": "",
+          "pick": "Everton OVER 2.5 Remates a Puerta",
+          "probabilidad": 87.0,
+          "racha_l5": "🟢🟢🟢🟢🟢",
+          "es_true_floor": false,
+          "cuota_real": 1.83,
+          "ratio_l10": "5/5",
+          "badge_floor": "🛡️ SÓLIDO 5/5",
+          "pick_amigable": "Everton Más de 2.5 Remates a Puerta",
+          "lado": "B"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Leeds vs Everton",
+          "equipo": "Leeds",
+          "jugador": "Dominic Calvert-Lewin",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/197717.png",
+          "pick": "Dominic Calvert-Lewin OVER 0.5 Tiros al Arco",
+          "probabilidad": 68.8,
+          "racha_l5": "10G/2A/21SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.37,
+          "badge_floor": "🎯 Tiros al Arco",
+          "pick_amigable": "Dominic Calvert-Lewin Más de 0.5 Tiros al Arco",
+          "proyeccion": 1.16,
+          "lado": "A"
+        },
+        {
+          "deporte": "SOCCER",
+          "partido": "Leeds vs Everton",
+          "equipo": "Leeds",
+          "jugador": "Dominic Calvert-Lewin",
+          "es_equipo": false,
+          "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/197717.png",
+          "pick": "Dominic Calvert-Lewin Anota en Cualquier Momento",
+          "probabilidad": 44.4,
+          "racha_l5": "10G/2A/21SOT",
+          "es_true_floor": false,
+          "cuota_real": 1.95,
+          "badge_floor": "⚽ Goleador",
+          "pick_amigable": "Dominic Calvert-Lewin Anota en Cualquier Momento",
+          "proyeccion": 0.55,
+          "lado": "A"
+        }
+      ],
+      "guiones_partido": [
+        {
+          "titulo": "⚽ #1 Leeds vs Everton — ⏱️ Guion de Asedio y Control de Reloj (Efecto Dominó)",
+          "valor": "📖 **Cadena Causal:** **Leeds** monopoliza la posesión y el ritmo (`1.34 xG`) $\\rightarrow$ Genera volumen directo para **Dominic Calvert-Lewin** $\\rightarrow$ Rompe el cerrojo mientras **Everton** acumula desgaste defensivo.\n🔗 **Ticket Correlacionado del Partido (Sweet Spot 3-4 Picks):**\n  • 🏆 **Suceso 1 (Mandato):** `1X (Leeds o Empate)` (`75.0%`)\n  • 🎯 **Suceso 2 (Punta `Leeds`):** `Dominic Calvert-Lewin OVER 0.5 Tiros al Arco` (`68.8%`)\n  • ⚽ **Suceso 3 (Pegada `Leeds`):** `Dominic Calvert-Lewin Anota en Cualquier Momento` (`44.4%`)\n  • 🟨 **Suceso 4 (Desgaste `Everton`):** `Everton OVER 2.5 Tarjetas del Equipo` (`69.2%`)\n📈 *Prob. SGP Correlacionada (3-Leg): **`26.3%`** | Cuota Est: `5.10x` | Stake: `1.1%`*",
+          "deporte": "SOCCER"
+        },
+        {
+          "titulo": "💎 TOP 3 GUIONES DE RELOJ MÁS SEGUROS DEL DÍA (SWEET SPOT SGP)",
+          "valor": "**1. [Leeds vs Everton]** `1X (Leeds o Empate) + Dominic Calvert-Lewin OVER 0.5 Tiros al Arco + Dominic Calvert-Lewin Anota en Cualquier Momento`\n   └ 🎯 **Prob. SGP Correlacionada:** `26.3%` | **Stake Sugerido:** `1.1%`",
+          "deporte": "SOCCER"
+        }
+      ],
       "apertura_ref": null,
       "fecha_corta": "01 Ene",
       "hora_partido": "2:00 PM CST",
